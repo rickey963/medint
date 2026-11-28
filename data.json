@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T18:49:19Z",
+  "last_updated": "2026-11-28T18:53:15Z",
   "poland": [
     {
       "title": "Cztery sygnały niedoboru magnezu. Lekarz apeluje, by ich nie lekceważyć - Medonet",
@@ -1142,11 +1142,19 @@
       "summary": "Could an AI-powered app improve outcomes for patients? European Society of Cardiology."
     },
     {
+      "title": "Current Outbreaks | Foodborne Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/index.html",
+      "date": "2026-11-25T08:00:00Z",
+      "source": "CDC (rekomendacje)",
+      "confirmed_by": 3,
+      "summary": "Current Outbreaks | Foodborne Outbreaks Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
       "title": "About Childhood Lead Poisoning Prevention - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ObmdNb2I3andXVnFpalBka1RYc0JUNWptaHZqNXpDMURLdmdaT3NJSmZYVlBvLXZMQ21sUmF4dlJod1RQV3JEa3h3cVRuUlo3WUZsYjZRdjJuWjdHYnN6RjFn?oc=5",
       "date": "2026-11-25T08:00:00Z",
       "source": "CDC (rekomendacje)",
-      "confirmed_by": 3,
+      "confirmed_by": 1,
       "summary": "About Childhood Lead Poisoning Prevention Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
@@ -1196,14 +1204,6 @@
       "source": "Wytyczne kliniczne",
       "confirmed_by": 1,
       "summary": "AI-Assisted Auditing Reveals Gaps in HNSCC Guideline Adherence Physicians Weekly."
-    },
-    {
-      "title": "Current Patterns and Best Practices for Prescribing Novel Heart Failure Medications in Children - professional.heart.org",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVXVYMU9GWWdYMXFNdWlHMGZrZ0NNRkN6cEZodXJzTGp6a2RzRjhkTk5BUXZ3LV9YVzMzRmZTenhaenFMTXlxNmd0ZHdEbTBmdXhlSXpDclBYR0tQaWw3Z1B6Z2xfeFZPNVFrX3hJZW5Va2dqWmFLX2lvaUdrY0Z5MF9OQ0szVXZfcHkzMWJrVmg3S3k3ZExrVnpBellwTDZRbEtVMDhZdnB4MzkzRzBVNmt5TDA0VWJrVEJSdVhaVDVkeTR4aThBNDQ0dGItaXd5d09HV2NRemZSZw?oc=5",
-      "date": "2026-11-19T13:16:09Z",
-      "source": "Wytyczne AHA/ACC",
-      "confirmed_by": 1,
-      "summary": "Current Patterns and Best Practices for Prescribing Novel Heart Failure Medications in Children professional.heart.org."
     }
   ],
   "epidemiology": [
@@ -1464,6 +1464,14 @@
       "summary": "Ebola in DR Congo at 6 months: Rampant spread, new waves of violence CIDRAP."
     },
     {
+      "title": "Virginia, Pennsylvania report new measles deaths, bringing US total to 13 - CIDRAP",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTlQxLUN1NFJzZFB4dHZELVR6NV9WRG55bDJvWk9lc1dTUnVGUXY4VXNUcFNxRFNiTlFOVTRZbDBHUFNXZ3NWYXhueHFzZ0xIVllGbjdyaWo4eVk3WWRFR0lFWXdrUThNeXpGcTh3U2xydVQyLTR6ck9NbUVkWGZkejZfbEo2ZUZDcWQ5UWtYZkE1QU9fQUVoNzZWaGlzZ3IxMkVoWjZn?oc=5",
+      "date": "2026-11-23T21:03:00Z",
+      "source": "CIDRAP",
+      "confirmed_by": 1,
+      "summary": "Virginia, Pennsylvania report new measles deaths, bringing US total to 13 CIDRAP."
+    },
+    {
       "title": "Flu vaccine might help stave off early signs of Alzheimer's - CIDRAP",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU1E3YXFPMmhHbzRMRjlBRTg5SlZkZGQwR0h5T1M2REVyS0tIR1BjUjdxYk15RHkwcm5NUFlTNGdDcFhIYnhaVjZSUGFrMHNmOEVZYWE0dVR3dm14b0RWZ3l3NFU3RFc2Ri1qRDlPd3BCUDVESVNGSGlhX2Z5cnJKWnN6anFGQ01TaUJSTENFWERLdkdua0RRM1ZTejNodw?oc=5",
       "date": "2026-11-23T20:30:57Z",
@@ -1502,14 +1510,6 @@
       "source": "CIDRAP",
       "confirmed_by": 1,
       "summary": "1 in 12 children with Lyme disease show signs of Powassan virus co-infection CIDRAP."
-    },
-    {
-      "title": "The return of endemic measles is a likely harbinger of future crises - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcjBkVHNmLU1uT011RUhzYmZzTzBpU3FfcDllX1R0bWZZV2hRTUFwaGg4VGdBUU1Ya3ZXNVg1NDVDSm5ES2NWNDBkSEk1eWpuSEpsb2tLVE9QNkZoU0ItcnRKVEFyTTBjbEhyOExEZG1md2JhSFhiMWQ0VmRncDRRSjRJaHhMUjhiWm5rSi1nWjg0MllsOXEtTE1xUUFRMFZ5?oc=5",
-      "date": "2026-11-19T08:00:00Z",
-      "source": "CIDRAP",
-      "confirmed_by": 1,
-      "summary": "The return of endemic measles is a likely harbinger of future crises CIDRAP."
     }
   ],
   "clinical_trials": [
