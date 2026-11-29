@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T06:58:47Z",
+  "last_updated": "2026-11-29T07:02:39Z",
   "poland": [
     {
       "title": "V Kongres Polskiego Towarzystwa Leczenia Otyłości - PARTNERZY I SPONSORZY | Konferencja stacjonarna - Termedia",
@@ -14,7 +14,7 @@
       "url": "https://ezwm.nfz.gov.pl/",
       "date": "2026-11-29T02:05:31Z",
       "source": "Narodowy Fundusz Zdrowia",
-      "confirmed_by": 1,
+      "confirmed_by": 2,
       "summary": "System eZWM (e Narodowy Fundusz Zdrowia (NFZ)."
     },
     {
@@ -1058,7 +1058,7 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ2lUTEN4bmRSbExwZGM1Wkk0bkFWbk5VajRPcHRBWElORkIxTkZUQ0dJT0ZtNDRvSmFiZXI5MWdfbEVCMlUyT3Bpa2VyMGxHek93MmlmbHE1QVVneTNGd0NKUG5nU2EwTzRTWjZjd2Z0Sk5CdXNLRV9nLVEyZFZtU2ZjVFR6UGtI?oc=5",
       "date": "2026-11-25T16:16:55Z",
       "source": "ESC (kardiologia)",
-      "confirmed_by": 1,
+      "confirmed_by": 2,
       "summary": "Board of the Council on Valvular Heart Disease European Society of Cardiology."
     },
     {
@@ -1094,19 +1094,11 @@
       "summary": "Could an AI-powered app improve outcomes for patients? European Society of Cardiology."
     },
     {
-      "title": "Current Outbreaks | Foodborne Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/index.html",
-      "date": "2026-11-25T08:00:00Z",
-      "source": "CDC (rekomendacje)",
-      "confirmed_by": 5,
-      "summary": "Current Outbreaks | Foodborne Outbreaks Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
       "title": "About Childhood Lead Poisoning Prevention - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ObmdNb2I3andXVnFpalBka1RYc0JUNWptaHZqNXpDMURLdmdaT3NJSmZYVlBvLXZMQ21sUmF4dlJod1RQV3JEa3h3cVRuUlo3WUZsYjZRdjJuWjdHYnN6RjFn?oc=5",
       "date": "2026-11-25T08:00:00Z",
       "source": "CDC (rekomendacje)",
-      "confirmed_by": 1,
+      "confirmed_by": 5,
       "summary": "About Childhood Lead Poisoning Prevention Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
@@ -1118,12 +1110,28 @@
       "summary": "Testing for Lead Poisoning in Children Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
+      "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/measles/data-research/index.html",
+      "date": "2026-11-25T08:00:00Z",
+      "source": "CDC (rekomendacje)",
+      "confirmed_by": 1,
+      "summary": "Measles Cases and Outbreaks Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
       "title": "ESC Statement on roadmap on women's health - European Society of Cardiology",
       "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxPVGxGVFJkdVBXcUJPc2lacTR0X1J1WW5DU2FuZ3dsSWVfQVd2WjV4TnBhNUFVTk51TkxlNmx0eUpmYTBEWjF1YU8yejFPZ3VHRVA1bFZwNXRZMlRpOWZKQmZmYVhMaVBuampOcnM0aHl1ak9zTE44eWdXU0lmQ0pvZDVFNkd2YUpKclN1OGZneTdiaVBacmZoR2Z6bE53OTJINmg3bHNOVktkS2VLcE1NV1FKTWxsdngzVmZuNVlXNmU4Y2Z1Z0FvUFNLZjNhV2hLQ1hFRkl0QS14NHdtVHFabWdQM0VzajhJdFRPYzNiaHpyUUtZcmM1U0F3MXNZOWJwOTlJV18wZXVFaFVXaWI4TmNrUTVXRTEyaHJJNUdJa2hmSF8xZWNPZWxiSGNsZ191SzBqbUJ2YVpHM2lMV0UzUDVLcGxibzluZE5ycmlfYmlkSGxxcTRiN3UyZy12OEdqVXpDUTRTTjJqWUV5Zi02LVlNVnNjV1REcVR6aE1JUFdNQ01CX2p3S0JJQmlYdDdOTEhrQ2cwWE4zUFdvT1o5YUxodE1ONGZfUVY1YlY1UlVneHRmTkVaRVhuOFBiZnhVc2JiYXBKN1lsS1hvSHh1VnVFTHdGVVNQVmFRT1dmWjI0Z3FzZDdoUC1ySQ?oc=5",
       "date": "2026-11-25T08:00:00Z",
       "source": "ESC (kardiologia)",
       "confirmed_by": 1,
       "summary": "ESC Statement on roadmap on women's health European Society of Cardiology."
+    },
+    {
+      "title": "ESMO Advanced Course on Cholangiocarcinoma: Where are we going? 2026: Barcelona - European Society For Medical Oncology | ESMO",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZnN2Z0FfemdVal9jOG15NzB4VXI5YXVqOS00RWctbFlTaGpqdzZpTlJxdzJxWndmSEEyTXRKWW1UbGdyYTFLeEVJMGVkd0NPclJYUEVnYnJacG9yUld3RHBWcXNZa0ZtM2xPWGN4YjFDR01IV0hEM2h3RDhxQWJXTHZjd2dzUjEwSzdkSW1rUHQxZ2RZQjRTdlhjMlNKTkd5clZmUTJ1b01XNXhrbm5FaFdjVQ?oc=5",
+      "date": "2026-11-23T20:49:52Z",
+      "source": "ESMO (onkologia)",
+      "confirmed_by": 1,
+      "summary": "ESMO Advanced Course on Cholangiocarcinoma: Where are we going? 2026: Barcelona European Society For Medical Oncology | ESMO."
     },
     {
       "title": "ASTRO Urges EviCore to Restore Low-Dose Radiation Coverage - Wisevoter",
@@ -1172,14 +1180,6 @@
       "source": "Naczelna Izba Lekarska",
       "confirmed_by": 1,
       "summary": "Narodowy Program Zdrowia 2027-2036 pomija kwestie kadr, wycen świadczeń oraz stomatologii NIL."
-    },
-    {
-      "title": "The Obesity Society Honors Dr. Amanda Staiano for Pediatric Obesity Research - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbGpqNGxBaFQxdHpMLXg1ZkI3NGNHV1JxWk9rUWVCQ2hkbENtdnZXcjdNRk55ZS1lRzJHcmlzc1FmT2F4V1Y4UHp3MlhzbjJmWkY5NDVENEljdDlNdE9mNFd1bXVUYTFfZS1yUzFJSEhSQXpLVmFiOUE5a3VYNjVJSXdTSm5fRFE4SWxHa0dVWW85NTJrOWM0RkE1R1FCZHA0aWc?oc=5",
-      "date": "2026-11-20T06:46:06Z",
-      "source": "Wytyczne kliniczne",
-      "confirmed_by": 1,
-      "summary": "The Obesity Society Honors Dr. Amanda Staiano for Pediatric Obesity Research Bioengineer.org."
     },
     {
       "title": "Altru Joins AHA Lipid Management Initiative | Grand Forks - Midwest Medical Edition",
