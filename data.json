@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T02:46:54Z",
+  "last_updated": "2026-11-30T02:50:35Z",
   "poland": [
     {
       "title": "Sztuczna inteligencja rozpoznaje łuszczycę i ocenia jej nasilenie na podstawie jednego zdjęcia - Alert Medyczny",
@@ -48,6 +48,14 @@
       "source": "Termedia",
       "confirmed_by": 1,
       "summary": "NOWOTWÓR ŻOŁĄDKA - artykuły i informacje Termedia."
+    },
+    {
+      "title": "Wrze w sprawie ustawy o psychoterapeutach. Współautorka: bezpieczniki muszą wrócić - Rynek Zdrowia",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMWk5dUxTRWt6WWdkcnVfMGxTZFB4NzBCb2Z6S2FJQkN0MmRFb2h0VGt4LTFRS196dFE0SmE2SXZ4cnVScmlmNEFENmp3MndvM0kzZUk1QXk4cWtyQmw1c2c2RGFvMEFZVzVmNTdYUGJPSW00SmM1bTdyejM1b1FIb2dmdG9JTENKMlQyTmkyamUxNDFYZ2VjNC11RWZuWGZndVZENWZIOGl3MDhvQlIyVWoyc3FwWmRyU0NTTloxT2ZBeWVucWNB?oc=5",
+      "date": "2026-11-29T17:30:00Z",
+      "source": "Rynek Zdrowia",
+      "confirmed_by": 1,
+      "summary": "Wrze w sprawie ustawy o psychoterapeutach. Współautorka: bezpieczniki muszą wrócić Rynek Zdrowia."
     },
     {
       "title": "Wrze w sprawie ustawy o psychoterapeutach. Współautorka: bezpieczniki muszą wrócić - Rynek Zdrowia",
@@ -392,14 +400,6 @@
       "source": "Medonet",
       "confirmed_by": 1,
       "summary": "Gruźlica bez kaszlu i gorączki. Lekarze zwracają uwagę na utajone zakażenie Medonet."
-    },
-    {
-      "title": "Zanieczyszczenie powietrza a choroba Alzheimera. Ryzyko demencji wyższe o 25% - Alert Medyczny",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRF9ZcENRTDc2ZEdBLVRqTVhwOW1CLVlOVk1pMlJpOEZpeTRUNURQM0V6OElwUTZ0bDF5M25Lb3J3a0JlS2stVU4tbzZIM3Y1b0JnY3VPSXZlMlh5VzhLUmF1NE9jMTY0a3ZKOFJUazNiVEdDWjh3SE92YlhTVUFUUzh2RnFpY096WXlPMFN3TV84MXctYkNjb3h6RWFOY2MtM25N?oc=5",
-      "date": "2026-11-29T07:10:07Z",
-      "source": "alertmedyczny.pl",
-      "confirmed_by": 1,
-      "summary": "Zanieczyszczenie powietrza a choroba Alzheimera. Ryzyko demencji wyższe o 25% Alert Medyczny."
     }
   ],
   "world": [
@@ -934,20 +934,20 @@
       "summary": "Rekomendacja Prezesa – Raxone (idebenon) Agencja Oceny Technologii Medycznych i Taryfikacji."
     },
     {
-      "title": "CDC/STRIVE Infection Control Training - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ISWtkcENaRV9aTVJMVHBHUldQSWtBQlZ4ZFlFTlhocUxsaGQ5SEFVZmpJZDgtakg4WFZ2SHl5T3lUcTkxZ1hRajljV1h0M0dMYVB6X2tuRkhTZXR6bTcwQ3dxUlc5UndQV0phTWV1TQ?oc=5",
-      "date": "2026-11-27T08:00:00Z",
-      "source": "CDC (rekomendacje)",
-      "confirmed_by": 7,
-      "summary": "CDC/STRIVE Infection Control Training Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
       "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
       "date": "2026-11-27T08:00:00Z",
       "source": "CDC (rekomendacje)",
       "confirmed_by": 7,
       "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "CDC/STRIVE Infection Control Training - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ISWtkcENaRV9aTVJMVHBHUldQSWtBQlZ4ZFlFTlhocUxsaGQ5SEFVZmpJZDgtakg4WFZ2SHl5T3lUcTkxZ1hRajljV1h0M0dMYVB6X2tuRkhTZXR6bTcwQ3dxUlc5UndQV0phTWV1TQ?oc=5",
+      "date": "2026-11-27T08:00:00Z",
+      "source": "CDC (rekomendacje)",
+      "confirmed_by": 1,
+      "summary": "CDC/STRIVE Infection Control Training Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Szkolenie OK COBIK NIL - Jak wprowadzić innowację komunikacyjną w swojej praktyce lekarskiej - NIL",
@@ -990,6 +990,22 @@
       "summary": "Closing the Cognitive Care Gap The Hearing Review."
     },
     {
+      "title": "Differences Between Urban and Rural Counties in Pregnancy-Related Deaths — United States, 2015–2024 - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjUnJnaW9IVFBJbXlQM0Nid2k5Z3R4dV83Y051VE9wNWF4ejJLekhRTWFpVldWYjU3dEV3ZUhEQmRpTU8wUFV6OURkZ0g2bHB6UUlEc3o4WkV0VTJNcTliVVFIb21VaDcxUzlCYlRfSWJTN0NDNTgxQUt2MA?oc=5",
+      "date": "2026-11-25T18:03:34Z",
+      "source": "CDC (rekomendacje)",
+      "confirmed_by": 1,
+      "summary": "Differences Between Urban and Rural Counties in Pregnancy-Related Deaths — United States, 2015–2024 Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "88/2026 ZLC - Biuletyn Informacji Publicznej AOTMiT",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTEpoRGF6clR2RUdaQ2lhY3hoeW1abUZSWi1ucnlHWm5wUHluX3lGYW9oaWV4ZUhXX0NldmhqWi1lYkRVcU42d056bXVmd0VRZ0xOanFnVXBhSVk0NjQzZm5rT1VHWHRSX0RpOXlkS1VFTVlqOVBJbDlaZTdzRFVuWkJGdw?oc=5",
+      "date": "2026-11-25T13:10:29Z",
+      "source": "AOTMiT",
+      "confirmed_by": 1,
+      "summary": "88/2026 ZLC Biuletyn Informacji Publicznej AOTMiT."
+    },
+    {
       "title": "High-level event in Cyprus builds momentum on the EU Safe Hearts Plan - European Society of Cardiology",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNV1JweWd0M1pKOW5rdnppY2h4Z0Q0OVhGdXVVY0hhRmZPcHpNYlFVUzNyS25SV1hCLTk5WDgzaDN5NV9iVVMyTGdEdktpclZYeGZiMzRoTjgwYnhFYmZmWURHdTJNVHFmM0RQcEp3UU9yN0h2bjNDWHVTbmFzOU9BZ1dQbGZhVWQ2VlVMb0lZMXdZOFVhYUl3TWhtRlhNU1BmMWhMN21RQW85OHNJQ3BYYmpwTVJlNW1NM0FjQ2c2aEp1clVLbjJqQ2MwYnpGQzZrTE1TLTB1aGc2UmdwOGc?oc=5",
       "date": "2026-11-25T12:44:37Z",
@@ -1006,12 +1022,12 @@
       "summary": "Could an AI-powered app improve outcomes for patients? European Society of Cardiology."
     },
     {
-      "title": "ESC Heart & Stroke and EuroThrombosis 2027 on ESC 365 - ESC 365",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiMWtIQ2p6bGIwX3lzcjR5dTVmcndqMzNHRUpSam9lN1pzaDJfS0gxMk1iNDJqZ1hNd1FTdm15cC1JSC1nME9UZjh0cDRfSmc?oc=5",
-      "date": "2026-11-25T08:27:28Z",
+      "title": "ESC Statement on roadmap on women's health - European Society of Cardiology",
+      "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxPVGxGVFJkdVBXcUJPc2lacTR0X1J1WW5DU2FuZ3dsSWVfQVd2WjV4TnBhNUFVTk51TkxlNmx0eUpmYTBEWjF1YU8yejFPZ3VHRVA1bFZwNXRZMlRpOWZKQmZmYVhMaVBuampOcnM0aHl1ak9zTE44eWdXU0lmQ0pvZDVFNkd2YUpKclN1OGZneTdiaVBacmZoR2Z6bE53OTJINmg3bHNOVktkS2VLcE1NV1FKTWxsdngzVmZuNVlXNmU4Y2Z1Z0FvUFNLZjNhV2hLQ1hFRkl0QS14NHdtVHFabWdQM0VzajhJdFRPYzNiaHpyUUtZcmM1U0F3MXNZOWJwOTlJV18wZXVFaFVXaWI4TmNrUTVXRTEyaHJJNUdJa2hmSF8xZWNPZWxiSGNsZ191SzBqbUJ2YVpHM2lMV0UzUDVLcGxibzluZE5ycmlfYmlkSGxxcTRiN3UyZy12OEdqVXpDUTRTTjJqWUV5Zi02LVlNVnNjV1REcVR6aE1JUFdNQ01CX2p3S0JJQmlYdDdOTEhrQ2cwWE4zUFdvT1o5YUxodE1ONGZfUVY1YlY1UlVneHRmTkVaRVhuOFBiZnhVc2JiYXBKN1lsS1hvSHh1VnVFTHdGVVNQVmFRT1dmWjI0Z3FzZDdoUC1ySQ?oc=5",
+      "date": "2026-11-25T08:00:00Z",
       "source": "ESC (kardiologia)",
       "confirmed_by": 1,
-      "summary": "ESC Heart & Stroke and EuroThrombosis 2027 on ESC 365 ESC 365."
+      "summary": "ESC Statement on roadmap on women's health European Society of Cardiology."
     },
     {
       "title": "About Childhood Lead Poisoning Prevention - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1022,28 +1038,28 @@
       "summary": "About Childhood Lead Poisoning Prevention Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "Testing for Lead Poisoning in Children - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVZUFjaF9DNllGYmVTSU41MmZXVF8tdVhkQ05ZRjJvZTM3UGhGSXRFbmNxdTI2VXk2YlNvdy04MHpfbEs4YW9mUS1yUkxzN2ZiWmlWOHhXbDVubDRlZDk1dHQ3VzE?oc=5",
-      "date": "2026-11-25T08:00:00Z",
-      "source": "CDC (rekomendacje)",
-      "confirmed_by": 1,
-      "summary": "Testing for Lead Poisoning in Children Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
-      "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/measles/data-research/index.html",
-      "date": "2026-11-25T08:00:00Z",
-      "source": "CDC (rekomendacje)",
-      "confirmed_by": 1,
-      "summary": "Measles Cases and Outbreaks Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
-      "title": "ESC Statement on roadmap on women's health - European Society of Cardiology",
-      "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxPVGxGVFJkdVBXcUJPc2lacTR0X1J1WW5DU2FuZ3dsSWVfQVd2WjV4TnBhNUFVTk51TkxlNmx0eUpmYTBEWjF1YU8yejFPZ3VHRVA1bFZwNXRZMlRpOWZKQmZmYVhMaVBuampOcnM0aHl1ak9zTE44eWdXU0lmQ0pvZDVFNkd2YUpKclN1OGZneTdiaVBacmZoR2Z6bE53OTJINmg3bHNOVktkS2VLcE1NV1FKTWxsdngzVmZuNVlXNmU4Y2Z1Z0FvUFNLZjNhV2hLQ1hFRkl0QS14NHdtVHFabWdQM0VzajhJdFRPYzNiaHpyUUtZcmM1U0F3MXNZOWJwOTlJV18wZXVFaFVXaWI4TmNrUTVXRTEyaHJJNUdJa2hmSF8xZWNPZWxiSGNsZ191SzBqbUJ2YVpHM2lMV0UzUDVLcGxibzluZE5ycmlfYmlkSGxxcTRiN3UyZy12OEdqVXpDUTRTTjJqWUV5Zi02LVlNVnNjV1REcVR6aE1JUFdNQ01CX2p3S0JJQmlYdDdOTEhrQ2cwWE4zUFdvT1o5YUxodE1ONGZfUVY1YlY1UlVneHRmTkVaRVhuOFBiZnhVc2JiYXBKN1lsS1hvSHh1VnVFTHdGVVNQVmFRT1dmWjI0Z3FzZDdoUC1ySQ?oc=5",
-      "date": "2026-11-25T08:00:00Z",
+      "title": "Tricuspid case featuring the use of 4D ICE / TEE in combination for guidance - ESC 365",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vM283Zi1KNmZfMDAtTFhSZ3I2UDlvSG81a0ZVSW5keE5fN3RlLWNYNkp0aEtoSEZsaXJFQjNwVzVTZDJFMDVENWlPSFZUbWM?oc=5",
+      "date": "2026-11-24T23:26:22Z",
       "source": "ESC (kardiologia)",
       "confirmed_by": 1,
-      "summary": "ESC Statement on roadmap on women's health European Society of Cardiology."
+      "summary": "Tricuspid case featuring the use of 4D ICE / TEE in combination for guidance ESC 365."
+    },
+    {
+      "title": "ESMO Advanced Course on Artificial Intelligence 2027: Lugano - European Society For Medical Oncology | ESMO",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU296RWNQbVVaenpKZmZ0cTJmdnQ3dDl5VXhFWm9nZ3ctYVpJaTBvcmZvTl80MXJ6NWtpdE9zREhPdUNLUHJpUFpYUHZjUExOdU1YWDhLV3pLc3VmOG13M2E1ZWZnbGpsSGhORmpPX2M1eDI0NWlHcWtVd0NMenNpLVpPTHlWbU4tQ2RHQVhvMXU4aHlRTEJ4UUh5NWpyZw?oc=5",
+      "date": "2026-11-21T21:05:50Z",
+      "source": "ESMO (onkologia)",
+      "confirmed_by": 1,
+      "summary": "ESMO Advanced Course on Artificial Intelligence 2027: Lugano European Society For Medical Oncology | ESMO."
+    },
+    {
+      "title": "ASTRO Urges EviCore to Restore Low-Dose Radiation Coverage - Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMXQ5OU1oNzlSLU8wNTAyVmtmXy1aMzRqM3VnYkxPY21YYXc4MGwtMGhTdEpaSExqQTFJUGdMTTFqUGN0WnJFWHJmNlJJS2d4emZNcUJxVmZqMW1GenZxNlJFQy15M3BmYmpMU3oxRS1fTlpZekNMQUtVbVBmQVBLak42MWdVZXZ6bUZzZFpCblJ0dmphWncxU21NN2pEdw?oc=5",
+      "date": "2026-11-21T04:51:12Z",
+      "source": "Wytyczne kliniczne",
+      "confirmed_by": 1,
+      "summary": "ASTRO Urges EviCore to Restore Low-Dose Radiation Coverage Wisevoter."
     },
     {
       "title": "ASTRO urges EviCore to restore low-dose radiotherapy coverage - AuntMinnie",
@@ -1078,20 +1094,20 @@
       "summary": "Narodowy Program Zdrowia 2027-2036 pomija kwestie kadr, wycen świadczeń oraz stomatologii NIL."
     },
     {
-      "title": "The Obesity Society Honors Dr. Amanda Staiano for Pediatric Obesity Research - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbGpqNGxBaFQxdHpMLXg1ZkI3NGNHV1JxWk9rUWVCQ2hkbENtdnZXcjdNRk55ZS1lRzJHcmlzc1FmT2F4V1Y4UHp3MlhzbjJmWkY5NDVENEljdDlNdE9mNFd1bXVUYTFfZS1yUzFJSEhSQXpLVmFiOUE5a3VYNjVJSXdTSm5fRFE4SWxHa0dVWW85NTJrOWM0RkE1R1FCZHA0aWc?oc=5",
-      "date": "2026-11-20T06:46:06Z",
-      "source": "Wytyczne kliniczne",
-      "confirmed_by": 1,
-      "summary": "The Obesity Society Honors Dr. Amanda Staiano for Pediatric Obesity Research Bioengineer.org."
-    },
-    {
       "title": "Altru Joins AHA Lipid Management Initiative | Grand Forks - Midwest Medical Edition",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONkxBX1J5d2Z6TlNvZDdnQjJfUGtlX0Rqcl9fN1dHVEtEcXcwM1hlYXBXcHVoV1R4b202czhKbkhYN0t1YnlQQzMyajdXNk1zajJUV1gxR25nS2ZmZHJUZW1OSzVmLXJvRTRpdmdMQTVFa0hYbF9lTTNJakkzYlhzNmc1Zm10T3hFaTFB?oc=5",
       "date": "2026-11-19T15:21:17Z",
       "source": "Wytyczne AHA/ACC",
       "confirmed_by": 1,
       "summary": "Altru Joins AHA Lipid Management Initiative | Grand Forks Midwest Medical Edition."
+    },
+    {
+      "title": "European Parliament backs key priorities advocated by ESMO for cancer research and innovation - European Society For Medical Oncology | ESMO",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZWpjXy1CZUtPdm9RNklzRTRNbmlYNDJPQkdjNlh0UXhkVUR6Q3lwNHBrTy1yVmQxeWdERlJJNVBLYkQ3eUJfQ2p6bDFwNmVmZnh4cjIxWktlYzFPZi1Bd2Qyb19MdElJWDU1RVNfeTgyUVpiWmZUWWcxVmstNmVpdEJ0dlFQUXltU3hwYldYc1QxWVFBX25sNE9jaUdtZXlkRjZTWDlqdm5rT2RTc0JacmMyYkJpdTVSYlpkNmtsRHlqOWEzUTdqMGFCMFptWWR6Q2k2OXdWSQ?oc=5",
+      "date": "2026-11-19T08:40:12Z",
+      "source": "ESMO (onkologia)",
+      "confirmed_by": 1,
+      "summary": "European Parliament backs key priorities advocated by ESMO for cancer research and innovation European Society For Medical Oncology | ESMO."
     },
     {
       "title": "Rozporządzenie Ministra Zdrowia z dnia 18 listopada 2026 r. zmieniające rozporządzenie w sprawie świadczeń gwarantowanych z - Dziennik Ustaw",
