@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-02T10:17:48Z",
+  "last_updated": "2026-12-02T10:21:35Z",
   "poland": [
+    {
+      "title": "Raport refundacyjny - Narodowy Fundusz Zdrowia (NFZ)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNem5hMU1xRjVSeEo3NjZqd2llOUJsWWJqU0FZMXpmR3pESmJELUpZMFFpbHYyNWRwZW81QmJOeWlzTE9YMW5xWTRQb1hueFd4XzYzb1JYSzNUNHFfMUkyWVZnemY2ejM3Z09qRFdwV3BKT0xDZDZOQ0h5SzBkUXp4dUd2a3FQbUFISDRlbjd3?oc=5",
+      "date": "2026-12-02T10:17:09Z",
+      "source": "Narodowy Fundusz Zdrowia",
+      "confirmed_by": 5,
+      "summary": "Raport refundacyjny Narodowy Fundusz Zdrowia (NFZ)."
+    },
     {
       "title": "Od 3 grudnia nowe zasady reklamy sklepów medycznych. Co się zmienia? - Alert Medyczny",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORy0tZ0UtTnNIbUFwNjVvV1dfbmtxbXdfVF92NS14bGtWTkVNRHdJRXZzTk43eTg1RVNUdW56Wnh4VlV2VHhUcDlxaUx6U2pjZS0yei1QSk94ZFA1a1Nud0pHSUFoWTdEak9ZVWZmaWNjV1ozQlBfRmpIVEdtM0lHVFM2Q18xbUtYaENScWwyek8wU0NEYWpz?oc=5",
@@ -302,7 +310,7 @@
       "url": "https://ezwm.nfz.gov.pl/",
       "date": "2026-12-02T01:09:51Z",
       "source": "Narodowy Fundusz Zdrowia",
-      "confirmed_by": 3,
+      "confirmed_by": 1,
       "summary": "System eZWM (e Narodowy Fundusz Zdrowia (NFZ)."
     },
     {
@@ -392,14 +400,6 @@
       "source": "Medonet",
       "confirmed_by": 1,
       "summary": "Nie żyje Michael Caine. Rodzina: umarł tak, jakby sobie tego życzył Medonet."
-    },
-    {
-      "title": "Wiadomo, kiedy starzenie się przyspiesza. Zwłaszcza jeden narząd reaguje - Medonet",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQa1p4bFVONzhLOFJxWVA4cHRhZVJ5b3pLbGJXbG5MaE5PWlgzd3VJdGUyZW9zWTM5NFd3VTJFUFo4R3ZOc3ZVUnEzTmlRRzZtS0ZSQU52VUQ2b3RsTEVZWnU3eGpZSUpOWHd5dVlpaW94Yjg2a0p3TFNGTjAtdHpVNVNKdEZtaXpQVmJXMDJLT3ByWjBoeTI3NUpoT0NwcEkzMktnNVpYZmdyd3NwVjBIOFRQSlFiRkhyNVZvOXJTN1h5WWhLMFZ6VHc3YzIwSWJ5NkthRDFlVHl3Y0FEc2hyNg?oc=5",
-      "date": "2026-12-01T18:05:02Z",
-      "source": "Medonet",
-      "confirmed_by": 1,
-      "summary": "Wiadomo, kiedy starzenie się przyspiesza. Zwłaszcza jeden narząd reaguje Medonet."
     }
   ],
   "world": [
@@ -806,12 +806,12 @@
   ],
   "guidelines": [
     {
-      "title": "What Brazilian Cardiology Guidelines Reveal - Medscape",
+      "title": "Why Guideline Adherence Remains a Challenge - Medscape",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY2VuM0xnc3BSbEpySVF3eEU4Y0Z6WUVfeklzdFdQaHB4SHdZVVBhcmxVSVFyMHdNNW0yN2VjMGpXVzVxcGNXMV82SzNwdFhxUXpwVjQ4SldPd25CWmVJU2dkbTJ3dDVFSUo2ZU02akpjdm9Ybl9RT0lMOHd2RUJHT1JUZ1M2djJxV3RCTy1SSWNuU2RzSXc?oc=5",
-      "date": "2026-12-02T07:18:43Z",
+      "date": "2026-12-02T07:18:38Z",
       "source": "Wytyczne AHA/ACC",
       "confirmed_by": 1,
-      "summary": "What Brazilian Cardiology Guidelines Reveal Medscape."
+      "summary": "Why Guideline Adherence Remains a Challenge Medscape."
     },
     {
       "title": "CaRi‑Heart for predicting cardiac risk in adults with suspected coronary artery disease - NICE website",
@@ -836,6 +836,14 @@
       "source": "Wytyczne kliniczne",
       "confirmed_by": 1,
       "summary": "New Findings Challenge the Standard of Care in Endocrine Therapy Planning for Patients with Early-Stage, HR+ Breast Cancer BioSpace."
+    },
+    {
+      "title": "Szkolenia zewnętrzne - NIL",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaWdMMUc1Y3ZwUkxLMjFQblZVVDMyMmkwSXROenJFVDVyM29vX08wTHZHNEtWMjRhN1hDdC1Jcm1WbmJpNG1kWTdQa1NmMy1PSWhMdldXUHV3RTFfandpY2ZiclFDSUJSMk45SGJySU9VQkV4TUpwY0hjT08xa1FRbXNMd2REVTZ6U2R0V1VmbHV1M3NhbWlsZ3N5M2EyQmQyZ05kNHJjTW1qMXRkX0o0aUQ4YnF3NzNWV1pXaEE0RUNmQXBpWDg4ZUxqeU4ybFRPTHVXdGhtaw?oc=5",
+      "date": "2026-12-02T00:57:17Z",
+      "source": "Naczelna Izba Lekarska",
+      "confirmed_by": 1,
+      "summary": "Szkolenia zewnętrzne NIL."
     },
     {
       "title": "Roboty medyczne, sztuczne narządy i przyszłość leczenia - NIL",
@@ -1074,7 +1082,7 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kN3dYOEJ5aDRnOFFzdFFWQWhBX1NTa2diaW13WHZaamZxdVE5cDNPV2hMbkZFV3VOdGhYZ2w0elE4NFp3ZWVEWWNIekNRY2FGZWhGQ09qS2RoeFUzNW50dTFXbmxNZUNKVGc?oc=5",
       "date": "2026-11-30T08:00:00Z",
       "source": "CDC (rekomendacje)",
-      "confirmed_by": 4,
+      "confirmed_by": 2,
       "summary": "Weekly US Influenza Surveillance Report: Key Updates for Week 46, ending November 21, 2026 | FluView Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
@@ -1094,14 +1102,6 @@
       "summary": "American Heart Association Journals: Guide CASRAI."
     },
     {
-      "title": "TRUE-T - From Biomarker Discovery to a Digital Pathology (DP) - Artificial Intelligence (AI) - based, Lab Developed Test (LDT) and subsequent clinical accreditation - ESMO OncologyPRO",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPcnpITXkwcDByLXNNSmppc0o1X3BDTmFQaTc3WWxhQktnRVB5bUhZQXh1YzZzRTFrOE9USkw2b1lBTnVTaGVLUS1LbkZET0tveGFQdVFBck5lUXE5a2tDRFFkdmloekt4WkNLUl9UdkJrSExTSkEydkdXSW9haFN0aG9oa3pYT2R2ZEhtRV9QbVZMWm0yZ1h4UzVRbDhPT0VJNkdhYWljSEVmVDlxVjBHbmJpOVAxZFRhVEdCZnNqQ3lVamNEN1l4VUc0UzdhWTV4U21tTmpBcmNrR29XNkk1MUtTa0JsWmtQSFBabXpmUm1ETXhMZGlFV2dOaC01YVY0QkhXZmZCazlydGRwYTNxeGdCeUszMDVwYi1tNW13?oc=5",
-      "date": "2026-11-27T16:10:21Z",
-      "source": "ESMO (onkologia)",
-      "confirmed_by": 1,
-      "summary": "TRUE-T - From Biomarker Discovery to a Digital Pathology (DP) - Artificial Intelligence (AI) - based, Lab Developed Test (LDT) and subsequent clinical accreditation ESMO OncologyPRO."
-    },
-    {
       "title": "Recommended Actions Based on Blood Lead Level | Childhood Lead Poisoning Prevention - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xeHdxdnI3NGZYY1J0bGZMblduaDZONHhOSVRreDUtZU56OUg5WkVKWEQyc2lfS2h6V2ZwMTBUalh2dEJDZ2Y2dXRXY3Q4eDdQVWlHVm5VazJ5RnRtc1JDNjFfYXZ1SkNYMzFJQnNyT1liNzJKazV3?oc=5",
       "date": "2026-11-27T08:00:00Z",
@@ -1114,16 +1114,8 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ISWtkcENaRV9aTVJMVHBHUldQSWtBQlZ4ZFlFTlhocUxsaGQ5SEFVZmpJZDgtakg4WFZ2SHl5T3lUcTkxZ1hRajljV1h0M0dMYVB6X2tuRkhTZXR6bTcwQ3dxUlc5UndQV0phTWV1TQ?oc=5",
       "date": "2026-11-27T08:00:00Z",
       "source": "CDC (rekomendacje)",
-      "confirmed_by": 4,
+      "confirmed_by": 3,
       "summary": "CDC/STRIVE Infection Control Training Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
-      "title": "ESMO Review: Lower GI Cancer 2026 - European Society For Medical Oncology | ESMO",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUTG5URlQyOVpqeXhjY0laSzFYMjFJUnR6Ymw3SU5zVV9UVnN5dUhNR1ZpWHBZQlhyMGZ0RU0zREdVZm9Iak9YQkoxMXJvYUUwZzF6ZWZ5QTNuSGhUa2ZvSEttald0M2tXRWZ4TXJ5aEpMQTlHdURVM09jcWpDcjQ?oc=5",
-      "date": "2026-11-27T04:42:52Z",
-      "source": "ESMO (onkologia)",
-      "confirmed_by": 1,
-      "summary": "ESMO Review: Lower GI Cancer 2026 European Society For Medical Oncology | ESMO."
     },
     {
       "title": "AI Helps Spot Unsuspected Cancers in the Lungs on Routine Chest X-Rays - European Society For Medical Oncology | ESMO",
@@ -1134,12 +1126,28 @@
       "summary": "AI Helps Spot Unsuspected Cancers in the Lungs on Routine Chest X-Rays European Society For Medical Oncology | ESMO."
     },
     {
+      "title": "Clinic Develops Multidisciplinary Clinical Guideline for Care After Pediatric Cardiac Arrest - HCPLive",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa0sxLXJOQ0xvdjgzRDNBeUxRY1hJemVMOTJFTmx1dzNFOVRJcUVKMnUtcGRkYnZFUG85aHA3WDRwdFI3X1EyOUdIbUFMYmJMYTV1WXk4SW5GQWk3QlhDT25wb0FYSWhXelBiVFFpaGl0YUpvQmgwdWVpMTRwbTd4SnpyS1JoVlA1bTlXYl9oTzBvVGtXQ25BRm5hd2JxenFhb21Va1BMY3NPVnRIdkUtb1pBamJXMTUwTlRNenRn?oc=5",
+      "date": "2026-11-26T15:29:58Z",
+      "source": "Wytyczne AHA/ACC",
+      "confirmed_by": 1,
+      "summary": "Clinic Develops Multidisciplinary Clinical Guideline for Care After Pediatric Cardiac Arrest HCPLive."
+    },
+    {
       "title": "FDA approves bezuclastinib in combination with sunitinib for advanced gastrointestinal stromal tumours - European Society For Medical Oncology | ESMO",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNT3gtVDlVeDJxU2FRUHQ0b2paYjVCVW9aTXg3ZHM4S3VhelVkbVRyaUlNam44MmxfSS1WNEVoWkdTNXZXamZ6NTlCcjBFV2VfSlJCdHNpcnk3S1gteEtWekFET3VsTndHb3JldzZ5M2RNQ0laUkE4V1pTVnIxMXo4WTNpdXZidmFEamttNkp4cG96VWJhekpJVG1POVNobmhXVHVjU1FpYm1sdmdLU29zQkRqTDJMdXBFTmUyRkVJSnBCeGNyRHRFenhOTXFfdVhWWDJqSnY2eGtYTldybk1FbW1tVQ?oc=5",
       "date": "2026-11-26T08:00:00Z",
       "source": "ESMO (onkologia)",
       "confirmed_by": 1,
       "summary": "FDA approves bezuclastinib in combination with sunitinib for advanced gastrointestinal stromal tumours European Society For Medical Oncology | ESMO."
+    },
+    {
+      "title": "First-line ivonescimab shows encouraging activity in thymic carcinoma - European Society For Medical Oncology | ESMO",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaHdRSTd2Nzd6cFUzRTdmRGxOSUJySG9kQlBmMDVOUkN2TmdvMEFUVm5aNlc4dWlIZmh1dno1QVBEbGQwQ3FMQm81SURZbHM0UjNERktpV0hKMkpOQUtrTGEtRTJMbHo5QmhuSnA4TXo1aGpFUmpCbmFMbHYyX0pZMFcxMXhoN1BCNFdtLTBKQlVmS1FVV3BLWDNEN1lrR2k0enYtb1d1YXM4TVd2RE9zMHlGMGFwV0k?oc=5",
+      "date": "2026-11-26T08:00:00Z",
+      "source": "ESMO (onkologia)",
+      "confirmed_by": 1,
+      "summary": "First-line ivonescimab shows encouraging activity in thymic carcinoma European Society For Medical Oncology | ESMO."
     },
     {
       "title": "Differences Between Urban and Rural Counties in Pregnancy-Related Deaths — United States, 2015–2024 - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1174,14 +1182,6 @@
       "summary": "ESC Statement on roadmap on women's health European Society of Cardiology."
     },
     {
-      "title": "American Heart Association Recognizes Hilo Benioff Medical Center - Big Island Video News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ1MxMWZmTGVDUktXSTVoR1ZmS3lWanI0TDVXUDJpZ0xuMUFySnl4WFBXQ0pRbV9MYnhDOWlwWWdzOVRKUjRfdXRFZWJqNDdZcjZvZW5hMEQ3WUZEUks5bGhRdm8yU3JMMzBDdDFabEE0SU4yZFNfQUJyenRXOFVoWi1uMnQ4VTJScVdvVWo5Z3VBOEdMWmJTbkRKbi05ekJ1UXJvZkU1ZHVjcjA2RFZYZ2N3?oc=5",
-      "date": "2026-11-24T07:58:26Z",
-      "source": "Wytyczne AHA/ACC",
-      "confirmed_by": 1,
-      "summary": "American Heart Association Recognizes Hilo Benioff Medical Center Big Island Video News."
-    },
-    {
       "title": "Late-Breaking Science Submission Rules and Guidelines - European Society of Cardiology",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaU5UbUVUSHV2SDkyU29ONXMtRG42Z2p0X1JwUzh4b19nV24wMFpmMEZELUJmU25McXFjOEVBaFlnZlIyckdVMENscUZtRHJHQl9mZlVjbEM3WGZ3ZngwbWp0SmZWaXdlS3ZnWnBzUjRfb3BoWGUwMGk1UllVS1UxMWNGUkEzNW1rNXB5Zy1nM0JkTTMtdHk2YjZZQmFXcjBrSW5hYmxEV2ZIM1V4QVZCLVN6SGtEaWVqUnF1djRmQ0lGdk9oLS1lNENGc0t2ZDhNNzRFZ3BhQURmbmU3QkVGVGZWbjBQdw?oc=5",
       "date": "2026-11-20T23:36:11Z",
@@ -1190,20 +1190,20 @@
       "summary": "Late-Breaking Science Submission Rules and Guidelines European Society of Cardiology."
     },
     {
-      "title": "ASTRO urges EviCore to restore low-dose radiotherapy coverage - AuntMinnie",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQzVsbkU2T2NJcDR0S2FaUjhnMlFnVGxhM2pTMUd6SHVxRW5wOFAzSVFhRUFxZVVOWFFhWV92UmxETk9DOTJDR292cm1HcWJEWk1XamxsX2NIaV9iVl9NRjEwM3RCSkNYMWhkbTNtMVQ5TFZSZE9GY0Fqb2J5YmFqaUhvR1pyOUpuZTJ5eXdlUWNSaG52T21hTmtuMUxpcjNfNVZmQlBqdEVDdXg4RzNEaEYwU2daLXVpMHBZQUJsVlVNT096d3oxRXF4NHg1Y0VpU2tpcW5oNS1nZw?oc=5",
+      "title": "Coronary artery calcium testing may not be necessary for everyone - News-Medical",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUEp1bVdBdEFlZkdrMWRmMENoZndyaTJ2cWp5OGx4R01mNjByMGlJRkFyMFZjTE5vMHhIZTRaQmxoa3NHb01oY2thZ21OU1NlQjN0Q21ZMS1RNWhyRFozakpoVFJXZG83U1RrcndoQzBrUDZ0Q2JXYzlWRDFzZ3NCcHo1LTZyNE9uT2lialk0ZnlhQ0JyN2MxODBqdERCMGF1RXdwdEtsaWpOWW9pU0JjV0tiWQ?oc=5",
       "date": "2026-11-20T08:00:00Z",
-      "source": "Wytyczne kliniczne",
+      "source": "Wytyczne AHA/ACC",
       "confirmed_by": 1,
-      "summary": "ASTRO urges EviCore to restore low-dose radiotherapy coverage AuntMinnie."
+      "summary": "Coronary artery calcium testing may not be necessary for everyone News-Medical."
     },
     {
-      "title": "The Obesity Society Honors Dr. Amanda Staiano for Pediatric Obesity Research - Bioengineer.org",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbGpqNGxBaFQxdHpMLXg1ZkI3NGNHV1JxWk9rUWVCQ2hkbENtdnZXcjdNRk55ZS1lRzJHcmlzc1FmT2F4V1Y4UHp3MlhzbjJmWkY5NDVENEljdDlNdE9mNFd1bXVUYTFfZS1yUzFJSEhSQXpLVmFiOUE5a3VYNjVJSXdTSm5fRFE4SWxHa0dVWW85NTJrOWM0RkE1R1FCZHA0aWc?oc=5",
-      "date": "2026-11-20T06:46:06Z",
+      "title": "AI-Assisted Auditing Reveals Gaps in HNSCC Guideline Adherence - Physicians Weekly",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRzVrWTE3RElnRFpzMGJtYjR4S2hpaTBVSnFWNW4xV0hQWkJmTlN2aG8tV1U5V1RGakNaaDZzWGpoZy1lT1U5Y2JvenNVWmhvZkRCdjl5Y1lNVDlMTUVwbF9SakhrLXVDeWdHWFdpMG9OZ05NYWJIdkxMOHVTQ0wtQ25xVmpRbTBvd2laZXBQenRfLW12V0kwMjBveEp3TU14OXc?oc=5",
+      "date": "2026-11-19T08:00:00Z",
       "source": "Wytyczne kliniczne",
       "confirmed_by": 1,
-      "summary": "The Obesity Society Honors Dr. Amanda Staiano for Pediatric Obesity Research Bioengineer.org."
+      "summary": "AI-Assisted Auditing Reveals Gaps in HNSCC Guideline Adherence Physicians Weekly."
     }
   ],
   "epidemiology": [
@@ -2232,6 +2232,14 @@
   ],
   "daily_top5": [
     {
+      "title": "Raport refundacyjny - Narodowy Fundusz Zdrowia (NFZ)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNem5hMU1xRjVSeEo3NjZqd2llOUJsWWJqU0FZMXpmR3pESmJELUpZMFFpbHYyNWRwZW81QmJOeWlzTE9YMW5xWTRQb1hueFd4XzYzb1JYSzNUNHFfMUkyWVZnemY2ejM3Z09qRFdwV3BKT0xDZDZOQ0h5SzBkUXp4dUd2a3FQbUFISDRlbjd3?oc=5",
+      "date": "2026-12-02T10:17:09Z",
+      "source": "Narodowy Fundusz Zdrowia",
+      "confirmed_by": 5,
+      "summary": "Raport refundacyjny Narodowy Fundusz Zdrowia (NFZ)."
+    },
+    {
       "title": "Global Digital Health Forum 2026 - World Health Organization (WHO)",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa3ZWSTh3d1RZQmJueGVmV2sxeFh6NFVxQ2JjcU5SV1UtSmd2QXVaWkVFSXo2cDBhME56N0RUMDdZclkxdzNFRG92b1k5bEtNenl1ZmptaXZ2ME1MNjhRbW81UlRscXBMU1lBWTJuaHlpN3pvWkdKVWVCV2h3U2dqaWR4MVhPM2hwSWVMeElZUE8xeEVEYl80TXo3cDJUbWFEekhHN0JHWQ?oc=5",
       "date": "2026-12-02T10:01:13Z",
@@ -2254,14 +2262,6 @@
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "WHO Health Emergencies EPI-WIN webinar: Safeguarding communities: social and economic protection in all-hazards emergencies World Health Organization (WHO)."
-    },
-    {
-      "title": "WHO launches new learning programme on heat and other environmental risks for health - World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb1FyTmNvdmtTRzdGWkNIUzZENFlyR0FFdkpBMkNZbUhhMkR1bzJmNExoVjBtUEYtTXJpVnRVQ19YTnJvSFlMZ1hrYV82clIwdDB0VWZHQXBHMmk4SWcyRW0tSEgxS2luSllhR2V6dXBXTHd4MEdFTDJaT1czWDZrbTZMdHRwUDNSeldtVDlwR2xXMzltR3FWdjVidk50aUdadngwWVBsVHd0WElmbUo1VTIycXJnS2FUektXVnFEUzdoRjQ?oc=5",
-      "date": "2026-12-02T09:25:03Z",
-      "source": "WHO Disease Outbreak News",
-      "confirmed_by": 1,
-      "summary": "WHO launches new learning programme on heat and other environmental risks for health World Health Organization (WHO)."
     },
     {
       "title": "From alerts to action: strengthening early warning and disease surveillance in the Federated States of Micronesia - World Health Organization (WHO)",
