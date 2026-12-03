@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T07:50:24Z",
+  "last_updated": "2026-12-03T07:54:25Z",
   "poland": [
     {
       "title": "Od 3 grudnia znikają lata prawnego dualizmu. Sklepy medyczne zyskują prawo do reklamy wyrobów medycznych - PolitykaZdrowotna.com",
@@ -404,9 +404,17 @@
   ],
   "world": [
     {
+      "title": "Global Digital Health Forum 2026 - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa3ZWSTh3d1RZQmJueGVmV2sxeFh6NFVxQ2JjcU5SV1UtSmd2QXVaWkVFSXo2cDBhME56N0RUMDdZclkxdzNFRG92b1k5bEtNenl1ZmptaXZ2ME1MNjhRbW81UlRscXBMU1lBWTJuaHlpN3pvWkdKVWVCV2h3U2dqaWR4MVhPM2hwSWVMeElZUE8xeEVEYl80TXo3cDJUbWFEekhHN0JHWQ?oc=5",
+      "date": "2026-12-03T07:46:12Z",
+      "source": "WHO",
+      "confirmed_by": 1,
+      "summary": "Global Digital Health Forum 2026 World Health Organization (WHO)."
+    },
+    {
       "title": "Integrating Mental Health Care Into Rare Disease Medicine - Medscape",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbncyT2pXWFA3cE1Rd21rSTE4UmpBLXdtdTdEb2hvUG1DUV9Vc1Jfc3lOdHRteU1LbWdlQldJOU1fdEQ0U3RiNFF1NkhSblFGX3lVd0ZuQmxlUmdIX09mY1NEeEZpTE5GbG8xRWJHTHNKV0paZzE1RUhnN2N0VzNLWHI2T3FjTDJJdXBQMWY0ekkxcXBlc1VxbGZHNU1UdUZZY1V5Mg?oc=5",
-      "date": "2026-12-03T07:36:27Z",
+      "date": "2026-12-03T07:37:55Z",
       "source": "Medscape",
       "confirmed_by": 1,
       "summary": "Integrating Mental Health Care Into Rare Disease Medicine Medscape."
@@ -794,14 +802,6 @@
       "source": "Medscape",
       "confirmed_by": 1,
       "summary": "ITP Diagnosis Requires More Than a Low Platelet Count Medscape."
-    },
-    {
-      "title": "Mandibular lytic lesion with concomitant hypercalcaemia: diagnostic and therapeutic challenges - BMJ Case Reports",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VRmxIVFhMYk1KdnZDVzYwR3B0cndQdjJQNC1hMkVrZDlXb3NleGNkc0x1TW5zTUd1LU5TYkhyV3l0cmpDZzZUMDAxdVk2cXRTVlNLTC12ZXFaeERMY2c?oc=5",
-      "date": "2026-12-02T12:07:34Z",
-      "source": "The BMJ",
-      "confirmed_by": 1,
-      "summary": "Mandibular lytic lesion with concomitant hypercalcaemia: diagnostic and therapeutic challenges BMJ Case Reports."
     }
   ],
   "guidelines": [
@@ -1208,6 +1208,14 @@
   ],
   "epidemiology": [
     {
+      "title": "Global Digital Health Forum 2026 - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa3ZWSTh3d1RZQmJueGVmV2sxeFh6NFVxQ2JjcU5SV1UtSmd2QXVaWkVFSXo2cDBhME56N0RUMDdZclkxdzNFRG92b1k5bEtNenl1ZmptaXZ2ME1MNjhRbW81UlRscXBMU1lBWTJuaHlpN3pvWkdKVWVCV2h3U2dqaWR4MVhPM2hwSWVMeElZUE8xeEVEYl80TXo3cDJUbWFEekhHN0JHWQ?oc=5",
+      "date": "2026-12-03T07:46:12Z",
+      "source": "WHO Disease Outbreak News",
+      "confirmed_by": 1,
+      "summary": "Global Digital Health Forum 2026 World Health Organization (WHO)."
+    },
+    {
       "title": "Report describes 5 human avian flu cases in Oregon, Washington - CIDRAP",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeUVZYnFtNlJfbnlRM0liaDdaLXVsVHA1MmZYa1VEaGgzdDJIS3hLUTVBS3MxeWhYZmhHTHk4ODd4Ui0yaWhHY2JMbFFIZnBablRGQjUzWERVYTlKYnhKX1pub3dLRFYyNnJsU1V3dW8tUHdCTmhDSUFsTGhYakFNYmlQeTVBS3FhSEp6MkVkUGJQX09aNXNwUS1wb3ZELURxRmR5WlFGT2U1VEF4ZWdN?oc=5",
       "date": "2026-12-02T20:28:46Z",
@@ -1314,7 +1322,7 @@
     {
       "title": "WHO Health Emergencies EPI-WIN webinar: Safeguarding communities: social and economic protection in all-hazards emergencies - World Health Organization (WHO)",
       "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQVGpwNU01eUFDRW9wSmFnNmhFYkZyTWJRcWZTcEV2YWJxUng4aEhYbzRpY2JicmV0YUxEUU1hUGg1TldiSWNsV1U4MGtTZnhFMG5KWTRtX2thM2d4d1NjZ2dSTEV4UU5FZHhTeWMwVXRMclRKSlFVbXUwVDhxSHgwQkRIZjNLM2N5ZEQ3aTQzOVU4ZFd4U0JVa0FsRThIdkYwajdYYlBnLUxyZXJ0WnluaWdIUWtESlZjNnNMV0dMM0ZmWW0tSGduYlBtQlVXWmRYaGp4YjJuTU93TnBUT2ZjY09QUHc1MnVUaG5nMWtCVUZ4U1FkQ2tMQlN4bElFT3VQOURYemhvbXpWTE5HeDdycUU0dXpiU2R0cUlXcFF3?oc=5",
-      "date": "2026-12-02T11:49:47Z",
+      "date": "2026-12-02T12:00:00Z",
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "WHO Health Emergencies EPI-WIN webinar: Safeguarding communities: social and economic protection in all-hazards emergencies World Health Organization (WHO)."
@@ -1334,14 +1342,6 @@
       "source": "ECDC",
       "confirmed_by": 2,
       "summary": "Data visualisation for 2025 HIV and AIDS figures European Centre for Disease Prevention and Control (ECDC)."
-    },
-    {
-      "title": "Global Digital Health Forum 2026 - World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa3ZWSTh3d1RZQmJueGVmV2sxeFh6NFVxQ2JjcU5SV1UtSmd2QXVaWkVFSXo2cDBhME56N0RUMDdZclkxdzNFRG92b1k5bEtNenl1ZmptaXZ2ME1MNjhRbW81UlRscXBMU1lBWTJuaHlpN3pvWkdKVWVCV2h3U2dqaWR4MVhPM2hwSWVMeElZUE8xeEVEYl80TXo3cDJUbWFEekhHN0JHWQ?oc=5",
-      "date": "2026-12-02T10:01:13Z",
-      "source": "WHO Disease Outbreak News",
-      "confirmed_by": 1,
-      "summary": "Global Digital Health Forum 2026 World Health Organization (WHO)."
     },
     {
       "title": "WHO launches new learning programme on heat and other environmental risks for health - World Health Organization (WHO)",
@@ -1588,7 +1588,7 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBscG5aUkdvazE4M0YxbWZPUXFXMHRENkxoRmhWMld2ckdCbVJQNUNJR2lRY3BrYVdWT0FneEhyZzJfSmFxazFGUUlJeTBYd2JfWkxXejAyQUwtQjg?oc=5",
       "date": "2026-12-01T10:23:03Z",
       "source": "CDC Outbreaks",
-      "confirmed_by": 3,
+      "confirmed_by": 1,
       "summary": "Public Health Image Library (PHIL) Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
@@ -2368,6 +2368,22 @@
   ],
   "daily_top5": [
     {
+      "title": "Global Digital Health Forum 2026 - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa3ZWSTh3d1RZQmJueGVmV2sxeFh6NFVxQ2JjcU5SV1UtSmd2QXVaWkVFSXo2cDBhME56N0RUMDdZclkxdzNFRG92b1k5bEtNenl1ZmptaXZ2ME1MNjhRbW81UlRscXBMU1lBWTJuaHlpN3pvWkdKVWVCV2h3U2dqaWR4MVhPM2hwSWVMeElZUE8xeEVEYl80TXo3cDJUbWFEekhHN0JHWQ?oc=5",
+      "date": "2026-12-03T07:46:12Z",
+      "source": "WHO",
+      "confirmed_by": 1,
+      "summary": "Global Digital Health Forum 2026 World Health Organization (WHO)."
+    },
+    {
+      "title": "Global Digital Health Forum 2026 - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa3ZWSTh3d1RZQmJueGVmV2sxeFh6NFVxQ2JjcU5SV1UtSmd2QXVaWkVFSXo2cDBhME56N0RUMDdZclkxdzNFRG92b1k5bEtNenl1ZmptaXZ2ME1MNjhRbW81UlRscXBMU1lBWTJuaHlpN3pvWkdKVWVCV2h3U2dqaWR4MVhPM2hwSWVMeElZUE8xeEVEYl80TXo3cDJUbWFEekhHN0JHWQ?oc=5",
+      "date": "2026-12-03T07:46:12Z",
+      "source": "WHO Disease Outbreak News",
+      "confirmed_by": 1,
+      "summary": "Global Digital Health Forum 2026 World Health Organization (WHO)."
+    },
+    {
       "title": "World AIDS Day 2026: Ending AIDS starts with access - World Health Organization (WHO)",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMjdrUVg4WnF2RDM1enVYZVBsYm9vR1FyTXJLQ3gxdFNwRDItUFNBVjJNNTBGN29IYzlSRkRKR3dtcWw5cWdvMzhVYm92VEVVaVlLNm5ZODVIQ1Vfbm5iMVNQVk9LcGVJYnMtRWF6NjhSd1gza3VrX2pfX21XcXVSeXI2NUY3dERvYjZFaWQ4NmhRRmlGZFE?oc=5",
       "date": "2026-12-03T05:33:46Z",
@@ -2390,22 +2406,6 @@
       "source": "NEJM",
       "confirmed_by": 1,
       "summary": "At the Heart of the Matter NEJM."
-    },
-    {
-      "title": "Comprehensive Cancer Pain Management - NEJM",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE15SUQzMGxjbmF2WVF5RTJIa1U1T1pzR2ZqR2dNMGk3Zi1feGZfbUNHOGJfN3E5NFVyZ29lVVBWVlplZ2tDUDctajdDVVFLdnhOWnpZNWFWQy1aRzVBbV9B?oc=5",
-      "date": "2026-12-03T01:02:54Z",
-      "source": "NEJM",
-      "confirmed_by": 1,
-      "summary": "Comprehensive Cancer Pain Management NEJM."
-    },
-    {
-      "title": "The Case for Shorter Antibiotic Therapy in Orthopedic Infections - NEJM",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kMU04V2lHLVhwdkJ1aHlmX05Hekc2QW5MNzBYQTd4aDF1cDZOUlVGSmV2RzlnQXB5SDgtQk9Gc2R0TEhhak1tYW9NTXJIMzZkdUk5dDU2SmxUZHlkOXc?oc=5",
-      "date": "2026-12-03T01:02:53Z",
-      "source": "NEJM",
-      "confirmed_by": 1,
-      "summary": "The Case for Shorter Antibiotic Therapy in Orthopedic Infections NEJM."
     }
   ]
 }
