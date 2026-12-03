@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T22:11:39Z",
+  "last_updated": "2026-12-03T22:16:04Z",
   "poland": [
     {
       "title": "Nauka, która inspiruje do działania: program „Uczniowie zmieniają cukrzycę” w Centrum Nauki Kopernik - Serwis Zdrowie",
@@ -46,7 +46,7 @@
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQUg1Q3JxN2NvYktYTTNPRFRHZFIxYXlxOUtEUmY0NUlVT18yNWVKVkcyRHUtZ3FGenJEcTZmaVVLUzN2LS1OeEVLOGk1SWlzQlNyN01HLWZCNzBXc2lqVFlac3JRQUlRdVFXTXZZekFVVWRZTnRENkozempYeGFnZUpOZHVubTNGNUFOZE9XRmJEQTRKVkdrTWdUWVRveGFENklZc2ptNEhCejNWY01oeEdJV3h0MEQ2UFFscnh0d0hHMjRueUZ4YTdTZllkVXdrVDFFSUowUnNYaUdZSVZpV1BLd0pyT1Q0ZUFsNG4wMENoQQ?oc=5",
       "date": "2026-12-03T19:00:00Z",
       "source": "Puls Medycyny",
-      "confirmed_by": 2,
+      "confirmed_by": 1,
       "summary": "Sejm za poprawkami Senatu do ustawy refundacyjnej. Będzie ograniczony dostęp do kodów ICD-10 Puls Medycyny."
     },
     {
@@ -70,7 +70,7 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdlVzS2dtMjVodVQxc19JVG1HZXlpb3ZnclRrbHZld0JMYUZ5dC1DXzlhQWJZU3Mzc3c4Y2RVMXBQUi1aamVaekR6R0JtejRTQkN5enNYM3p4SHozcHpKX0hvbkFFVDN3RHBrNDNINm0yMXFSOFlJRHZCejNDZFRzUjRCM3Z5T1FQa1ZxRTBxNEJFUlZiUnpnZ0Rxd181ZTRTWlk5TGg0QlllUWF5cmF6aTVwR3Q3Yl9McDJRVEtR?oc=5",
       "date": "2026-12-03T18:39:00Z",
       "source": "Puls Medycyny",
-      "confirmed_by": 4,
+      "confirmed_by": 3,
       "summary": "Szczepienia przeciw COVID-19 ponownie w centralnej e-rejestracji Puls Medycyny."
     },
     {
@@ -476,6 +476,14 @@
       "summary": "Conference MDAngle: ASH 2026 Multiple Myeloma Medscape."
     },
     {
+      "title": "Wegovy is recommended for NHS patients with serious fatty liver disease - The BMJ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wVFh2SjZzU0NmRldqalljRWFnMjRnMmNMUzBQeWZRZ2poOUJVcGV1YnByT0ZfcXhHMlVhSF9VaG56WkF5cGQzVFpOYXV6OUk2R3JqNndaLVA3WnM?oc=5",
+      "date": "2026-12-03T15:58:38Z",
+      "source": "The BMJ",
+      "confirmed_by": 1,
+      "summary": "Wegovy is recommended for NHS patients with serious fatty liver disease The BMJ."
+    },
+    {
       "title": "Nobel omissions . . . and other stories - The BMJ",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wWG9MSVhsbWFSTC12NDFCMWswUVYxWVJEbUFxNUMzZ0FEeU45OURVc00xUWR1bC1GSG5tWmRhZ0tHSzk3TlROYkJyOWdNMk9VTmFTUVdXU0t0Mkk?oc=5",
       "date": "2026-12-03T15:58:21Z",
@@ -794,14 +802,6 @@
       "source": "WHO",
       "confirmed_by": 1,
       "summary": "Ending violence against women means including women with disabilities World Health Organization (WHO)."
-    },
-    {
-      "title": "Global Digital Health Forum 2026 - World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa3ZWSTh3d1RZQmJueGVmV2sxeFh6NFVxQ2JjcU5SV1UtSmd2QXVaWkVFSXo2cDBhME56N0RUMDdZclkxdzNFRG92b1k5bEtNenl1ZmptaXZ2ME1MNjhRbW81UlRscXBMU1lBWTJuaHlpN3pvWkdKVWVCV2h3U2dqaWR4MVhPM2hwSWVMeElZUE8xeEVEYl80TXo3cDJUbWFEekhHN0JHWQ?oc=5",
-      "date": "2026-12-03T07:46:12Z",
-      "source": "WHO",
-      "confirmed_by": 1,
-      "summary": "Global Digital Health Forum 2026 World Health Organization (WHO)."
     }
   ],
   "guidelines": [
@@ -1932,20 +1932,20 @@
   ],
   "pharma_market": [
     {
-      "title": "Prenatal Exposure to ADHD Medications Not Tied to Neurodevelopmental Disorders - Drugs.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN2VnWkNfc1lVTGVSQ0hTVGJKVzM3dXVpek9Ta19XSmxnSE5rMG9XYmxhMW5hREdsejFUWTlLQlJaRE14UkxFOFJQT2JuMnJHQXFqdWpPVlN1WlZLZGFMRjc5WGlwMGI0cU02SVNCWUFTUFZtQ3RmVU93M2hubklMYVdQSzZ1Q3pidWFCWEtWY2pvaDQxREZpQW1lMkRnbU4t?oc=5",
-      "date": "2026-12-03T20:19:00Z",
-      "source": "Drugs.com",
-      "confirmed_by": 1,
-      "summary": "Prenatal Exposure to ADHD Medications Not Tied to Neurodevelopmental Disorders Drugs.com."
-    },
-    {
       "title": "Study Explores Vision Health Trends in Diabetes Over Two Decades - Drugs.com",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRk9NeFZSWmF4TTVmdjBtSzVJT3pkSlBITVd1dHBuVzlaU2xvTncyQWhOZ0RaaUN2NmRDci1ZRVJJUUhBZi1Rd0JzUHo1R3N3N29Xd21iT3V6UzJ4a3UzbnRIWVBabERjQ2FDVXk5MW12RHd0NFNjYTJBVHA4S2NaMVVpSV9PcUZiaGwzOXFLTFhQaGZ3VHdydkNDRlhqWXVXUHc?oc=5",
       "date": "2026-12-03T20:19:00Z",
       "source": "Drugs.com",
       "confirmed_by": 1,
       "summary": "Study Explores Vision Health Trends in Diabetes Over Two Decades Drugs.com."
+    },
+    {
+      "title": "Prenatal Exposure to ADHD Medications Not Tied to Neurodevelopmental Disorders - Drugs.com",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN2VnWkNfc1lVTGVSQ0hTVGJKVzM3dXVpek9Ta19XSmxnSE5rMG9XYmxhMW5hREdsejFUWTlLQlJaRE14UkxFOFJQT2JuMnJHQXFqdWpPVlN1WlZLZGFMRjc5WGlwMGI0cU02SVNCWUFTUFZtQ3RmVU93M2hubklMYVdQSzZ1Q3pidWFCWEtWY2pvaDQxREZpQW1lMkRnbU4t?oc=5",
+      "date": "2026-12-03T20:19:00Z",
+      "source": "Drugs.com",
+      "confirmed_by": 1,
+      "summary": "Prenatal Exposure to ADHD Medications Not Tied to Neurodevelopmental Disorders Drugs.com."
     },
     {
       "title": "Auchincloss and colleagues propose suite of bills to boost biosimilar, small molecule use - Endpoints News",
