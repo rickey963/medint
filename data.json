@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T10:18:48Z",
+  "last_updated": "2026-12-03T10:22:54Z",
   "poland": [
     {
       "title": "1,8 mln zł kary dla Juice Plus+. UOKiK wykrył nieprawidłowości w sprzedaży suplementów - Alert Medyczny",
@@ -1106,7 +1106,7 @@
       "url": "https://www.cdc.gov/measles/data-research/index.html",
       "date": "2026-12-01T08:00:00Z",
       "source": "CDC (rekomendacje)",
-      "confirmed_by": 3,
+      "confirmed_by": 4,
       "summary": "Measles Cases and Outbreaks Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
@@ -1207,6 +1207,14 @@
     }
   ],
   "epidemiology": [
+    {
+      "title": "WHO teams come together to strengthen One Health coordination - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbHYzYk1BQ3FaVnNpNV96OFpWTE02eWh6cWtTRHBVZ0FMYlNVbDFiTWNSdEM0UDlSU3BrRnROMVVPUHNrX0NnajFURFdpTWZrSWNKVENtXzZ0d3pHWGgxb24tLWJPenpTUjJXbHNxT29SN3hoTmZPTDl3WTc1cFhGMFFhR3MxRzBQVkR0TjFSM1VJRUVXRXV2QzJHOWxiMU1mTHp1TQ?oc=5",
+      "date": "2026-12-03T09:56:40Z",
+      "source": "WHO Disease Outbreak News",
+      "confirmed_by": 1,
+      "summary": "WHO teams come together to strengthen One Health coordination World Health Organization (WHO)."
+    },
     {
       "title": "Global Digital Health Forum 2026 - World Health Organization (WHO)",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa3ZWSTh3d1RZQmJueGVmV2sxeFh6NFVxQ2JjcU5SV1UtSmd2QXVaWkVFSXo2cDBhME56N0RUMDdZclkxdzNFRG92b1k5bEtNenl1ZmptaXZ2ME1MNjhRbW81UlRscXBMU1lBWTJuaHlpN3pvWkdKVWVCV2h3U2dqaWR4MVhPM2hwSWVMeElZUE8xeEVEYl80TXo3cDJUbWFEekhHN0JHWQ?oc=5",
@@ -1596,16 +1604,8 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBscG5aUkdvazE4M0YxbWZPUXFXMHRENkxoRmhWMld2ckdCbVJQNUNJR2lRY3BrYVdWT0FneEhyZzJfSmFxazFGUUlJeTBYd2JfWkxXejAyQUwtQjg?oc=5",
       "date": "2026-12-01T10:23:03Z",
       "source": "CDC Outbreaks",
-      "confirmed_by": 3,
-      "summary": "Public Health Image Library (PHIL) Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
-      "title": "WHO contribution in Oman 2021–2025: evaluation report - World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04d1F1eEg4SDA0dUN0QkxTMUZfNG1NUmVjaEp4MGk1YkNlSHJWZWh2RzdqQ2p3aTZDYTBVVG5ZVXlpNTlDRWRJeDRpOVBSSE5hUTRmWWJPWWFUcmFZZVJreTFDOW5SaEs4bDE0SEF6bno?oc=5",
-      "date": "2026-12-01T09:38:58Z",
-      "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
-      "summary": "WHO contribution in Oman 2021–2025: evaluation report World Health Organization (WHO)."
+      "summary": "Public Health Image Library (PHIL) Centers for Disease Control and Prevention | CDC (.gov)."
     }
   ],
   "clinical_trials": [
@@ -2376,6 +2376,14 @@
   ],
   "daily_top5": [
     {
+      "title": "WHO teams come together to strengthen One Health coordination - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbHYzYk1BQ3FaVnNpNV96OFpWTE02eWh6cWtTRHBVZ0FMYlNVbDFiTWNSdEM0UDlSU3BrRnROMVVPUHNrX0NnajFURFdpTWZrSWNKVENtXzZ0d3pHWGgxb24tLWJPenpTUjJXbHNxT29SN3hoTmZPTDl3WTc1cFhGMFFhR3MxRzBQVkR0TjFSM1VJRUVXRXV2QzJHOWxiMU1mTHp1TQ?oc=5",
+      "date": "2026-12-03T09:56:40Z",
+      "source": "WHO Disease Outbreak News",
+      "confirmed_by": 1,
+      "summary": "WHO teams come together to strengthen One Health coordination World Health Organization (WHO)."
+    },
+    {
       "title": "75% of 340,000 people living with HIV in Pakistan do not know it; timely testing and treatment can save lives - World Health Organization (WHO)",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU2IzOUFETWJnZm5oQ1FyMmNDQTU0ZlpHdFJYMmlwcWRHSEtvOUhRdjJoS2phLXpGRXlwRDBNM2E2T0lWYzhUcEtNVnBwMTl2LVVDbmJHZEdkamt4bl9zRU8wcm1DWDVoR2RqQ0tndHpMemdKLWpZalc0dGFuNEUzZmlObkNBQ1luNmJCT1RIMkFnaVVtSV96Q3MxczBrMTYwT0pHQUdBeTVSMFo1bkNITklLV2F2UWt4OHZVQ01rR05XRGRlbkRJZzVEQXlzMXRTelJOazRwb2dpZTRMVmxtVjhSSUJDMURaY0ww?oc=5",
       "date": "2026-12-03T08:39:43Z",
@@ -2406,14 +2414,6 @@
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "Global Digital Health Forum 2026 World Health Organization (WHO)."
-    },
-    {
-      "title": "World AIDS Day 2026: Ending AIDS starts with access - World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMjdrUVg4WnF2RDM1enVYZVBsYm9vR1FyTXJLQ3gxdFNwRDItUFNBVjJNNTBGN29IYzlSRkRKR3dtcWw5cWdvMzhVYm92VEVVaVlLNm5ZODVIQ1Vfbm5iMVNQVk9LcGVJYnMtRWF6NjhSd1gza3VrX2pfX21XcXVSeXI2NUY3dERvYjZFaWQ4NmhRRmlGZFE?oc=5",
-      "date": "2026-12-03T05:33:46Z",
-      "source": "WHO",
-      "confirmed_by": 1,
-      "summary": "World AIDS Day 2026: Ending AIDS starts with access World Health Organization (WHO)."
     }
   ]
 }
