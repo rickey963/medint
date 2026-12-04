@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T17:49:44Z",
+  "last_updated": "2026-12-04T17:54:10Z",
   "poland": [
     {
       "title": "Decyzja zapadła - Aktualności - Szczepienia - Medycyna Praktyczna",
@@ -8,6 +8,14 @@
       "source": "Medycyna Praktyczna",
       "confirmed_by": 1,
       "summary": "Decyzja zapadła - Aktualności - Szczepienia Medycyna Praktyczna."
+    },
+    {
+      "title": "System eZWM (e - Narodowy Fundusz Zdrowia (NFZ)",
+      "url": "https://ezwm.nfz.gov.pl/",
+      "date": "2026-12-04T17:16:01Z",
+      "source": "Narodowy Fundusz Zdrowia",
+      "confirmed_by": 3,
+      "summary": "System eZWM (e Narodowy Fundusz Zdrowia (NFZ)."
     },
     {
       "title": "Regularne ćwiczenia zmniejszają obciążenie migotaniem przedsionków o 45% - Alert Medyczny",
@@ -392,14 +400,6 @@
       "source": "alertmedyczny.pl",
       "confirmed_by": 1,
       "summary": "Sześć agencji walczy o kontrakt Ministerstwa Zdrowia. Miliony na kampanie internetowe Alert Medyczny."
-    },
-    {
-      "title": "Ratownik medyczny skazany po śmierci pacjenta. \"Zespół opowiada bzdury\" - Medonet",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNalI0a1ZDbzF2QXRtb1BTbzhJTXhTQ05JTmVXTjZIOXVlMnpVcHBHVGI0V1QwdVZlbXlfa004dFpOaWd0X2lPOXVRR2RPZkpGLVZCU0VERzFlYlJ2LTZTZUI3aXgwcUlzckJBdmFDQTNmaTVQUUJRcVM1cVlOb2prT2FmWVlXZUtid1EydmU5UlJ5ZXNYNkZoNHR2Vm1ueVB6VW85X19tbTRWWjVJbDRVN3V4UTlmR2dQLTdIS0l3?oc=5",
-      "date": "2026-12-04T09:32:00Z",
-      "source": "Medonet",
-      "confirmed_by": 1,
-      "summary": "Ratownik medyczny skazany po śmierci pacjenta. \"Zespół opowiada bzdury\" Medonet."
     }
   ],
   "world": [
@@ -814,6 +814,14 @@
       "summary": "ESMO Biomarker Navigator European Society For Medical Oncology | ESMO."
     },
     {
+      "title": "First-line anlotinib plus benmelstobart improves survival in advanced squamous non-small cell lung cancer - European Society For Medical Oncology | ESMO",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMl9rcGs4MlM1SmV6Z2podElYekliR1psLUlSSE9yc3liSFNZbG9Gd1Y5djZNNXplY0tnSklTTDFsdndZdC1ScEVwVWN4ODg2cGpuM0NGSVRMOFZUcXlqQzU3THhRN3dweG15TkliUUlodGdUQ0tFaUsyUzFKMUZ6N3lOcEhraDJzT1VuLVVwX09YS3ZzYlRFMzRvM0JxNGUwTEdQdW91SUdETkhNakt0c2lndmlBVjFvX0I0SmFyWm5qVXJ0YjE5cG9kOG54Q2ZtV283RG14akVLU0R3UEJ3eEtKY1dfR1k?oc=5",
+      "date": "2026-12-04T13:20:42Z",
+      "source": "ESMO (onkologia)",
+      "confirmed_by": 1,
+      "summary": "First-line anlotinib plus benmelstobart improves survival in advanced squamous non-small cell lung cancer European Society For Medical Oncology | ESMO."
+    },
+    {
       "title": "Department of Veterans Affairs and Department of Defense Release Clinical Guideline for Menopause Management - The Cardiology Advisor",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVEdBbjR5WWtSNFpxZzNHVm5ZT0dwZC1xbHRUSE5oVUNHYTgyVFJzMUxKazJRYUQxZVI1OTdzUFVVVHNzT3VJQy1fbHA5SWhuMFk5Qi1kT1F6Q3lEM0IzUkVSS0xRQWpwcVdvbmp2ajlITHJzMExOV0pGMmFHTHNYUE01MkZLdEduRWJKUw?oc=5",
       "date": "2026-12-04T05:00:00Z",
@@ -1196,17 +1204,17 @@
       "source": "AOTMiT",
       "confirmed_by": 1,
       "summary": "Świadczenia gwarantowane obejmujące leczenie szpitalne (JGP: Q01-Q66, QU20 i PZQ01) oraz ambulatoryjną opiekę specjalistyczną w zakresie chorób naczyń Agencja Oceny Technologii Medycznych i Taryfikacji."
-    },
-    {
-      "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/measles/data-research/index.html",
-      "date": "2026-12-01T08:00:00Z",
-      "source": "CDC (rekomendacje)",
-      "confirmed_by": 1,
-      "summary": "Measles Cases and Outbreaks Centers for Disease Control and Prevention | CDC (.gov)."
     }
   ],
   "epidemiology": [
+    {
+      "title": "New Science, Collaborations, and Infrastructure to Prevent and Control Vector-Borne Diseases in the United States - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91aUZIMzhGRGJ3WDlRRHVORFp4MVc3SXdrNFBoQWc3WEF4dGdwOVpQTVlKZk5FcVpUbC1mUXl0eFBSTnFNNnBPM200N0FKb0RRMFFWRGNYWVNDcW8?oc=5",
+      "date": "2026-12-04T17:47:09Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "New Science, Collaborations, and Infrastructure to Prevent and Control Vector-Borne Diseases in the United States Centers for Disease Control and Prevention | CDC (.gov)."
+    },
     {
       "title": "Seasonal surveillance of West Nile Virus infections – 2026 – Weekly report - European Centre for Disease Prevention and Control (ECDC)",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRzRxRWZxMjNDZU95RnBTckVyeUNvYTg1cFpBRy1PMlQ5dmtQYTl4dWhPVFE4ZElvck9va3l3R2NEOHBla2hud1kwd0U4aEJnZUZXQ3k4b1BFOFdQdTR5Rkt1NWJPb1hpOWlEVlRCeEloOWNLalZFbUdqNlNhbHlwWFFB?oc=5",
@@ -1598,14 +1606,6 @@
       "source": "ECDC",
       "confirmed_by": 1,
       "summary": "Data visualisation for 2025 HIV and AIDS figures European Centre for Disease Prevention and Control (ECDC)."
-    },
-    {
-      "title": "WHO launches new learning programme on heat and other environmental risks for health - World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb1FyTmNvdmtTRzdGWkNIUzZENFlyR0FFdkpBMkNZbUhhMkR1bzJmNExoVjBtUEYtTXJpVnRVQ19YTnJvSFlMZ1hrYV82clIwdDB0VWZHQXBHMmk4SWcyRW0tSEgxS2luSllhR2V6dXBXTHd4MEdFTDJaT1czWDZrbTZMdHRwUDNSeldtVDlwR2xXMzltR3FWdjVidk50aUdadngwWVBsVHd0WElmbUo1VTIycXJnS2FUektXVnFEUzdoRjQ?oc=5",
-      "date": "2026-12-02T09:25:03Z",
-      "source": "WHO Disease Outbreak News",
-      "confirmed_by": 1,
-      "summary": "WHO launches new learning programme on heat and other environmental risks for health World Health Organization (WHO)."
     }
   ],
   "clinical_trials": [
@@ -1922,20 +1922,20 @@
       "summary": "Study Details | NCT00567580 | Prostate Radiation Therapy or Short-Term Androgen Deprivation Therapy and Pelvic Lymph Node Radiation Therapy With or Without Prostate Radiation Therapy in Treating Patients With a Rising Prostate Specific Antigen (PSA) ClinicalTrials.gov."
     },
     {
-      "title": "Study Details | NCT07922486 | Systematic Intraoperative Cell Salvage in On-Pump Cardiac Surgery Within a Mature Patient Blood Management Programme - ClinicalTrials.gov",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxNnpmQW12MjA0YWlGRHc3VDJTakplb0dtQ05xMlZQeWYxR3FhSzJReEl6NnQ4alRWSzJnNVI5cDVlV1pLaHBSWU9wa0RTNU82MzFqWTJNTnNaYTBQbWRmd0dDSEpydGdHYW1wNmRVMW9TcEplWXFz?oc=5",
-      "date": "2026-12-02T08:00:00Z",
-      "source": "ClinicalTrials.gov",
-      "confirmed_by": 1,
-      "summary": "Study Details | NCT07922486 | Systematic Intraoperative Cell Salvage in On-Pump Cardiac Surgery Within a Mature Patient Blood Management Programme ClinicalTrials.gov."
-    },
-    {
       "title": "Postprandial Amino Acid Responses of Pea Protein Ingredients Differing in Processing Route (PRO-PEA) - ClinicalTrials.gov",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80WFhsbDA2WHo2V19EcWowUy1odlNOSFQwYXA3TTZVT0pLM1lKQ185OHNiaWgyX2Y0R2tfQi1YWlpxX0RoNldYMmc3QWNQZjBnby12R3VSOA?oc=5",
       "date": "2026-12-02T08:00:00Z",
       "source": "ClinicalTrials.gov",
       "confirmed_by": 1,
       "summary": "Postprandial Amino Acid Responses of Pea Protein Ingredients Differing in Processing Route (PRO-PEA) ClinicalTrials.gov."
+    },
+    {
+      "title": "Study Details | NCT07922486 | Systematic Intraoperative Cell Salvage in On-Pump Cardiac Surgery Within a Mature Patient Blood Management Programme - ClinicalTrials.gov",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAxNnpmQW12MjA0YWlGRHc3VDJTakplb0dtQ05xMlZQeWYxR3FhSzJReEl6NnQ4alRWSzJnNVI5cDVlV1pLaHBSWU9wa0RTNU82MzFqWTJNTnNaYTBQbWRmd0dDSEpydGdHYW1wNmRVMW9TcEplWXFz?oc=5",
+      "date": "2026-12-02T08:00:00Z",
+      "source": "ClinicalTrials.gov",
+      "confirmed_by": 1,
+      "summary": "Study Details | NCT07922486 | Systematic Intraoperative Cell Salvage in On-Pump Cardiac Surgery Within a Mature Patient Blood Management Programme ClinicalTrials.gov."
     },
     {
       "title": "Study Details | NCT07922486 | Systematic Intraoperative Cell Salvage in On-Pump Cardiac Surgery Within a Mature Patient Blood Management Programme - ClinicalTrials.gov",
@@ -2010,6 +2010,14 @@
       "source": "Drugs.com",
       "confirmed_by": 1,
       "summary": "Predictors of Inadequate Response to Methotrexate Identified in RA Drugs.com."
+    },
+    {
+      "title": "E-Cigarette Use Linked to Thicker Subfoveal Choroidal Thickness, Thinner Outer Retina - Drugs.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcTJNU3JJUUF1ZXVKYjdQNVZwX3hYeGdORXdjSjViYmVabnlIc2t0SDhSX1M1SGxDXzhZMGJVWlM0Z2d5Nm5yajVsdFlYZ1YxdGZmcF9nZkUzRFM5cUY4ek1xSkJSUVRsNEFXZElIcTk1NnIzTlpzX2FBaDNaS3RkeFczZmdZbmVTWnRNdUltYWtMRUVRcmpZQVR5cWM5YWx2RlNTSlZLa1lSUjY2NkEtX200Qk1CRWM?oc=5",
+      "date": "2026-12-04T17:20:27Z",
+      "source": "Drugs.com",
+      "confirmed_by": 1,
+      "summary": "E-Cigarette Use Linked to Thicker Subfoveal Choroidal Thickness, Thinner Outer Retina Drugs.com."
     },
     {
       "title": "Google deepens clinical AI push with new open model for developers - BioPharma Dive",
@@ -2370,14 +2378,6 @@
       "source": "BioSpace",
       "confirmed_by": 1,
       "summary": "Arrowhead’s early weight loss data improves on Zepbound but regulatory bar unclear BioSpace."
-    },
-    {
-      "title": "GSK launches phase 3 to get to the bottom of Shingrix's heart attack, stroke prevention potential - Fierce Pharma",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMFUwRnZIbTJOclZFcjQyOG5lbDlFY0ZNdHBHYTFHS2pua1dmVFpOdzd2TTFRalY0R1pubFhVM1NEb2ozSzJYbWlGckZxQXdyNUpoVVFBSjhuc3U0cUwwcjM0aUlsV0hQODZFd1gxdWtUV1JidGZYS05KeTRCMnZkR1dfNU9yRmNGYVltQU9nbHpMOUwtSkh4bFVjbGV2RTA?oc=5",
-      "date": "2026-12-03T16:21:00Z",
-      "source": "FiercePharma",
-      "confirmed_by": 1,
-      "summary": "GSK launches phase 3 to get to the bottom of Shingrix's heart attack, stroke prevention potential Fierce Pharma."
     }
   ],
   "critical_alerts": [
