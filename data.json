@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-04T00:01:55Z",
+  "last_updated": "2026-12-04T00:06:04Z",
   "poland": [
+    {
+      "title": "NHS rozszerza diagnostykę nowotworów CUP. Skorzystać może 4 tys. pacjentów rocznie - Alert Medyczny",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ2hhdkNoSnI4RmtHaE41NXBEVUozamJiY0hvU0ZzbG5FSzNQX0QycTVncnpVWjZJWDh3eGFnQ2VTTEI5RXF3OG9FT3FvbHBuSG1UdFhtdHBfQ0ZBanJ4RkNvWG95U1dHMHA0T1ZXbGZ1b0puLWlSNndXUDVMRHZZTUJfSmJHTDAzM3FiQ2hQNEJyMnRaOE1xbEJQaFgtVllPVy1HblZVTHJVQQ?oc=5",
+      "date": "2026-12-04T00:00:16Z",
+      "source": "alertmedyczny.pl",
+      "confirmed_by": 1,
+      "summary": "NHS rozszerza diagnostykę nowotworów CUP. Skorzystać może 4 tys. pacjentów rocznie Alert Medyczny."
+    },
     {
       "title": "Ciąża zmienia mózg. Zmiany mogą utrzymywać się nawet dwa lata po porodzie - Alert Medyczny",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTnkyVWlnVnBwZWhibjN3NmJfYW9GOE1xN1d6dFNOTkctbVBkY1pQcGhkSTluZmFFTzZnM2p6Uy14YVI3Q0MtLWZqWTJqMHNvbnZfeDVDVmxFZkhGMC1rdHNwb1k5a0hkT2I5OVNoeUNYU3ZyTzd3bzhiOFNpN0hEb2NHdlFUQ1lxS2k5WEc4OU1hOGVic0VUZ3R4TVNtcUE?oc=5",
@@ -78,7 +86,7 @@
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQUg1Q3JxN2NvYktYTTNPRFRHZFIxYXlxOUtEUmY0NUlVT18yNWVKVkcyRHUtZ3FGenJEcTZmaVVLUzN2LS1OeEVLOGk1SWlzQlNyN01HLWZCNzBXc2lqVFlac3JRQUlRdVFXTXZZekFVVWRZTnRENkozempYeGFnZUpOZHVubTNGNUFOZE9XRmJEQTRKVkdrTWdUWVRveGFENklZc2ptNEhCejNWY01oeEdJV3h0MEQ2UFFscnh0d0hHMjRueUZ4YTdTZllkVXdrVDFFSUowUnNYaUdZSVZpV1BLd0pyT1Q0ZUFsNG4wMENoQQ?oc=5",
       "date": "2026-12-03T19:00:00Z",
       "source": "Puls Medycyny",
-      "confirmed_by": 1,
+      "confirmed_by": 2,
       "summary": "Sejm za poprawkami Senatu do ustawy refundacyjnej. Będzie ograniczony dostęp do kodów ICD-10 Puls Medycyny."
     },
     {
@@ -392,14 +400,6 @@
       "source": "Puls Medycyny",
       "confirmed_by": 1,
       "summary": "MZ chce dać więcej czasu na wdrożenie standardu organizacyjnego w anestezjologii i intensywnej terapii Puls Medycyny."
-    },
-    {
-      "title": "Opel Mokka Hybrid 145 KM. Kompaktowy SUV z oszczędnym spalaniem 4,9 l i mocą na trasę - PolitykaZdrowotna.com",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1NEJULWZ0VFVOSElFck5jbGxXeFpwSl9kR3c5N2VXaFl0eVUyN1pVX2N2a3Q5Y01YT3RtMUlVbFJHMkNtWDRlUktxMWR5Zkk3V3hRU1drcTVtZGUyX3Q2aUdseHJ5dGZiaURQRl9zd3VvSzRzcHhV?oc=5",
-      "date": "2026-12-03T13:31:01Z",
-      "source": "Polityka Zdrowotna",
-      "confirmed_by": 1,
-      "summary": "Opel Mokka Hybrid 145 KM. Kompaktowy SUV z oszczędnym spalaniem 4,9 l i mocą na trasę PolitykaZdrowotna.com."
     }
   ],
   "world": [
@@ -818,7 +818,7 @@
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82eDd1cHNKU0NDc1J5WmRGYnlzNGVXR0N3RVRQOEZyNXRoejUtYzhrTktYc2tqRFdJbDFhZ2pCMDNTQ0ZwYTcwcy1tXzFKMmpOTkhLQ2k0aklNNlJOSElhM3JrOEljaXJWOGU4Rm9EUDVfZDBabHJEeHRCTQ?oc=5",
       "date": "2026-12-03T17:58:44Z",
       "source": "CDC (rekomendacje)",
-      "confirmed_by": 7,
+      "confirmed_by": 2,
       "summary": "HIV Outbreak and Associated Hepatitis C Virus Infection ... Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
@@ -852,6 +852,14 @@
       "source": "NICE",
       "confirmed_by": 1,
       "summary": "Evidence generation plan NICE website."
+    },
+    {
+      "title": "HealthTech draft guidance - NICE website",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hNHlOY09qcnhpOXJucUUtcFQxemhmREpMU2RzWklXM1kyZVM0UnRrMmI5SFUwaEdUYkgyUjduX0pSQmtkbmFoakpjMGhzc1hIRmZZZjVZYUNBZXNHRXZ6bFV4Y2RZWVFsMFY0cQ?oc=5",
+      "date": "2026-12-03T11:28:02Z",
+      "source": "NICE",
+      "confirmed_by": 1,
+      "summary": "HealthTech draft guidance NICE website."
     },
     {
       "title": "WYNIKI: Badminton - wszystkie kategorie wiekowe - NIL",
@@ -1196,14 +1204,6 @@
       "source": "CDC (rekomendacje)",
       "confirmed_by": 1,
       "summary": "Measles Cases and Outbreaks Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
-      "title": "Can we trust AI with our mental health? Help us find out. - NICE website",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMHozaDRKRUJ5T2g5VnhMOFZpM1hUVkhBVXFpbFpiMTYxMmpRSW5ZSlVzYTdFbUJOdFRaZEVDZ1ZaOUF6blF6YUtjOFJPZG1oM2NRVTdKQ0NMNFBzTGN3dnlmaHdtaGxOVGRJUXBuZzdSeWE3YWFzeDNPWW1SbGotQUR3QXpJbkVDY1RESl9ZZEQ4ZWFSWVE?oc=5",
-      "date": "2026-12-01T08:00:00Z",
-      "source": "NICE",
-      "confirmed_by": 1,
-      "summary": "Can we trust AI with our mental health? Help us find out. NICE website."
     }
   ],
   "epidemiology": [
@@ -1980,6 +1980,14 @@
       "summary": "Auchincloss and colleagues propose suite of bills to boost biosimilar, small molecule use Endpoints News."
     },
     {
+      "title": "Exporting data... - U.S. Food and Drug Administration (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNM2pNLXFVOFpkQ2s3MmVweWpiLTZFTlZPMXlEb2RONUNxeW0tS2xJWWZYRHVHVFRoOEFfVWxSNjRlTE5heWFaLW9WSGJxNzY1UzRqekx3dG9RUjdaa3hnekwwaWtua0JwUC02NHVPY2E2U3FUV25ZVFByUnJXWmFaSW9TcUVpSkotTUg5MGJHR2F2YVhmQmlybnFHb3dPYzFoS3dMR0pGUmd3a0lZSVEzR29xWEVpcUNyRENuNXRiUTYzRE80emd3bkVLWDlNYWFhYWVuTURGa0N1amwwYUtJazdrc3pVMnF4X21lOXUzSnluc2lNRF9sTHpJamtCRThvMDktQk5UUjdLQ1JKeXRHN1JCRWVPRWVKdTlWcjdR?oc=5",
+      "date": "2026-12-03T18:52:41Z",
+      "source": "FDA Drug News",
+      "confirmed_by": 1,
+      "summary": "Exporting data... U.S. Food and Drug Administration (.gov)."
+    },
+    {
       "title": "Biosenta Appoints Kamaljit (Kay) Sharma as Director of Public Affairs - BioSpace",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNFY2ckpZOXY3TGpKVm9tZElVRVp1dTk2X1hvZ0Z6eURzbldhRVVIMlhQU0ZSZnZoY0ZDVW41TkxnTUFIT3ZjcldCMldwYjRtR01xNG9CWG56NjBMdEdSWGZjZ0lUU0JsWThzLVFpWUFBR3hnUGh2R1hGODJVTlk0bEtQSjVndG0zbTJCVjJXUG5kWG9yMDlYNDdQc3JnMEFzRXNkWWJBSWltWm8?oc=5",
       "date": "2026-12-03T18:23:44Z",
@@ -2338,14 +2346,6 @@
       "source": "FiercePharma",
       "confirmed_by": 1,
       "summary": "Palantir deploys AI tools in 5-year tie-up with Italian drug ingredients maker FIS Fierce Pharma."
-    },
-    {
-      "title": "Apnimed bolsters sleep apnea med launch prep with Eversana's AI-powered platform - Fierce Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQck5sVUlzWExCd01EREdmSFZzNFNhTEZ2VnRJVXp1eXhhYXZGQnhuRjdFM1pNM29PRmhPWWlHTmpnS01qOWZFQTlYVU9ORjE5ZEFuekR4dl9kZ0pXQ1FaSXRBQjZMNEZvMEpsX3JHcDJfb3cxRHN3N2ktWG9wQWJzcFNlaFdmdm14QzRxZWI0b3RkTWJsa0RqX3UtWXFXZm5NbVhJcERGZmtZR1Exb1hsaVRPRQ?oc=5",
-      "date": "2026-12-02T18:41:51Z",
-      "source": "FiercePharma",
-      "confirmed_by": 1,
-      "summary": "Apnimed bolsters sleep apnea med launch prep with Eversana's AI-powered platform Fierce Pharma."
     }
   ],
   "critical_alerts": [
