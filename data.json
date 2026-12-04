@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T23:36:18Z",
+  "last_updated": "2026-12-04T23:40:38Z",
   "poland": [
     {
       "title": "Sterylizacja suki – przebieg zabiegu, czas powrotu do zdrowia i objawy po operacji - DOZ.pl",
@@ -604,6 +604,14 @@
       "summary": "World AIDS Day 2026: Ending AIDS starts with access World Health Organization (WHO)."
     },
     {
+      "title": "Does Elranatamab Yield Responses in BCMA-Exposed Myeloma? - Medscape",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSUlKVnpMYm9xY2Z5X1RwbGxIc21TS0Ffb1JiM3pjLVhFcUxmMzE4VXNXNHBycV91Si1fUUZMV2tDMUw5bjBpSl9OMEpfaUpEaW8ybElrU1F1NlRyZWtEMVVENTQ3M0d2LTFoU2lQSmR3RjJNSHpRenhvVU5OZVg0bzFCVFJTNmJ0RWpjbmNJcG5VOWZYckJJcHgxdVlGLXppU2plcTM3VQ?oc=5",
+      "date": "2026-12-04T11:32:00Z",
+      "source": "Medscape",
+      "confirmed_by": 1,
+      "summary": "Does Elranatamab Yield Responses in BCMA-Exposed Myeloma? Medscape."
+    },
+    {
       "title": "Ebola Bundibugyo: Global health governance needs re-evaluation - The BMJ",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wXzZ0SkNialktOFBVOUtpanVtaXlVU3hiUlBxM3FMZ29rcHNjTE1McnNhOUYwZk5NQjdycUlEVjRiOHdrYXN6aUhhVkJuTE15U2VER0tSSnJVdnM?oc=5",
       "date": "2026-12-04T11:21:31Z",
@@ -794,14 +802,6 @@
       "source": "WHO",
       "confirmed_by": 1,
       "summary": "Indonesian laboratory teams sharpen skills to spot polio faster and more accurate World Health Organization (WHO)."
-    },
-    {
-      "title": "Dermoscopy of anserine folliculosis - BMJ Case Reports",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVMzNKSjJkODZkZHBid1pUZkxBcDRpYW5Ja0Q2aG5ISWpLZmg0aG1IMmhnU19RY29OekVRSkpLOFpVQncwYUVDR0hKNVFmOGJGckw3czc3MV8xNm11Snc?oc=5",
-      "date": "2026-12-04T05:23:28Z",
-      "source": "The BMJ",
-      "confirmed_by": 1,
-      "summary": "Dermoscopy of anserine folliculosis BMJ Case Reports."
     }
   ],
   "guidelines": [
@@ -1208,20 +1208,20 @@
   ],
   "epidemiology": [
     {
-      "title": "Seasonal surveillance of chikungunya virus disease in the EU/EEA – 2026 – Weekly report - European Centre for Disease Prevention and Control (ECDC)",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbVJhdG5faXBIOXhRbkRvVnR4WURjTG1SUUxuNHRmMHo4M0NuWlUwRzR3VDd3R3RSOExlWU9nX250MldfblR6aE1xdWUwZHVDYkIyNHdMVUktUXZzdHVhcFZxZlFIa3htTDktRzQwSlYybTg1VFVmbXNUcElvMGxYaUZR?oc=5",
-      "date": "2026-12-04T22:11:34Z",
-      "source": "ECDC",
-      "confirmed_by": 2,
-      "summary": "Seasonal surveillance of chikungunya virus disease in the EU/EEA – 2026 – Weekly report European Centre for Disease Prevention and Control (ECDC)."
-    },
-    {
       "title": "Seasonal surveillance of dengue in the EU/EEA – 2026 – Weekly report - European Centre for Disease Prevention and Control (ECDC)",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNHJxa2dnX0RmZTNJS1ZYNXFwS09CY0tuUXRhcnhzeU1JcmxxdEZVb25KMWctZGMwUl80UUt6ZkhGVWFpMElKLU1UVVNMQW44VXZ2SWpUX3NoZy0xSVlVQnBuLVhkRW5paGlPM2YxbXJIejlFVFZwWVlweE5HX082MVlB?oc=5",
       "date": "2026-12-04T22:11:34Z",
       "source": "ECDC",
       "confirmed_by": 3,
       "summary": "Seasonal surveillance of dengue in the EU/EEA – 2026 – Weekly report European Centre for Disease Prevention and Control (ECDC)."
+    },
+    {
+      "title": "Seasonal surveillance of chikungunya virus disease in the EU/EEA – 2026 – Weekly report - European Centre for Disease Prevention and Control (ECDC)",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbVJhdG5faXBIOXhRbkRvVnR4WURjTG1SUUxuNHRmMHo4M0NuWlUwRzR3VDd3R3RSOExlWU9nX250MldfblR6aE1xdWUwZHVDYkIyNHdMVUktUXZzdHVhcFZxZlFIa3htTDktRzQwSlYybTg1VFVmbXNUcElvMGxYaUZR?oc=5",
+      "date": "2026-12-04T22:11:34Z",
+      "source": "ECDC",
+      "confirmed_by": 1,
+      "summary": "Seasonal surveillance of chikungunya virus disease in the EU/EEA – 2026 – Weekly report European Centre for Disease Prevention and Control (ECDC)."
     },
     {
       "title": "New Science, Collaborations, and Infrastructure to Prevent and Control Vector-Borne Diseases in the United States - Centers for Disease Control and Prevention | CDC (.gov)",
