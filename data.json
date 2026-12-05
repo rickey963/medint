@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T19:55:46Z",
+  "last_updated": "2026-12-05T19:59:53Z",
   "poland": [
     {
       "title": "1401 zł wolne od potrąceń. Zmiana w sprawie emerytur i rent coraz bliżej - Rynek Zdrowia",
@@ -230,7 +230,7 @@
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxORVF3SGdJQ3FKOXdmRW5YUkxHX09kRjFOUGJMWG5sQVF5TWJBVnlQTEtQSlJYOUQ3aUpUNXJiNGE0czJwYWZFdy11NllBUTd4YUM0eVhMRkRxRmEyRHkwQ1VxS0M1ODUxcFRqVGRhbkZsTGhkekxoMHpONmo3UTJqcnV1WGp0YjJESEtaY094QlcwS1JXSW1Id2xHTFoxZy1jWExENzN2TkItdUI1Ri1oZjhSVzJWaUZkLXd4Zmo1bUNYSzRXdW1MZnNtbUlZVXoxWVZja1cwRWVRWE5ROUhFRGd2ZUVaUktlNnhMUzJQUEUyTlRoUUp2T3JqWGNVX3M?oc=5",
       "date": "2026-12-05T09:10:41Z",
       "source": "Narodowy Fundusz Zdrowia",
-      "confirmed_by": 2,
+      "confirmed_by": 1,
       "summary": "Lista świadczeniodawców 05 grudnia 2026 Narodowy Fundusz Zdrowia (NFZ)."
     },
     {
@@ -357,7 +357,7 @@
       "title": "Raport Otwarcia Narodowej Strategii Onkologicznej - pacjent.gov.pl",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZGFqMjFiRTNQNkZRWm95RVlTbmphMXBMcUdjajlzMTNDc05mTFpLTzd3b2UxZzU2X3JraDdxZTNjWXFwc0RtTVJGZHBOd3N2LV9nQWNQc0J2c190a1RkMUNSUV92a0tJWjdZOF96SXpkU0R2ZHdpdU9jdXREb2RLTm9yWG9zeUZPRXBlR0RiaWZMc3c?oc=5",
       "date": "2026-12-05T05:17:09Z",
-      "source": "Internetowe Konto Pacjenta",
+      "source": "Ministerstwo Zdrowia RP",
       "confirmed_by": 2,
       "summary": "Raport Otwarcia Narodowej Strategii Onkologicznej pacjent.gov.pl."
     },
@@ -1160,6 +1160,14 @@
   ],
   "epidemiology": [
     {
+      "title": "Detection of Jamestown Canyon Virus in Mosquito Populations, Northeastern Illinois, USA, 2024 - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04bWFFWnpWUDZYUVZDdzU1ZXhvQ0hDbnpnYmxxaDJXb2pjbzVqSUFJYXJ0Rzc4aHJTaEhIcW9GWVRlNXBQQVljQWNHUHk1bTR2YXdiNkhtaG96emRNSjF3?oc=5",
+      "date": "2026-12-05T19:07:41Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 2,
+      "summary": "Detection of Jamestown Canyon Virus in Mosquito Populations, Northeastern Illinois, USA, 2024 Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
       "title": "Heartland Virus in Lone Star Ticks, South Carolina, USA, 2021–2024 - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16V295RHNMdWRTUE1kd0Fyc2NZMzJTb1RoZV96TTk3UWx4UmZIRUg3OXl4ZEQyOC1EbTloVHdJWHFNUXRBTjU4SnVjeWdNalA4WU94VUhLdU81b1lHeUpN?oc=5",
       "date": "2026-12-05T18:59:50Z",
@@ -1550,14 +1558,6 @@
       "source": "CIDRAP",
       "confirmed_by": 1,
       "summary": "Report details rare fatal case of alpha-gal syndrome in Missouri man who ate cheesesteak CIDRAP."
-    },
-    {
-      "title": "Health products policy and standards - World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ2JlNUcwZ1VqNy1zbkx2RUlST182c3ZwcG5PNGNRS2FUejVBVzEtcjVSbTdRM2lpdDNSSWs5R1VpTGVwQWRQVXU0SUQ3QXdQcW90QnBNTVRfeTJxX1ozYWtLU3AtVEJlQW9mRC1WMjR0SmVybkVGbzRVQWR6R2NIdg?oc=5",
-      "date": "2026-12-03T16:47:18Z",
-      "source": "WHO Disease Outbreak News",
-      "confirmed_by": 1,
-      "summary": "Health products policy and standards World Health Organization (WHO)."
     }
   ],
   "clinical_trials": [
@@ -1810,20 +1810,20 @@
       "summary": "Argenx climbs on rare autoimmune drug’s Phase III success, potential filing Clinical Trials Arena."
     },
     {
-      "title": "Study Details | NCT07929714 | Kegel vs. Reverse Kegel Exercises for Coccydynia - ClinicalTrials.gov",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91aHpvUVhkVjFHZzQ2V2tyVE9IVFk0d3p1aTIwUkVFb0hfWEU2X3FsLUY3aHZNVmQwaVNjWDdMQVgtRllOY3RYU1ZVTTBkTzNRSjVXVXRjdw?oc=5",
-      "date": "2026-12-03T08:00:00Z",
-      "source": "ClinicalTrials.gov",
-      "confirmed_by": 1,
-      "summary": "Study Details | NCT07929714 | Kegel vs. Reverse Kegel Exercises for Coccydynia ClinicalTrials.gov."
-    },
-    {
       "title": "Study Details | NCT07926685 | Effectiveness of an Interactive Digital Learning Platform (Dental Trauma Guide) on Knowledge and Clinical Decision-Making Skills in Management of Traumatic Dental Injuries Among a Group of Dental Interns - ClinicalTrials.gov",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VMzFnUWwyQ0czT1gtb21xc2k2Z0lSSkJMRmFneG9EVFRqbHBNQ3Q1bW14aU1YTklGVVRmQWh1Z3Z2ZVJnUDN1OGNjLU8tRzRiTXlKV0h3bw?oc=5",
       "date": "2026-12-03T08:00:00Z",
       "source": "ClinicalTrials.gov",
       "confirmed_by": 1,
       "summary": "Study Details | NCT07926685 | Effectiveness of an Interactive Digital Learning Platform (Dental Trauma Guide) on Knowledge and Clinical Decision-Making Skills in Management of Traumatic Dental Injuries Among a Group of Dental Interns ClinicalTrials.gov."
+    },
+    {
+      "title": "Study Details | NCT07929714 | Kegel vs. Reverse Kegel Exercises for Coccydynia - ClinicalTrials.gov",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91aHpvUVhkVjFHZzQ2V2tyVE9IVFk0d3p1aTIwUkVFb0hfWEU2X3FsLUY3aHZNVmQwaVNjWDdMQVgtRllOY3RYU1ZVTTBkTzNRSjVXVXRjdw?oc=5",
+      "date": "2026-12-03T08:00:00Z",
+      "source": "ClinicalTrials.gov",
+      "confirmed_by": 1,
+      "summary": "Study Details | NCT07929714 | Kegel vs. Reverse Kegel Exercises for Coccydynia ClinicalTrials.gov."
     },
     {
       "title": "Study Details | NCT07748000 | A Study of LIQ861 (Inhaled Treprostinil) in Adults With Systemic Sclerosis Who Have Symptomatic Raynaud's Phenomenon Attacks - ClinicalTrials.gov",
