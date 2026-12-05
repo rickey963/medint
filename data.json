@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T10:35:19Z",
+  "last_updated": "2026-12-05T10:39:48Z",
   "poland": [
     {
       "title": "Psychoterapeuci z ograniczonym dostępem do zawodu? Konsultant krajowy wskazuje 11 kierunków studiów - PolitykaZdrowotna.com",
@@ -56,6 +56,14 @@
       "source": "alertmedyczny.pl",
       "confirmed_by": 1,
       "summary": "Położne bez dodatkowych szkoleń do badań HPV HR i cytologii LBC. Od dziś nowe przepisy Alert Medyczny."
+    },
+    {
+      "title": "Jakie pieczywo wybrać przy cukrzycy? Ekspertki radzą, na co uważać - Żywienie Medonet",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORmFYQjB2aWY3WUtJUFNIM19mbk5fNXRpWVNtWkU1LWU3RU1vODdGWFNaQjhBaFBlVDBVNmxhVlU0eHhpOHZPb0VrNm5LdW8zd01Nc2pYTVBIalpsS3pTZWZqOVNXaDlKZk5KSVRTRHZ1Q0xjR1hIbEtXUVh3UDVSbzBtajd6LUJwVG5ZR3ItLWVreDR4bnN6ZVBxTFdNRHlHTlZHdzdweUxWX0pkOGJyaG95UXZDdi1EVmtnd2EyZlQ5b2FFMkFidENNRW5GLWhO?oc=5",
+      "date": "2026-12-05T07:01:00Z",
+      "source": "Medonet",
+      "confirmed_by": 1,
+      "summary": "Jakie pieczywo wybrać przy cukrzycy? Ekspertki radzą, na co uważać Żywienie Medonet."
     },
     {
       "title": "Trzy oznaki demencji. Nie zrzucaj ich na karb \"zwykłego roztargnienia\" - Medonet",
@@ -392,14 +400,6 @@
       "source": "Rynek Zdrowia",
       "confirmed_by": 2,
       "summary": "Francja: po cyberataku na szpital w Bordeaux wyciekły dane medyczne blisko 4 mln osób Rynek Zdrowia."
-    },
-    {
-      "title": "Dane medyczne niemal 4 mln osób w dark webie. Szpital w Bordeaux potwierdza cyberatak - Alert Medyczny",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPenBac1VOcVZqa09QTFloM1JreU14MkdXMUpyTUZNbWRIb2VXN1JqXzlKRGtCTmhEdGZXQ2RnOTh1LWswbXI2c012bnNQMnZveHl5VEF5MjZoRGpTX0ZRR0MzVi1FSmJVUmNkb3FwVHV6NnhWOElNMXlteUh0bHNUU3JhdUZQNS1xZUd4Q3pVcFUxNUlmU2ozQ0dGN0tzUHZ0SlI4U2IxSGFxQnhjVDBV?oc=5",
-      "date": "2026-12-04T14:40:00Z",
-      "source": "alertmedyczny.pl",
-      "confirmed_by": 1,
-      "summary": "Dane medyczne niemal 4 mln osób w dark webie. Szpital w Bordeaux potwierdza cyberatak Alert Medyczny."
     }
   ],
   "world": [
@@ -1220,7 +1220,7 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hc2l6YmFqZW5wa2RBOGdiWEdMM2dibEFTNllDamtnWlNQZjB5aDRseUdqVWRJQmlHdTJrSDI5S3A5Y3ZnSUJoNXJUdWpOc1U4YnpzcjdRQXE4WTluUW9J?oc=5",
       "date": "2026-12-05T07:52:37Z",
       "source": "CDC Outbreaks",
-      "confirmed_by": 2,
+      "confirmed_by": 3,
       "summary": "Rat Hepatitis E Virus Circulation in Brown Rats from 8 Cities, France, 2021–2023 Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
@@ -2140,6 +2140,14 @@
       "summary": "The week in charts: the FDA’s revolving door BioPharma Dive."
     },
     {
+      "title": "Bipartisan push targets US drug costs with biosimilar, manufacturing reforms - Fierce Pharma",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUmNnbjBxZ1NZM2FFOXRKY1EySXgyemZKSnlvaGtNSHk1U1F3MlZMNzJEazJrZkJ1aE9Ub0pSWU94N2MxQ3BRbDRwQjZ3V0Z6Q1RWVmMzWU1Dclp0c2l4djhTVENhLXZ5VGZqeW56WERDWGdpQ2U4Tm5ldTlaeWFjTjhaVnV5bjkyNTk4RnpnMWtKaVVtd0xGRlFBVHBEZFpvVnN1WThfejU4MXRxcGhTOVJiM1FXSUh5?oc=5",
+      "date": "2026-12-04T16:30:08Z",
+      "source": "FiercePharma",
+      "confirmed_by": 1,
+      "summary": "Bipartisan push targets US drug costs with biosimilar, manufacturing reforms Fierce Pharma."
+    },
+    {
       "title": "Roche boots up response protocols as it becomes latest pharma victim of potential cyberattack - Fierce Pharma",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMnVEVFdVczBHZGJTTDViN1Q3TVZwVGJkWF9hZ2d2eHczWF9EZUNXZENBcjF5WFlua0hEbE5nY0tHVHpUcW1qQnEzYWRGSzV6T1dmclZuODlfYy1lU0l2WnRKS2VXSnZ1aUNMUVI0aE5USmVmMlB1MXpuUk5lX212OXVuQzlFTjNnbExfekxucFBiVi1tZTBvVXJ0eHZIZnhTZ3BFRHZ0M0s1ZzBPS3M4Rkl2TV9rRXk2NE9YUExNVQ?oc=5",
       "date": "2026-12-04T16:20:37Z",
@@ -2378,14 +2386,6 @@
       "source": "Drugs.com",
       "confirmed_by": 1,
       "summary": "Isotretinoin vs Mounjaro Comparison Drugs.com."
-    },
-    {
-      "title": "Hydrochlorothiazide / Triamterene vs Nifedipine Comparison - Drugs.com",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc0l2UDJGYjAtR2RueWRqVkRLNDdsTi1zRk1FZWFJLUoxVlF4VU01T0w2ZkNfanRMUEtDckFUdVN6TFBKWVV0a3FaUTY5dElTaEthcXpwcVVGbXBsTzdJbk4wNTBhXzJNaEZFbnc1TEg2Skw5alo4UlJlbVFFdVd4WQ?oc=5",
-      "date": "2026-12-03T23:30:14Z",
-      "source": "Drugs.com",
-      "confirmed_by": 1,
-      "summary": "Hydrochlorothiazide / Triamterene vs Nifedipine Comparison Drugs.com."
     }
   ],
   "critical_alerts": [
