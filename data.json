@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T13:52:25Z",
+  "last_updated": "2026-12-07T13:56:32Z",
   "poland": [
     {
       "title": "Zapadł wyrok za pobicie byłego ministra zdrowia Adama Niedzielskiego - Alert Medyczny",
@@ -14,7 +14,7 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS0hBR3Q2VlAtREFQaFgyeEVxVUxpQmMyS09WeVRSWFV4bkg3cEFQZVlxUnBRQlM0R1h1UV95NXRpbTlmOUZta3cySFhMeldnczFyQ2VXYktBWmdIdXVDRnJ6SDVoR1VOTkVEc1FhbEE2a3RpM3NwVVFlSDRwNkVab1lZbVJHd0FGX0NXY3FnbVF6NGl6ZVBYWWxYZVNUeUdhaE5SbjJR?oc=5",
       "date": "2026-12-07T13:30:10Z",
       "source": "Narodowy Fundusz Zdrowia",
-      "confirmed_by": 4,
+      "confirmed_by": 3,
       "summary": "Komunikat dla świadczeniodawców - eDiLO Narodowy Fundusz Zdrowia (NFZ)."
     },
     {
@@ -806,6 +806,14 @@
   ],
   "guidelines": [
     {
+      "title": "Trastuzumab deruxtecan plus pyrotinib shows promise in HER2+ MBC - European Society For Medical Oncology | ESMO",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNZTZIZ3FqYTROZ3NBLWsxaEFhbWVNdEJSTFlxelZ4TGlmdW4wUEFMNHl0ZGF2YVBXTlhQVEZacEJYOXlSdWV6N1lReE9xRnlVZjVoRUFibm5FalU2OXlkVWh5NEV5ak14bUJSeExyYzNoSXVKUUUwWU93clVXZXA1ZkhBRHUyd1FXRXNaLTVkMUlJMXZzTmtFN2NaUVR2ZlNJdUdhWTRzVVNINUY1NnJYRVRzbmtFMjl1WHduWS1hQnNDY2w2TmlrRG9oQURlVHlsRlZuMDI3a2RxcnFyWUR0OG5JRW51TzFucmRIX2JocVZoQjFZRE54Z2FwOE12ZlBiRHNR?oc=5",
+      "date": "2026-12-07T13:18:01Z",
+      "source": "ESMO (onkologia)",
+      "confirmed_by": 1,
+      "summary": "Trastuzumab deruxtecan plus pyrotinib shows promise in HER2+ MBC European Society For Medical Oncology | ESMO."
+    },
+    {
       "title": "Immune-Mediated Myocardial Inflammation: Multimodality Imaging and a Phenotype-Based Framework for Diagnosis and Management - professional.heart.org",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZlNZWkRGS2lZMktKQUZSX1ZpNTZNdkR1SE1kWkJBN1g5bEhGNzQxYUFndEE4SXFGZDFKazJCSDJSNEhMNjYzNVRpcHlkRzllS1ZHWERvSDZlc1AxTmRXNDRZVGpRd1dhR010VjU3VDdNcm0xckJDMlB2dUNDM1hBWWRQbzM0RDlQeE5vSmJpUQ?oc=5",
       "date": "2026-12-07T10:06:12Z",
@@ -916,14 +924,6 @@
       "source": "ESMO (onkologia)",
       "confirmed_by": 1,
       "summary": "ESMO Biomarker Navigator European Society For Medical Oncology | ESMO."
-    },
-    {
-      "title": "First-line anlotinib plus benmelstobart improves survival in advanced squamous non-small cell lung cancer - European Society For Medical Oncology | ESMO",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMl9rcGs4MlM1SmV6Z2podElYekliR1psLUlSSE9yc3liSFNZbG9Gd1Y5djZNNXplY0tnSklTTDFsdndZdC1ScEVwVWN4ODg2cGpuM0NGSVRMOFZUcXlqQzU3THhRN3dweG15TkliUUlodGdUQ0tFaUsyUzFKMUZ6N3lOcEhraDJzT1VuLVVwX09YS3ZzYlRFMzRvM0JxNGUwTEdQdW91SUdETkhNakt0c2lndmlBVjFvX0I0SmFyWm5qVXJ0YjE5cG9kOG54Q2ZtV283RG14akVLU0R3UEJ3eEtKY1dfR1k?oc=5",
-      "date": "2026-12-04T13:20:42Z",
-      "source": "ESMO (onkologia)",
-      "confirmed_by": 1,
-      "summary": "First-line anlotinib plus benmelstobart improves survival in advanced squamous non-small cell lung cancer European Society For Medical Oncology | ESMO."
     },
     {
       "title": "Weekly US Influenza Surveillance Report: Key Updates for Week 47, ending November 28, 2026 | FluView - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1062,6 +1062,14 @@
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "Operational readiness toolkit for filovirus disease outbreaks, including Bundibugyo, Ebola and Marburg World Health Organization (WHO)."
+    },
+    {
+      "title": "Call for public comments and invitation to review: Draft Global Digital Health and AI Competency Framework - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUGlSY2lKdHNlZWl4cXVTV2hXblNCZnZTMFZPOGFYWTdjc0pJNjJQaGtkQVJfWXhjamE1R3prVTBYa084V0dqamYtWnhuYmFKZ1pDa3JGSkp5WmY1aTZSNmJxMjhVcW90TEk5S29lNURiQUdUbWF1VmtnVVFZNmVwWjZ3d2VZRU9hZDZNamlsay1fUnNROGpHWUF1VHZ4UTltU2tlVHM3Y3BhNFhxZ1hCcFpsbkVkVjVNdkVacXNqSl92VzRVSGdNOUlCYnZYTWMxNE5IQUV5anVaZWE5T0xoa0g5azZMeFk?oc=5",
+      "date": "2026-12-07T12:34:16Z",
+      "source": "WHO Disease Outbreak News",
+      "confirmed_by": 1,
+      "summary": "Call for public comments and invitation to review: Draft Global Digital Health and AI Competency Framework World Health Organization (WHO)."
     },
     {
       "title": "Advancing AI for health: from innovation to impact through global collaboration - World Health Organization (WHO)",
@@ -1446,14 +1454,6 @@
       "source": "ECDC",
       "confirmed_by": 3,
       "summary": "Seasonal surveillance of dengue in the EU/EEA – 2026 – Weekly report European Centre for Disease Prevention and Control (ECDC)."
-    },
-    {
-      "title": "SCORE for health data technical package - World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56aWVlcFBEaFVCN0xmUURJVWZtVlluTWh6bHM4bXZXM3JVb2Z5NDNjM1BoTk14TUpCQUUxQnM5cDRaT3g3Qmh3U09CRWZTT0x2U1E?oc=5",
-      "date": "2026-12-04T21:10:52Z",
-      "source": "WHO Disease Outbreak News",
-      "confirmed_by": 1,
-      "summary": "SCORE for health data technical package World Health Organization (WHO)."
     }
   ],
   "clinical_trials": [
@@ -1658,6 +1658,14 @@
       "source": "Drugs.com",
       "confirmed_by": 1,
       "summary": "\"LU W22\" Pill Images Drugs.com."
+    },
+    {
+      "title": "UNII - F1S31JM6BY | UNII Search Service - precisionFDA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9la3BsNHVscE5NZFFkNlJ4LVhLOFZPWUdpaVNDd2IxZmxfVHpSZmlhYjdXNTBVRzlYTzFRV3MxSjhkRTlhc2x5TjJIbkdfNFpRektlZHo4aFZvRm9YdS1McTY0c0JiUG8?oc=5",
+      "date": "2026-12-07T00:07:42Z",
+      "source": "FDA Drug News",
+      "confirmed_by": 1,
+      "summary": "UNII - F1S31JM6BY | UNII Search Service precisionFDA (.gov)."
     },
     {
       "title": "Mucinex Fast-Max Cold & Flu (All-in-One) + Tranylcypromine: Can You Take Them Together? - Drugs.com",
@@ -1954,14 +1962,6 @@
       "source": "FDA Drug News",
       "confirmed_by": 1,
       "summary": "Class 2 Device Recall Virata Spinal Fixation System U.S. Food and Drug Administration (.gov)."
-    },
-    {
-      "title": "Class 2 Device Recall Virata Spinal Fixation System - U.S. Food and Drug Administration (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04bDJXRkdXZnNWRVFLc2RiSzRVaU1FWlhCeVNvb25CbWNuR3pNZEd1aHVCYmE2eXotVVBqQWh4V3FRcmt4X0tQU2w0cDBKbjRHZ2RrZTRhN2RvN0Z1S05EdUNLTk9iMEpaS3R1ZUlzeHozcVQ1RXhfNmlaT0dOc1k?oc=5",
-      "date": "2026-12-05T04:53:21Z",
-      "source": "FDA Drug News",
-      "confirmed_by": 1,
-      "summary": "Class 2 Device Recall Virata Spinal Fixation System U.S. Food and Drug Administration (.gov)."
     }
   ],
   "critical_alerts": [
@@ -2016,6 +2016,14 @@
       "summary": "Operational readiness toolkit for filovirus disease outbreaks, including Bundibugyo, Ebola and Marburg World Health Organization (WHO)."
     },
     {
+      "title": "Call for public comments and invitation to review: Draft Global Digital Health and AI Competency Framework - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUGlSY2lKdHNlZWl4cXVTV2hXblNCZnZTMFZPOGFYWTdjc0pJNjJQaGtkQVJfWXhjamE1R3prVTBYa084V0dqamYtWnhuYmFKZ1pDa3JGSkp5WmY1aTZSNmJxMjhVcW90TEk5S29lNURiQUdUbWF1VmtnVVFZNmVwWjZ3d2VZRU9hZDZNamlsay1fUnNROGpHWUF1VHZ4UTltU2tlVHM3Y3BhNFhxZ1hCcFpsbkVkVjVNdkVacXNqSl92VzRVSGdNOUlCYnZYTWMxNE5IQUV5anVaZWE5T0xoa0g5azZMeFk?oc=5",
+      "date": "2026-12-07T12:34:16Z",
+      "source": "WHO Disease Outbreak News",
+      "confirmed_by": 1,
+      "summary": "Call for public comments and invitation to review: Draft Global Digital Health and AI Competency Framework World Health Organization (WHO)."
+    },
+    {
       "title": "Advancing AI for health: from innovation to impact through global collaboration - World Health Organization (WHO)",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMVdfT1RRSFZwalQ2UWRFMXhub1VZdTNSeDVyVjFULUdXU1NyYTBWS0lNTFRlOE9peTBpa19sOFJwbFBHQVZMREpBaUhiampvUVMta2lsTE1DeHhyZXZDekxaVnBNWHQzcllKZWFHVFdRdEx6TDU0RHFZd0ZQT2hCSlR2WUl4cWJXSTVNTUMwcVVsSk5mZXlrM3FteF83eHZ2M2YxOE83UEZpTXhtLWJzRlZDVEtlbE91TGFUSQ?oc=5",
       "date": "2026-12-07T11:07:45Z",
@@ -2030,14 +2038,6 @@
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "Advancing AI for health: from innovation to impact through global collaboration World Health Organization (WHO)."
-    },
-    {
-      "title": "Global Launch of HorizonX: WHO’s Global Simulation Exercise Programme - World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPc2tkTTVpWE9WR25YNVZpR20wVjVxN1pSUE5ra0ZvVjd0YlJ5WVB2QXZIR0lISlItNXVmLUhCTXMzakw2c1JTQUg1Ul9KVk5xdW9INm1HRTBaNkFaM3JzRlc5aWJ6dTltUnp3VjlPM1RCYjdWS3VxY0o3NFJyamk5eklWMVZqazFmV3ZaTGlnNVMyVEthSzBuR0JENkpSN2s0dEozcXZwLWR5TjJFS1VKVldoaFFXcDhoOGdZUnlCM0g3Y1ZVZzFka1I0UURHMTBhZnhEM3BwSFo?oc=5",
-      "date": "2026-12-07T09:14:54Z",
-      "source": "WHO Disease Outbreak News",
-      "confirmed_by": 1,
-      "summary": "Global Launch of HorizonX: WHO’s Global Simulation Exercise Programme World Health Organization (WHO)."
     }
   ]
 }
