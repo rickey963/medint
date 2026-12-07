@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T07:53:31Z",
+  "last_updated": "2026-12-07T07:57:44Z",
   "poland": [
     {
       "title": "Pilotaż KOWZS potrwa dłużej. Z kompleksowej opieki skorzystają kolejni pacjenci - Alert Medyczny",
@@ -56,6 +56,14 @@
       "source": "alertmedyczny.pl",
       "confirmed_by": 1,
       "summary": "Rusza nabór FEnIKS dla POZ. Placówki mogą otrzymać nawet 600 tys. zł Alert Medyczny."
+    },
+    {
+      "title": "„Uczniowie zmieniają cukrzycę” w Centrum Nauki Kopernik. Edukacja zdrowotna dla tysięcy odwiedzających - PolitykaZdrowotna.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOTRYNUdXQzNZWldDQ1NGaENtOHkzRTd1TFE1eTVlRUhmclBpOG9NUURlWllqNHlZbFdMd3lEVHAzWU5yaFhMaDRweS05Q24wVjBZSWZncGFIR2RhcFFONnNfSlZKR3ZNaTlwQS1VeXBkVkRUOXZNZHl3aU9wcldDV1FR?oc=5",
+      "date": "2026-12-07T05:30:00Z",
+      "source": "Polityka Zdrowotna",
+      "confirmed_by": 1,
+      "summary": "„Uczniowie zmieniają cukrzycę” w Centrum Nauki Kopernik. Edukacja zdrowotna dla tysięcy odwiedzających PolitykaZdrowotna.com."
     },
     {
       "title": "Przenośna biodrukarka 3D może wspierać regenerację kości bezpośrednio podczas operacji - Alert Medyczny",
@@ -392,14 +400,6 @@
       "source": "Medonet",
       "confirmed_by": 1,
       "summary": "Zwłoki Augusta II Sasa zaczęły czernieć. Dziś wiemy, co się stało Medonet."
-    },
-    {
-      "title": "Pomaganie innym sprzyja dobrostanowi psychicznemu. Kto korzysta najbardziej? - Alert Medyczny",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb211NXRNRU9IZ3Bscmlham9GREFQNk9NRExjMU9raGQzbkZKSTRqVjZ3enR4eVNNLWE4cy0tUW9CNU52TDZZb1lVWWNPcmJWT1Q5eEdncWZSR0U0RjhyQjMwWmg3cEtYYmpWRnE0Z1UzWEZfTHNxbWN1SU9WY1FsZ0dyM3EwaE5RZ0I1S2ZfamRycnVxR0ctbVA2a1FDd0VRV1E?oc=5",
-      "date": "2026-12-06T08:35:40Z",
-      "source": "alertmedyczny.pl",
-      "confirmed_by": 1,
-      "summary": "Pomaganie innym sprzyja dobrostanowi psychicznemu. Kto korzysta najbardziej? Alert Medyczny."
     }
   ],
   "world": [
@@ -902,20 +902,20 @@
       "summary": "First-line anlotinib plus benmelstobart improves survival in advanced squamous non-small cell lung cancer European Society For Medical Oncology | ESMO."
     },
     {
-      "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
-      "date": "2026-12-04T08:00:00Z",
-      "source": "CDC (rekomendacje)",
-      "confirmed_by": 4,
-      "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
       "title": "Weekly US Influenza Surveillance Report: Key Updates for Week 47, ending November 28, 2026 | FluView - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zcmkyYWRpVkJjbWEtakxiaFYtdG10YTBzcXlXMF9YX2Fwa0Vwek1jOV95TFVOd3RXbTk3ZU9YOGw2ZVRGVVh1TkpCXzlwRTR1N0RyX0VoMy1qSzY1Sy15TklHSTRLTFVWX3c?oc=5",
       "date": "2026-12-04T08:00:00Z",
       "source": "CDC (rekomendacje)",
-      "confirmed_by": 1,
+      "confirmed_by": 2,
       "summary": "Weekly US Influenza Surveillance Report: Key Updates for Week 47, ending November 28, 2026 | FluView Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+      "date": "2026-12-04T08:00:00Z",
+      "source": "CDC (rekomendacje)",
+      "confirmed_by": 3,
+      "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Respiratory Illnesses Data Channel - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1658,14 +1658,6 @@
       "summary": "Study Details | NCT07974434 | Substudy 1 EMBOLD Prostate-203: A Study of Risvutatug Rezetecan Versus Docetaxel in Participants With Metastatic, Chemo-naive Androgen Pathway Modulator-resistant Prostate Cancer (Previously Known as mCRPC) ClinicalTrials.gov."
     },
     {
-      "title": "A Study to Learn About the Safety and Effects of IPN60330 in Adults With Advanced Solid Tumors - ClinicalTrials.gov",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yaUg1djZRSVVMMl9janBJR19KN196SzM5dGF0RWU5M21Nb3pCeE96Vk1xQmlCZEd0QWwwQ0pZZVcwYWJWcGxaRHlGckYtZl9uQ0ZKWEpnSQ?oc=5",
-      "date": "2026-12-04T08:00:00Z",
-      "source": "ClinicalTrials.gov",
-      "confirmed_by": 1,
-      "summary": "A Study to Learn About the Safety and Effects of IPN60330 in Adults With Advanced Solid Tumors ClinicalTrials.gov."
-    },
-    {
       "title": "Study Details | NCT07697456 | Study of Advanced Therapies for the Treatment of Adult Participants With Moderately to Severely Active Crohn's Disease or Ulcerative Colitis - ClinicalTrials.gov",
       "url": "https://clinicaltrials.gov/study/NCT07697456",
       "date": "2026-12-04T08:00:00Z",
@@ -1680,6 +1672,14 @@
       "source": "ClinicalTrials.gov",
       "confirmed_by": 1,
       "summary": "Study Details | NCT07147231 | Testing the Effectiveness of the Anti-cancer Drug Pidnarulex (CX-5461), in Combination With Another Anti-cancer Drug Cemiplimab (REGN2810), in Treating Refractory Microsatellite Stable Colorectal Cancer ClinicalTrials.gov."
+    },
+    {
+      "title": "A Study to Learn About the Safety and Effects of IPN60330 in Adults With Advanced Solid Tumors - ClinicalTrials.gov",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yaUg1djZRSVVMMl9janBJR19KN196SzM5dGF0RWU5M21Nb3pCeE96Vk1xQmlCZEd0QWwwQ0pZZVcwYWJWcGxaRHlGckYtZl9uQ0ZKWEpnSQ?oc=5",
+      "date": "2026-12-04T08:00:00Z",
+      "source": "ClinicalTrials.gov",
+      "confirmed_by": 1,
+      "summary": "A Study to Learn About the Safety and Effects of IPN60330 in Adults With Advanced Solid Tumors ClinicalTrials.gov."
     },
     {
       "title": "Fosamprenavir for Laryngopharyngeal Upper Airway Tissue Treatment and Enzyme Reduction (FLUTTER) - ClinicalTrials.gov",
@@ -2122,7 +2122,7 @@
       "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
       "date": "2026-12-04T08:00:00Z",
       "source": "CDC (rekomendacje)",
-      "confirmed_by": 4,
+      "confirmed_by": 3,
       "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
     }
   ],
