@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T08:27:48Z",
+  "last_updated": "2026-12-08T08:31:35Z",
   "poland": [
     {
       "title": "Te 31 porodówek ma uniknąć likwidacji. Każda może otrzymać 5,7 mln zł rocznie - Alert Medyczny",
@@ -176,6 +176,14 @@
       "source": "Medycyna po Dyplomie",
       "confirmed_by": 1,
       "summary": "Wszystko na temat: medycy Podyplomie.pl."
+    },
+    {
+      "title": "Janusz Magdoń zmarł po ciosie w klatkę. Mogło dojść do wstrząśnienia serca - Medonet",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNGVFZGlVUTVDWGJfUkVTMUpXSG5BZm5qT3p3S0JDWV92RXYzVEZHVXR4amM0eTdZZG9lOVVURENmSnh3Y2hkY3JZM3FZbjFpR0hQclJXUlNwNThBS1pseEp5YlhRLTlHeEwxZ0hRYVhzNWNCSHFXOWFRY0dkME1lRVVwbHJYMXdSaHRGanRVNTMta2pLLWp1bmtuWFhhbmRiTFI5ZEVMR0d6VHBOdUJNYlpVTjBrLVF0UlRRdV80VkM3VXZ0VVhRMGRoQXJlckwyd2c?oc=5",
+      "date": "2026-12-07T20:36:31Z",
+      "source": "Medonet",
+      "confirmed_by": 1,
+      "summary": "Janusz Magdoń zmarł po ciosie w klatkę. Mogło dojść do wstrząśnienia serca Medonet."
     },
     {
       "title": "CENTRALIZACJA SZPITALI - artykuły i informacje - Termedia",
@@ -392,14 +400,6 @@
       "source": "Rynek Zdrowia",
       "confirmed_by": 1,
       "summary": "Emeryci mogą dostać zwolnienie z opłat za śmieci. Trzeba złożyć wniosek Rynek Zdrowia."
-    },
-    {
-      "title": "Multiforum Medycyna Ratunkowa 2027 - Podyplomie.pl",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQakhvRlRLalFMMk9yaGhPOGpRb0R0eFhuVG5BQUlEM1c5bmdvbzJxajBGcTUwTWp1YUxhZGN1Ym9LX09ZbDJDd2didTRDM3JKRFJQNUEyUHQ3cGxCcUFPaHNPUHB6ZXlvQXVSMGtjYnJkZWYwZ2c3ZkFmQ1BRTHA5a3NR?oc=5",
-      "date": "2026-12-07T16:01:00Z",
-      "source": "Medycyna po Dyplomie",
-      "confirmed_by": 1,
-      "summary": "Multiforum Medycyna Ratunkowa 2027 Podyplomie.pl."
     }
   ],
   "world": [
@@ -632,7 +632,7 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMjBFeko1d2NUMktUR2dnb1FsdmhCbG5QNFR0ZEZsb1pBNlphc3VVZmpSTTFZUHFleHJlX2NrNm41bmtZSkZ2RXVvc0Z2T0xCRGFsVHc3RExVN3AycVFzNUxzakVBYlBSWUh5WWJSaWRpNXBPSWNIZ19MclI0Y1JFM1FuUzl2T09GZk1PVGR2OVZNR1VIU3RKSVhucnBlZFhPd0h2SnNLdw?oc=5",
       "date": "2026-12-07T18:48:58Z",
       "source": "Medscape",
-      "confirmed_by": 1,
+      "confirmed_by": 2,
       "summary": "Hospitals Given Until Christmas to Plan End of Corridor Care Medscape."
     },
     {
@@ -1028,21 +1028,13 @@
       "source": "AOTMiT",
       "confirmed_by": 1,
       "summary": "[Aktualizacja] 92. Gromadzenie danych o wynagrodzeniach – ogłoszenie Agencja Oceny Technologii Medycznych i Taryfikacji."
-    },
-    {
-      "title": "ESC 365 - ESC 365",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rNEY2dm5wWUc4NWdhUkhBaklXR1c4QzBMLXM4VzBlODJKekJMOUI4dlk2eFhNUnMwRzRUR3REZnJYdG9xTFFSU3EtODZqNzBCLVhwOHNRN2hWbjJZYlJldTA0cmRrby12YkNURjN3NA?oc=5",
-      "date": "2026-11-30T08:00:00Z",
-      "source": "ESC (kardiologia)",
-      "confirmed_by": 1,
-      "summary": "ESC 365 ESC 365."
     }
   ],
   "epidemiology": [
     {
       "title": "From global strategy to country action: WHO advances traditional medicine cooperation at European congress - World Health Organization (WHO)",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaU1vaTB1YUJvZnhaaUFMSUh4VDlOd0ZQZmhaQWRBdkVQMWMxYXB4VmpsZmVHRXJjS3VBU0hBemlidEZyU1VEQ0RfVkxoUVFMTWdmUGJrbEdubW00cW84WFN2d3lvamJ0WE9UUXdsNDk0VjQ0LU5VZE1fcF9SZHdaUHBpQU9zUlFHeXd6NTZKTGJSbmtWblhNNGpnS0xwSTI1ekpQZGtKZnZHajVaY3d5cjJYOS1yNmN0MnBLc2lWVDVidW1UZkxMaTQ1UDNiWUVBZWRIeUhTRnNrbmx1Sm5zMw?oc=5",
-      "date": "2026-12-08T04:38:35Z",
+      "date": "2026-12-08T04:44:16Z",
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "From global strategy to country action: WHO advances traditional medicine cooperation at European congress World Health Organization (WHO)."
@@ -1994,7 +1986,7 @@
     {
       "title": "From global strategy to country action: WHO advances traditional medicine cooperation at European congress - World Health Organization (WHO)",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaU1vaTB1YUJvZnhaaUFMSUh4VDlOd0ZQZmhaQWRBdkVQMWMxYXB4VmpsZmVHRXJjS3VBU0hBemlidEZyU1VEQ0RfVkxoUVFMTWdmUGJrbEdubW00cW84WFN2d3lvamJ0WE9UUXdsNDk0VjQ0LU5VZE1fcF9SZHdaUHBpQU9zUlFHeXd6NTZKTGJSbmtWblhNNGpnS0xwSTI1ekpQZGtKZnZHajVaY3d5cjJYOS1yNmN0MnBLc2lWVDVidW1UZkxMaTQ1UDNiWUVBZWRIeUhTRnNrbmx1Sm5zMw?oc=5",
-      "date": "2026-12-08T04:38:35Z",
+      "date": "2026-12-08T04:44:16Z",
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "From global strategy to country action: WHO advances traditional medicine cooperation at European congress World Health Organization (WHO)."
