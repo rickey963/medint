@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T00:18:39Z",
+  "last_updated": "2026-12-08T00:22:25Z",
   "poland": [
     {
       "title": "Kamica nerkowa: nawet niewielkie zwiększenie nawodnienia może zmniejszyć ryzyko nawrotu o 24% - Alert Medyczny",
@@ -16,6 +16,14 @@
       "source": "alertmedyczny.pl",
       "confirmed_by": 1,
       "summary": "AI pomaga lekarzom wykrywać krwotoki mózgowe. Rozwiązanie CGI z certyfikatem MDR Alert Medyczny."
+    },
+    {
+      "title": "Zamienniki dla \" Perampanel Orion - remedium.md",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Hal9IdDJXZ1Y1ekk3c05HVFdUakdGMWYxbDE1OGJNbENzY0x5bkVqdVNGNVBYWnUyQWFCb19rZzlSZXlsRXNqNzlHQWVaWjZ6ZFFVM1d6eWs2dWFNQUU0QlBiZFZHVDNZMFNF?oc=5",
+      "date": "2026-12-07T22:25:52Z",
+      "source": "Remedium.md",
+      "confirmed_by": 1,
+      "summary": "Zamienniki dla \" Perampanel Orion remedium.md."
     },
     {
       "title": "Wszystko na temat: medycy - Podyplomie.pl",
@@ -392,14 +400,6 @@
       "source": "Rynek Zdrowia",
       "confirmed_by": 1,
       "summary": "Pacjent ma się skupić na leczeniu, a nie umawianiu wizyt. Jest plan dla chorych na raka płuca Rynek Zdrowia."
-    },
-    {
-      "title": "Ogłoszenia o pracę - Narodowy Fundusz Zdrowia (NFZ)",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWmZITUMtemtwclZNdWg5Y29SM2RjOGpwdzlHSnduWFRRS3BIc1pTeEk1ZUx6d0NKeFAtU1hxSVI5cnZlSkRabERQV1M1dTVNR2w0djdISkpBVUtYQXNpWW5RWFRBNWY2YUNWSHJHb2xVZmlrMFZ1RDlIenNseF9nYTNn?oc=5",
-      "date": "2026-12-07T13:58:00Z",
-      "source": "Narodowy Fundusz Zdrowia",
-      "confirmed_by": 1,
-      "summary": "Ogłoszenia o pracę Narodowy Fundusz Zdrowia (NFZ)."
     }
   ],
   "world": [
@@ -1048,20 +1048,20 @@
   ],
   "epidemiology": [
     {
-      "title": "Overview of respiratory virus epidemiology in the EU/EEA, week 48, 2026 - European Centre for Disease Prevention and Control (ECDC)",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTEZRcUN2Z3FTVkJIRU52VmFXdklEb0pkLWZOcVAycmJvR3lrSzFxM3hPdVhNM0RZcnlOV0d4blBacFd0Wjc2bEZkNmxsWi1iaDlNaHVkQU9QMFFDTHlQQ1UxcDdQZ1NFZmppWWxBRUZMWHdfQl80dXlqci1xOXRiNmZn?oc=5",
-      "date": "2026-12-07T22:10:36Z",
-      "source": "ECDC",
-      "confirmed_by": 1,
-      "summary": "Overview of respiratory virus epidemiology in the EU/EEA, week 48, 2026 European Centre for Disease Prevention and Control (ECDC)."
-    },
-    {
       "title": "Suspected iatrogenic botulism cases following botulinum toxin injections - Greece - 2026 - European Centre for Disease Prevention and Control (ECDC)",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDNBS2NmZjJtRVlpeVV3c1BJWS02OXFLclphMEFldk9tZWRsNFVwakptbHZmYUdVNlZlbGpJOFJhelY1Z1JySWhOTlV0aWZRTkVGTjNOQWc2UzhmMGF4czRkTDB3UHNlMHd5dFZkQ3JyV0RiWWlWR1J4TktxdXJDSlF3?oc=5",
       "date": "2026-12-07T22:10:36Z",
       "source": "ECDC",
       "confirmed_by": 1,
       "summary": "Suspected iatrogenic botulism cases following botulinum toxin injections - Greece - 2026 European Centre for Disease Prevention and Control (ECDC)."
+    },
+    {
+      "title": "Overview of respiratory virus epidemiology in the EU/EEA, week 48, 2026 - European Centre for Disease Prevention and Control (ECDC)",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTEZRcUN2Z3FTVkJIRU52VmFXdklEb0pkLWZOcVAycmJvR3lrSzFxM3hPdVhNM0RZcnlOV0d4blBacFd0Wjc2bEZkNmxsWi1iaDlNaHVkQU9QMFFDTHlQQ1UxcDdQZ1NFZmppWWxBRUZMWHdfQl80dXlqci1xOXRiNmZn?oc=5",
+      "date": "2026-12-07T22:10:36Z",
+      "source": "ECDC",
+      "confirmed_by": 1,
+      "summary": "Overview of respiratory virus epidemiology in the EU/EEA, week 48, 2026 European Centre for Disease Prevention and Control (ECDC)."
     },
     {
       "title": "Ebola deaths hit highest weekly toll in months - CIDRAP",
@@ -1564,6 +1564,46 @@
   ],
   "pharma_market": [
     {
+      "title": "Kraig Labs Puts Industrial-Scale Spider Silk Before Global Silk Leaders - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPallRRk9LMnBhMHZRaFQ5QXhEZnVnWEVDVWdmUWZxdEZDQmhDLWUyNFd0VmZuOXh3bUN6MjZsQi1QQklwbmFBNGFkVlp6Ny1kb204THprR1FPVlZGQUN5bklWMGhSSmpPcklMRzdlS2gtLTk0WkhRTFRjQ3hfanRIcnNRYWU3MExIQlZ5bVVxSy00Z183U0hfbUNPRzB2X0dHRlNVY1BSOEpLZThZZHEzTQ?oc=5",
+      "date": "2026-12-08T00:15:30Z",
+      "source": "BioSpace",
+      "confirmed_by": 1,
+      "summary": "Kraig Labs Puts Industrial-Scale Spider Silk Before Global Silk Leaders BioSpace."
+    },
+    {
+      "title": "Ultragenyx Announces Retirement of President and CEO Dr. Emil Kakkis - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORnVKNml2Y0lkQTJERkRuT0d2eURtdlVCOXRPSzVtLW0yRE1iRHZyV1pmUFVZbXJDeTh6MENZUlZxUkFBR21GdHItR19TNmItQU4tc29KQUVsb3FScEh0b21yanU0bm5Td29vZlB2dmFlSWQ3ZTU1cHd6c2JSRUc1MDBmYklWN3ZCa3BGQ0w0UHdOUXRqT2ZUZktvY2NKWGtxSUNWVUE3N1FNSXM?oc=5",
+      "date": "2026-12-08T00:15:29Z",
+      "source": "BioSpace",
+      "confirmed_by": 1,
+      "summary": "Ultragenyx Announces Retirement of President and CEO Dr. Emil Kakkis BioSpace."
+    },
+    {
+      "title": "Zealand Pharma appoints Steven Smith, MD, as Chief Medical Officer - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbFBSSThnN0dGbFlINnlSQWxsUjhKYV9weWlqaHBPcnE5U0JHbU5HNmh4MGNhSHhkd1J4cEtPM1Jhamo0aGV4OGlHdGhNaVl5VEhrRklfZGlUMlJDdTJ2eDNLaTVHZkFzZjhhMi1lV1VXWFo1Wld3bV84eFVJYmQ4YzFaRGN0Y1YxcG1vWldhSW5pcWp1d1c1b2w2T2FldnhyMHhrNXNyOA?oc=5",
+      "date": "2026-12-08T00:15:29Z",
+      "source": "BioSpace",
+      "confirmed_by": 1,
+      "summary": "Zealand Pharma appoints Steven Smith, MD, as Chief Medical Officer BioSpace."
+    },
+    {
+      "title": "Submission of comments form - European Medicines Agency (EMA)",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zUWdGZ1RveWJMaWV4ZVNsd3llNGt0aWlSSUh0QzFzenR1YU1SMmQ4V2x1SEJzU0xZM3U4bUhtdFd4LTYySVhuMUlLSXk2ZHIxakE?oc=5",
+      "date": "2026-12-07T22:33:09Z",
+      "source": "EMA",
+      "confirmed_by": 1,
+      "summary": "Submission of comments form European Medicines Agency (EMA)."
+    },
+    {
+      "title": "TPLC - Total Product Life Cycle - U.S. Food and Drug Administration (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxORlBLdEczNWlUdjY2VVBfajMxQk9xUXNycXZHeWpwaU5BYXh4MGJOcFd4aDFpeW52dTlIZ3IyUTc0a2NiamdlMEcwUXV1aUFVMm1fUG1LVW5jcTRtbHB6a3FfRWVvNjlLN194NGJTamd6TGNQcmZGYS13QXIwdFlPUzBZcEtvWWo5STk1Vk5QZ21MVWdYR3FsRnk3SGNqR3YwSldIZFJyaTZJYWptLUF1Wm1DRVd6b2NkdG1fNlBUSnlaME1BR1FLZjhWbUtBMngyMTM1T3lwVVJfNV93eHpySDFBZWc5aHRwSjg3bHplUWVQdlEzNW1aRDduOTlUeVFqZ0h2TjJn?oc=5",
+      "date": "2026-12-07T21:32:53Z",
+      "source": "FDA Drug News",
+      "confirmed_by": 1,
+      "summary": "TPLC - Total Product Life Cycle U.S. Food and Drug Administration (.gov)."
+    },
+    {
       "title": "New report provides first EU-level analysis of antimicrobial use by animal species - European Medicines Agency (EMA)",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSEFUT3hpTm1UbC1Ya3ExMEtFTGlKWU9XeHg2MlFSd0NXelo2Sl95S2FkVzVkR0JzaGlIdDNTS3RaZV9OS1dEMGI3NTh4c1VtTjZkcTUxbFZ4Ynh3bjJUNnpLU183LUVnRDdUTUNaQXdmM1JpY2kzR1hfWHFGS3dOMkhMUC11VlZVV1dPUjkzWjVoSFI5d3Nwa3NEQktFamFuX05XajNCVmwxMkxyZnVB?oc=5",
       "date": "2026-12-07T21:07:00Z",
@@ -1634,6 +1674,14 @@
       "source": "Drugs.com",
       "confirmed_by": 1,
       "summary": "RSNA: Fat Quality Biomarkers Linked to Stages of Cardiovascular-Kidney-Metabolic Syndrome Drugs.com."
+    },
+    {
+      "title": "\"0 25 1035\" Pill Images - Drugs.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ycnFLSWs3amEyTXBpYURrNjFZYmI1WW5BNFE3ejZ3LTMxd0lOV0dubUppa0tyX3Y1YTJqYjBiWnd6VzZoZzRtZGFJZ1VKQkd4TlVsS1cxdXo3TS1zX3V6bkZ0MUExYTA?oc=5",
+      "date": "2026-12-07T18:57:55Z",
+      "source": "Drugs.com",
+      "confirmed_by": 1,
+      "summary": "\"0 25 1035\" Pill Images Drugs.com."
     },
     {
       "title": "RSNA: Genicular Artery Embolization Safe for Chronic Pain After TKA - Drugs.com",
@@ -1914,54 +1962,6 @@
       "source": "FDA Drug News",
       "confirmed_by": 1,
       "summary": "Sunflower Food Company Recalls Rabbit Creek Premium Butterscotch Cookie Mix due to Undeclared Peanut U.S. Food and Drug Administration (.gov)."
-    },
-    {
-      "title": "NDA/BLA Multi-Disciplinary Review and Evaluation - U.S. Food and Drug Administration (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE00UjQ5aG1RalMzX0I0Q0ZrVExWdEVZdVp6U0N1UDMwV3VBdzRIRGlKbmJ2OXNCNjlzSFFCa19LTzMzckhNRmVRU0JSNW1XY1JsbFlF?oc=5",
-      "date": "2026-12-07T04:57:46Z",
-      "source": "FDA Drug News",
-      "confirmed_by": 1,
-      "summary": "NDA/BLA Multi-Disciplinary Review and Evaluation U.S. Food and Drug Administration (.gov)."
-    },
-    {
-      "title": "AbbVie, Genmab pause FDA filing for Epkinly combo in first-line DLBCL, seeking to confirm phase 3 win - Fierce Pharma",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNU94cG9DazcwM0ZLQXhZNm1yV2NFdF81VjJENEtXZmZHSGUxc3lOMnZLUmZnaHpuZGp0cEF1NFF6WEE0dFJ0SnRrME9LUGdrakpVeFdYcDFQNThvcE5qeUJDUll3MWU3N1I0UmtRY3NJRFhCNjM1dEs3SHJNYnRONmN5T3VDUVljMDl4Z1NjVzRjWkJ0ajRqazNmZHF3ak95dkFnOUxaX2t3UTZPZGZjbFRGYzVGTGtm?oc=5",
-      "date": "2026-12-07T02:30:00Z",
-      "source": "FiercePharma",
-      "confirmed_by": 1,
-      "summary": "AbbVie, Genmab pause FDA filing for Epkinly combo in first-line DLBCL, seeking to confirm phase 3 win Fierce Pharma."
-    },
-    {
-      "title": "Rebisufligene etisparvovec (Fayuvi) Use During Pregnancy - Drugs.com",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNZmlJNTJoMTl5ano1WXo4a2Z5X1hfTWRaRmhibDVRZTZFUk1RQWFodGZoSFhPWW01ZVFEUUZkeV9ldURPaTN5SjcydTdXNkRFd09tNjI3Q1J0Q1NwNTdvSjR4bm83Q0syenllbElJaVM?oc=5",
-      "date": "2026-12-07T01:27:43Z",
-      "source": "Drugs.com",
-      "confirmed_by": 1,
-      "summary": "Rebisufligene etisparvovec (Fayuvi) Use During Pregnancy Drugs.com."
-    },
-    {
-      "title": "\"lu w22\" Pill Images - Drugs.com",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kdHJmdHFTR1pVSzQ3dnQtXzB2OHUzWGxCek1rQmZUS1Uzb3dVbDFHX0pMVktfc0RoS0QwWVE0eWZEcUtNc0J0akFqUHVEWmpNNEdOa0hPOE9mN21HZFE?oc=5",
-      "date": "2026-12-07T01:02:13Z",
-      "source": "Drugs.com",
-      "confirmed_by": 1,
-      "summary": "\"lu w22\" Pill Images Drugs.com."
-    },
-    {
-      "title": "\"LU W22\" Pill Images - Drugs.com",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GNlFQX2RocmNGWkI0aVg5SURlWlFWNDJyeDFGeV92MXJ0aUZxMXNpVG9ISkprTjZiSUVDOXJsRnpaWjdNQWJnLXk3MVhRZnd5RlNOS3A0TExocVBGb3dRVA?oc=5",
-      "date": "2026-12-07T00:29:37Z",
-      "source": "Drugs.com",
-      "confirmed_by": 1,
-      "summary": "\"LU W22\" Pill Images Drugs.com."
-    },
-    {
-      "title": "UNII - F1S31JM6BY | UNII Search Service - precisionFDA (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9la3BsNHVscE5NZFFkNlJ4LVhLOFZPWUdpaVNDd2IxZmxfVHpSZmlhYjdXNTBVRzlYTzFRV3MxSjhkRTlhc2x5TjJIbkdfNFpRektlZHo4aFZvRm9YdS1McTY0c0JiUG8?oc=5",
-      "date": "2026-12-07T00:07:42Z",
-      "source": "FDA Drug News",
-      "confirmed_by": 1,
-      "summary": "UNII - F1S31JM6BY | UNII Search Service precisionFDA (.gov)."
     }
   ],
   "critical_alerts": [
