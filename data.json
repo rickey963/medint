@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T11:18:32Z",
+  "last_updated": "2026-12-09T11:22:31Z",
   "poland": [
     {
       "title": "Wizyty psów i kotów w hospicjach. Senat mówi \"tak\" - PolitykaZdrowotna.com",
@@ -404,6 +404,14 @@
   ],
   "world": [
     {
+      "title": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial - Nature",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0taS1tVUY4NWVsb3VhQVAyb3VMcTJhclgyQWpPeFdhVGt3bVVSRERKbFdDd2xQN0xoYWItNTNjNHNoMm9LZnVPU2p0SmY5WnY4bmRaYnpOVEVQb3ZCQVY0?oc=5",
+      "date": "2026-12-09T11:15:23Z",
+      "source": "Nature Medicine",
+      "confirmed_by": 1,
+      "summary": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial Nature."
+    },
+    {
       "title": "How Simulation Prepares Physicians for Real-World Care - Medscape",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORVF2WGxJdmVTVEt1cEJfUmZyMEp4QTlBQ0tES1RhN29GVE56NXBrcUVzUkd4eUdINEZLWGZpdEQ3b2dfbjRncnExN0NKbFJrZzU3Qi01cG5rX1dGUDdpT3FNZUlTVGo1MHhULUJTem0zUF9ELVRTS213QjNncW0xcnRGSVpIV1ZFWFp5YlkwckRPZGVvZHpCc0VvQmFPMTkzN0E?oc=5",
       "date": "2026-12-09T09:56:29Z",
@@ -794,14 +802,6 @@
       "source": "STAT News",
       "confirmed_by": 1,
       "summary": "Treeline Biosciences, biotech’s silent unicorn, speaks at last STAT."
-    },
-    {
-      "title": "Anthropic, Google, Microsoft, and OpenAI to fund behavioral science research - STAT",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSHNCcnRZVlQ0d3Y3dlJCSS1PRDViUzV1VEgtSThfa25EME5ENENZSU55dEF3eEJPNkx5bmlBT2pIVS1mTmh3d0pnYnpfaGt4RkhpTDlwT081U1c2YWl6eWs5WVY5Znpzd2pwWmRzZURIRDVzN3IxTGVzVktydFdjU3hBSDRpcG42RnAyRVNkdV8tTXdwclROT2ZpUmx6Zw?oc=5",
-      "date": "2026-12-08T14:51:38Z",
-      "source": "STAT News",
-      "confirmed_by": 1,
-      "summary": "Anthropic, Google, Microsoft, and OpenAI to fund behavioral science research STAT."
     }
   ],
   "guidelines": [
@@ -990,20 +990,20 @@
       "summary": "Statins alter the composition of atherosclerotic plaques independently of cholesterol lowering European Society of Cardiology."
     },
     {
-      "title": "Stanowiska podjęte przez Prezydium NRL w dniu 4 grudnia 2026 r. - NIL",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcVM3TDlGNFA2emxoU2w4akUySmppbGEtbzJwZUZrY3N4a1RfNmUxYnQ3UU1CaWpOTEJXaE9NQ3FRSkdzRzR5TUF5WUtneHFsUlo1TktiS0hrY1BGSTZKdm9qTWRYMGZoNm1iSWl4M3lnQ19WSWxmMl9rc0VvZENOUWZZY3ZRM3dibUpObFFyS2FqakVJVUQ4cGUtZV94ZlU?oc=5",
-      "date": "2026-12-04T08:00:00Z",
-      "source": "Naczelna Izba Lekarska",
-      "confirmed_by": 1,
-      "summary": "Stanowiska podjęte przez Prezydium NRL w dniu 4 grudnia 2026 r. NIL."
-    },
-    {
       "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://www.cdc.gov/measles/data-research/index.html",
       "date": "2026-12-04T08:00:00Z",
       "source": "CDC (rekomendacje)",
       "confirmed_by": 4,
       "summary": "Measles Cases and Outbreaks Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "Stanowiska podjęte przez Prezydium NRL w dniu 4 grudnia 2026 r. - NIL",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcVM3TDlGNFA2emxoU2w4akUySmppbGEtbzJwZUZrY3N4a1RfNmUxYnQ3UU1CaWpOTEJXaE9NQ3FRSkdzRzR5TUF5WUtneHFsUlo1TktiS0hrY1BGSTZKdm9qTWRYMGZoNm1iSWl4M3lnQ19WSWxmMl9rc0VvZENOUWZZY3ZRM3dibUpObFFyS2FqakVJVUQ4cGUtZV94ZlU?oc=5",
+      "date": "2026-12-04T08:00:00Z",
+      "source": "Naczelna Izba Lekarska",
+      "confirmed_by": 1,
+      "summary": "Stanowiska podjęte przez Prezydium NRL w dniu 4 grudnia 2026 r. NIL."
     },
     {
       "title": "Weekly US Influenza Surveillance Report: Key Updates for Week 47, ending November 28, 2026 | FluView - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1086,6 +1086,14 @@
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "Noncommunicable diseases World Health Organization (WHO)."
+    },
+    {
+      "title": "Webinar: Enabling environments for people from key populations: Making access to health services a reality - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdXY0ZFlQaGdJMGZ3MThzNnhIeEFRYjJkeDBaWG1KV2xzVTRXOF9KWXVsSk1jU25vQXIwNFBTMUs0YVdjTDdxX1ppRzZ6X3BKR3NHRl8yb2wySU83dGU4MnVwMm0zQXVlMzh6Qkp5TnlvWEpCSTJQTVZfMVhkUjhmY2VTQ3N1UW1oY2Q0bktPTXNZZ1d0X3lEVnpSaDlPUVo1TUNfV3YydmdIelNTd2RHdWFNNVFSZ1RzRmh2NXNNNUZWeEFnVnUxNnVtemNuUQ?oc=5",
+      "date": "2026-12-09T10:25:41Z",
+      "source": "WHO Disease Outbreak News",
+      "confirmed_by": 1,
+      "summary": "Webinar: Enabling environments for people from key populations: Making access to health services a reality World Health Organization (WHO)."
     },
     {
       "title": "Malaria gains under pressure as disease changes and progress slows - World Health Organization (WHO)",
@@ -1470,14 +1478,6 @@
       "source": "CIDRAP",
       "confirmed_by": 1,
       "summary": "Udder nonsense: Social media is full of cow pies when it comes to raw milk CIDRAP."
-    },
-    {
-      "title": "CWD digest: New cases emerge in Wisconsin, Wyoming - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZkd6ZDhPQ25uREtWRXpfcnN5TS1rSzhyVUNNUGJCamJ3LTF5cjZFYnBBRV96Y19mVDR5V2xYbzRoT0FsRXhDeEJDYXpKQko3a2xwVldEVkgteExYRnNPZzJmV3VBcVkwRGl2bjk1MkxkYUxDRmt1OFZwanE0TG1oYXRuX1k2eWpYcmgzX3pLaEU4TWdRUUI4MDdPYVQ?oc=5",
-      "date": "2026-12-04T14:06:00Z",
-      "source": "CIDRAP",
-      "confirmed_by": 1,
-      "summary": "CWD digest: New cases emerge in Wisconsin, Wyoming CIDRAP."
     }
   ],
   "clinical_trials": [
@@ -2176,6 +2176,14 @@
       "summary": "Noncommunicable diseases World Health Organization (WHO)."
     },
     {
+      "title": "Webinar: Enabling environments for people from key populations: Making access to health services a reality - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdXY0ZFlQaGdJMGZ3MThzNnhIeEFRYjJkeDBaWG1KV2xzVTRXOF9KWXVsSk1jU25vQXIwNFBTMUs0YVdjTDdxX1ppRzZ6X3BKR3NHRl8yb2wySU83dGU4MnVwMm0zQXVlMzh6Qkp5TnlvWEpCSTJQTVZfMVhkUjhmY2VTQ3N1UW1oY2Q0bktPTXNZZ1d0X3lEVnpSaDlPUVo1TUNfV3YydmdIelNTd2RHdWFNNVFSZ1RzRmh2NXNNNUZWeEFnVnUxNnVtemNuUQ?oc=5",
+      "date": "2026-12-09T10:25:41Z",
+      "source": "WHO Disease Outbreak News",
+      "confirmed_by": 1,
+      "summary": "Webinar: Enabling environments for people from key populations: Making access to health services a reality World Health Organization (WHO)."
+    },
+    {
       "title": "Malaria gains under pressure as disease changes and progress slows - World Health Organization (WHO)",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEUwT1A2ZmtfbGxVTFU4MmNDVEdKQnVWY0FmdVkzOEJwOHRnd3BwZkk4UzAyeGgwVFVVbklISW1RNmZ4Z0FVVTZuY2xYQ2Q4UWhyMDN2Tm1ZZVRaSTBTWjlZaldFM0JnNHo1WGdzRElVdjRSSXR3RlEtSk1hOUVBRHg5MGtFZG5ZeDNHS1hvREM3eEFXWWdqMHBXWktHcjZyamN4dmxseEk3OFU?oc=5",
       "date": "2026-12-09T09:13:15Z",
@@ -2198,14 +2206,6 @@
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "World malaria report 2026 World Health Organization (WHO)."
-    },
-    {
-      "title": "Prosthetic Joint Infections — More Microbiologically Diverse Than Previously Thought? - NEJM Clinician",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNGxvc1hod0pnWFFuVS13dENwQnpmb1FCNXFuX3BFeV9zR1ZqbF9GMTBfT3VXUnlWOERWZkhyOWJGLWdneXVmVFgxcURIeHJybnlOQzBXT3NkYjZoRmQzdDlkcjVyMm1oOTQzTkxhZU1DWGhyRS1IZE9WeUNVaWxUZExYZk9oRTBoTHF3?oc=5",
-      "date": "2026-12-09T05:02:30Z",
-      "source": "NEJM",
-      "confirmed_by": 1,
-      "summary": "Prosthetic Joint Infections — More Microbiologically Diverse Than Previously Thought? NEJM Clinician."
     }
   ]
 }
