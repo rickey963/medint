@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T11:39:06Z",
+  "last_updated": "2026-12-09T11:43:17Z",
   "poland": [
     {
       "title": "Podwyżki dla pielęgniarek za darowizny na szpital? Dyrekcja ZOZ w Ropczycach zaskakuje propozycją - PolitykaZdrowotna.com",
@@ -16,6 +16,14 @@
       "source": "Medycyna po Dyplomie",
       "confirmed_by": 1,
       "summary": "Zagrożenia i ryzyka Sztucznej Inteligencji | Webinar z cyklu Tell me Expert już dziś o 19:00! Podyplomie.pl."
+    },
+    {
+      "title": "NIL: nie ma zgody na wykorzystywanie zawodu lekarza do okradania systemu ochrony zdrowia - Puls Medycyny",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNODR1N25BTzgySGJ2bTFrRVV0MFdnNVNPVDMxaDZDUlIxNlFRUm1xcUdsMm5COGRlX0lSVVZCc2kwTEFBOGdYNmM5Q2VwZHQxQ1RpejY3WFJyb3Y0VEE2S0c0WWhXWkx6QnYtTE1NOGFVWVVLTnNYaDU3QlRHbUppX21pZVZaSEE1a1ZSczZKczNnWTJvRkVLMWJ1TDlpZC1zVHBoQ1BZRnN5ZDY2c3F1MUFGVDVNaFM4VDR6UzJaT2NkSUpURGNGbV9PMGcyTG1wajlwVWc4cw?oc=5",
+      "date": "2026-12-09T11:10:00Z",
+      "source": "Puls Medycyny",
+      "confirmed_by": 1,
+      "summary": "NIL: nie ma zgody na wykorzystywanie zawodu lekarza do okradania systemu ochrony zdrowia Puls Medycyny."
     },
     {
       "title": "Wizyty psów i kotów w hospicjach. Senat mówi \"tak\" - PolitykaZdrowotna.com",
@@ -392,14 +400,6 @@
       "source": "alertmedyczny.pl",
       "confirmed_by": 1,
       "summary": "FDA wyróżnia technologię, która testuje ponad 150 leków na komórkach nowotworowych dziecka Alert Medyczny."
-    },
-    {
-      "title": "Podsumowanie 2026 roku - Puls Medycyny",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lYjdGWGt0S0JmTk1EWE1hVW5xTXo2Y042cEpELTYxb01Nd0pkbGtMUlZ2X3ZfdHV4cmYxcEhZSGY4VGNiQTlzQTJyc3JDOUJDRTVWcVNfVjEwX1g2eWJQaQ?oc=5",
-      "date": "2026-12-08T16:50:34Z",
-      "source": "Puls Medycyny",
-      "confirmed_by": 1,
-      "summary": "Podsumowanie 2026 roku Puls Medycyny."
     }
   ],
   "world": [
@@ -982,20 +982,20 @@
       "summary": "Statins alter the composition of atherosclerotic plaques independently of cholesterol lowering European Society of Cardiology."
     },
     {
-      "title": "Stanowiska podjęte przez Prezydium NRL w dniu 4 grudnia 2026 r. - NIL",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcVM3TDlGNFA2emxoU2w4akUySmppbGEtbzJwZUZrY3N4a1RfNmUxYnQ3UU1CaWpOTEJXaE9NQ3FRSkdzRzR5TUF5WUtneHFsUlo1TktiS0hrY1BGSTZKdm9qTWRYMGZoNm1iSWl4M3lnQ19WSWxmMl9rc0VvZENOUWZZY3ZRM3dibUpObFFyS2FqakVJVUQ4cGUtZV94ZlU?oc=5",
-      "date": "2026-12-04T08:00:00Z",
-      "source": "Naczelna Izba Lekarska",
-      "confirmed_by": 1,
-      "summary": "Stanowiska podjęte przez Prezydium NRL w dniu 4 grudnia 2026 r. NIL."
-    },
-    {
       "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://www.cdc.gov/measles/data-research/index.html",
       "date": "2026-12-04T08:00:00Z",
       "source": "CDC (rekomendacje)",
       "confirmed_by": 4,
       "summary": "Measles Cases and Outbreaks Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "Stanowiska podjęte przez Prezydium NRL w dniu 4 grudnia 2026 r. - NIL",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcVM3TDlGNFA2emxoU2w4akUySmppbGEtbzJwZUZrY3N4a1RfNmUxYnQ3UU1CaWpOTEJXaE9NQ3FRSkdzRzR5TUF5WUtneHFsUlo1TktiS0hrY1BGSTZKdm9qTWRYMGZoNm1iSWl4M3lnQ19WSWxmMl9rc0VvZENOUWZZY3ZRM3dibUpObFFyS2FqakVJVUQ4cGUtZV94ZlU?oc=5",
+      "date": "2026-12-04T08:00:00Z",
+      "source": "Naczelna Izba Lekarska",
+      "confirmed_by": 1,
+      "summary": "Stanowiska podjęte przez Prezydium NRL w dniu 4 grudnia 2026 r. NIL."
     },
     {
       "title": "Weekly US Influenza Surveillance Report: Key Updates for Week 47, ending November 28, 2026 | FluView - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1322,7 +1322,7 @@
     {
       "title": "Traditional medicine experts chart path for stronger evidence and regulation at WHO advisory meeting - World Health Organization (WHO)",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQUl2UFIxZlgyaDRaN2hqNV9JNHIxUzRqN2ZWVFlvSURNZFhOcjJNQVFnb0JrUVJjeFBEeEc0TXlqRVN0YlZYSHBXa0U0dHlfaEFlZnBnSmJraHk2bjA2STJRSXZsdGw3ak9iaXZQRFJwOThaUlMtVVdCY2ZEQlEwaERJUENyLVBfZmh2ZjBnR1NiOHl5OG83N3M0bWM1bFNheWlHZW5XQWl1Y3lXaHpLQ3laY0FrNWFQeHRMUEJMQVEydDRXOVFmMUV1aUd0U093eEpEMzU2Wk4?oc=5",
-      "date": "2026-12-07T13:50:02Z",
+      "date": "2026-12-07T14:16:12Z",
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "Traditional medicine experts chart path for stronger evidence and regulation at WHO advisory meeting World Health Organization (WHO)."
@@ -1724,6 +1724,14 @@
   ],
   "pharma_market": [
     {
+      "title": "Source Bio launches with $38M to treat liver fibrosis with gene therapy - Endpoints News",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVXNkdjRlR3AtTTlsZlpqVmZrdTVYcnVXaGNYN1VEX0xEakJXb0dNeFZRcUJhd2doY3VqVkNjdEFabmlwaEt2Mk01VlJabTZPSGx6N3NrNDdCX295REVSaFJQMDJraTFMbVRqNE5Odkd0aE4zTFpiOEF6NUNLYU1nT2FMc0JKZWMtNjFkN01JTnVEMDA?oc=5",
+      "date": "2026-12-09T11:30:00Z",
+      "source": "Endpoints News",
+      "confirmed_by": 1,
+      "summary": "Source Bio launches with $38M to treat liver fibrosis with gene therapy Endpoints News."
+    },
+    {
       "title": "Gomosdi: What is it and is it FDA approved? - Drugs.com",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04TGtJYktWSzMxOHVtS2J1TkZMdWZibWFWdlBvbEtxNEhNVlViWVEtZ0xfVEFzZWpXUG1yUkI5emtTWGFpTWd5QUhQVXFVVzFNTEM5UQ?oc=5",
       "date": "2026-12-09T09:12:11Z",
@@ -2114,14 +2122,6 @@
       "source": "FDA Drug News",
       "confirmed_by": 1,
       "summary": "Device Classification Under Section 513(f)(2)(De Novo) U.S. Food and Drug Administration (.gov)."
-    },
-    {
-      "title": "TPLC - Total Product Life Cycle - U.S. Food and Drug Administration (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNMVlNUElMbzdUeXdzOW4wRExRUXVHU0k2QXprUzBjSmtzNGdaRFFVUFBKaDNRX0t3c0tESm5kWWd4MWh6SkZDSUJGZ1IyQjNCeHl4WDVDcU1TQjZjVW9CUld4VElrZXdoX29wWXVWUVJKbnRJTnc5Wkdkd1hKeHlyRjVmTkVOaFJRY0N0aWVKcU9sYVUySV9SRmdPdHhheUFaZnlvSVRyLTdUTFZLWklTd1lTSldKYVFOWEFvWEloUjVxbHlfZEZieFpNMEdvMTV1UTJmbjUta19MWUxWdGhYa01BUE9INzVQTEg1LWVnV21MM3FGMXFzUUVTLTNKZ3JEOU5jYWpPUzBrSjNa?oc=5",
-      "date": "2026-12-08T09:59:02Z",
-      "source": "FDA Drug News",
-      "confirmed_by": 1,
-      "summary": "TPLC - Total Product Life Cycle U.S. Food and Drug Administration (.gov)."
     }
   ],
   "critical_alerts": [
