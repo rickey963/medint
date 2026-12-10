@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T11:41:46Z",
+  "last_updated": "2026-12-10T11:46:19Z",
   "poland": [
     {
       "title": "PZU Zdrowie bije rekord satysfakcji pacjentów. Aż 85% poleciłoby jego usługi - Alert Medyczny",
@@ -48,6 +48,14 @@
       "source": "Puls Medycyny",
       "confirmed_by": 1,
       "summary": "Prof. Gawlik: alergia aż 4-krotnie zwiększa ryzyko zgonu z powodu chorób serca Puls Medycyny."
+    },
+    {
+      "title": "System eZWM (e - Narodowy Fundusz Zdrowia (NFZ)",
+      "url": "https://ezwm.nfz.gov.pl/",
+      "date": "2026-12-10T10:18:06Z",
+      "source": "Narodowy Fundusz Zdrowia",
+      "confirmed_by": 4,
+      "summary": "System eZWM (e Narodowy Fundusz Zdrowia (NFZ)."
     },
     {
       "title": "Młodszy Specjalista (k/m)* w Wydziale Świadczeń Opieki Zdrowotnej - Umowa o pracę - pełen etat/ 1 etat - Narodowy Fundusz Zdrowia (NFZ)",
@@ -136,14 +144,6 @@
       "source": "Puls Medycyny",
       "confirmed_by": 1,
       "summary": "Dentysta z Piły miał wyłudzić z NFZ ponad 4 mln zł. Sobierańska-Grenda zapowiada kontrolę MZ Puls Medycyny."
-    },
-    {
-      "title": "System eZWM (e - Narodowy Fundusz Zdrowia (NFZ)",
-      "url": "https://ezwm.nfz.gov.pl/",
-      "date": "2026-12-10T09:03:39Z",
-      "source": "Narodowy Fundusz Zdrowia",
-      "confirmed_by": 2,
-      "summary": "System eZWM (e Narodowy Fundusz Zdrowia (NFZ)."
     },
     {
       "title": "Ustawa o limicie zarobków lekarzy. Minister zdrowia: mamy plan B na wypadek weta prezydenta - Puls Medycyny",
@@ -994,7 +994,7 @@
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTWJtRjhnVzRRSGFXYk5jNmRWSnA1V3dYMnFWLXRjbkpFMF9rcmlhMDRPT1pEb0tPSUFnTzFPd1BoeVhGVkNWRjRGMmdQeXNyM0NOSnR0VUFwY1BEb0M1TXB2RlpsbmVjS2NGZXBrZVVSYUNmX3NFNFhSOW5mT0NOZ09kLVE1VjFrNnVxQ2NoUHZWNUtoZzdIa0RSRG9YZlZRQTM1Yk56ajgycGxBVXlYZERuM3oteUhfV25udFo1M3poMmdnWDFqVHVwbGpFaTAyazJMc1M3cDJRT3RTbksxY1VfTjRGYkJiVXc?oc=5",
       "date": "2026-12-07T08:00:00Z",
       "source": "CDC (rekomendacje)",
-      "confirmed_by": 2,
+      "confirmed_by": 1,
       "summary": "Guidance for Cruise Ship Management of Viral Acute Respiratory Illness (ARI) Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
@@ -1030,28 +1030,12 @@
       "summary": "Stanowiska podjęte przez Prezydium NRL w dniu 4 grudnia 2026 r. NIL."
     },
     {
-      "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/measles/data-research/index.html",
-      "date": "2026-12-04T08:00:00Z",
-      "source": "CDC (rekomendacje)",
-      "confirmed_by": 4,
-      "summary": "Measles Cases and Outbreaks Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
       "title": "A Conversation in Cardiology With AI Programs About Revascularization in a Low-EF Patient With Severe MR (Also Called, “Could I Be Out of a Job?”) - HMP Global Learning Network",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPV3pXejNIdUtfakJ0OFZ0eXlnRTl5UnFiVmdHczhXeXNjLWhyQ2Jtb3JvUi1ldXBFYmFIWmtIcTZ6U012RmJyeE04amtVTkJ1R2JTeFRnckw0bVc0b2lGWVNJbURHR1M5N252aXY5S2Z0Wk8yRUM2MWtfQ20zcnhHV3RHaUtBMVBUcUpXNjZuaWdjYmh1STVodG5PbnZFOGpEUmdZaU5OWTFidmlwa3YzR1ZjLXRKcUlIS0FZaF9TdlVVX2ZDSU9RQUNYbDhRSGVnaUFPMXEwNA?oc=5",
       "date": "2026-12-03T08:00:00Z",
       "source": "Wytyczne AHA/ACC",
       "confirmed_by": 1,
       "summary": "A Conversation in Cardiology With AI Programs About Revascularization in a Low-EF Patient With Severe MR (Also Called, “Could I Be Out of a Job?”) HMP Global Learning Network."
-    },
-    {
-      "title": "Świadczenia gwarantowane obejmujące leczenie szpitalne (JGP: Q01-Q66, QU20 i PZQ01) oraz ambulatoryjną opiekę specjalistyczną w zakresie chorób naczyń - Agencja Oceny Technologii Medycznych i Taryfikacji",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPVnNDR1h1d2Q3UkpUUlJKdzNsUHRocm9tSlk1OHh6a3lnWm9MZTM1NjdtVDI4QlktTTN1M2FPY2NDWGlEdi00dUZkRTA0MkpyNmdvTjRPYlVqQ3M1VUVSdzNfRmZzcjhPNzFhOHpBOVhCQU90T2gzU3FOZ2pSRTRpdThZbTFUelQwVWxsY2xCRVFZR0pOdGlXdVV3TnhZWkF3WTFmRzQzTHRKdVlZTTI4R0FfZGFBMEYzMkZoOGh4U0ljeFRMSktLU1dOZjJYRWZla09fRnY5dWwxdFVmeFd5SWJZc2xMWmRUVnhlSlNPaGlhckNXNmQ5X1FXdkhiMERwTFlHY1VMSVpua2Z4VDBVMEY2cGs1eDZkeklZMEZn?oc=5",
-      "date": "2026-12-01T21:33:29Z",
-      "source": "AOTMiT",
-      "confirmed_by": 1,
-      "summary": "Świadczenia gwarantowane obejmujące leczenie szpitalne (JGP: Q01-Q66, QU20 i PZQ01) oraz ambulatoryjną opiekę specjalistyczną w zakresie chorób naczyń Agencja Oceny Technologii Medycznych i Taryfikacji."
     },
     {
       "title": "Rozporządzenie Ministra Zdrowia z dnia 1 grudnia 2026 r. zmieniające rozporządzenie w sprawie ogólnych warunków umów o udz - Dziennik Ustaw",
@@ -1068,6 +1052,14 @@
       "source": "AOTMiT",
       "confirmed_by": 1,
       "summary": "[Aktualizacja] 92. Gromadzenie danych o wynagrodzeniach – ogłoszenie Agencja Oceny Technologii Medycznych i Taryfikacji."
+    },
+    {
+      "title": "Protokół z posiedzenia Rady Przejrzystości w dniu 30 listopada 2026 r. - Agencja Oceny Technologii Medycznych i Taryfikacji",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdjVMdGY2OHhIaGowSE5mUWtXMUtMczFuXy00TEtDR3VzN0RsWGIzZjQ0cDlWS0M5cC1kUlFQMFNWSVVnNE14WUFxcDZDQ0ZhdV8yaTRMeU9EWXhzOUtkOFRNM0JUcDF1ZklhM3VYdnE2VkFqaTRUaEdiNm41YnczdzBLTENIaHhPOElzY0Jnb29fWHhVYVZOSVBsUUl1VlhPWVM1RUVKQWJmNXVuQldqYXpvWUV5eG8?oc=5",
+      "date": "2026-11-30T08:00:00Z",
+      "source": "AOTMiT",
+      "confirmed_by": 1,
+      "summary": "Protokół z posiedzenia Rady Przejrzystości w dniu 30 listopada 2026 r. Agencja Oceny Technologii Medycznych i Taryfikacji."
     }
   ],
   "epidemiology": [
@@ -1408,6 +1400,14 @@
       "summary": "WHO Health Emergencies EPI-WIN webinar: El Niño and health (II): different regions, different risks, different responses World Health Organization (WHO)."
     },
     {
+      "title": "Public Health Information Systems (PHIS) - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fZzlsYjNkTWJsTGY5elZNZVl2TFZqZUZ0anBoRXR3TEV6dDI1U2ZhcXhMckNjZFVKQXlJR1RuNkJXX3Nma3hVLXd0MFdUdVE0ZURsYWUyc1dXU1RTLVVPdTk0TVA2Q1JKc3c?oc=5",
+      "date": "2026-12-08T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "Public Health Information Systems (PHIS) Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
       "title": "Etymologia - Emerging Infectious Diseases journal - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlQm1hMXRZb0FwZ09iNUZtVzZNcGtfTk1aQlptQTR0M1A2Sk9JMF94US0wTTJEN2s4bjNmNVI1OEtpN0gwLThfblNMR05hU0twaUZtSDBwUVI?oc=5",
       "date": "2026-12-08T08:00:00Z",
@@ -1430,14 +1430,6 @@
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "Universal health coverage (UHC) World Health Organization (WHO)."
-    },
-    {
-      "title": "Public Health Information Systems (PHIS) - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fZzlsYjNkTWJsTGY5elZNZVl2TFZqZUZ0anBoRXR3TEV6dDI1U2ZhcXhMckNjZFVKQXlJR1RuNkJXX3Nma3hVLXd0MFdUdVE0ZURsYWUyc1dXU1RTLVVPdTk0TVA2Q1JKc3c?oc=5",
-      "date": "2026-12-08T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "Public Health Information Systems (PHIS) Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "From global strategy to country action: WHO advances traditional medicine cooperation at European congress - World Health Organization (WHO)",
@@ -1802,12 +1794,12 @@
       "summary": "Study Details | NCT04267848 | Testing the Addition of a Type of Drug Called Immunotherapy to the Usual Chemotherapy Treatment for Non-small Cell Lung Cancer, an ALCHEMIST Treatment Trial (Chemo-IO [ACCIO]) ClinicalTrials.gov."
     },
     {
-      "title": "Study Details | NCT07981298 | A Clinical Study of a c-Met-Targeted PET Tracer for the Evaluation of Malignant Tumors - ClinicalTrials.gov",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51Qm85MDdpcW1qWVhFQ1ZGUDNLMjZPTUtjMHY1X3RDTkJXRUdyT19NeFpOTVhJNHZKY1hwYTBQOHZkcXJOYW90SmNDRjBvT05GY1RNVEprNA?oc=5",
+      "title": "Study Details | NCT07981779 | Calisthenic Exercise and Dual-Task Training in Children With Mental Retardation - ClinicalTrials.gov",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sQ19hWUx6azlVWXY5dmFhQi1ITVJRdW94M3RacS1sc1NxNEdLZDd3dHlVMHp3THhkdFhBLTQ3MlRWZDNfa1FqVllYQ1R2czg4SWNIZVVmSQ?oc=5",
       "date": "2026-12-08T08:00:00Z",
       "source": "ClinicalTrials.gov",
       "confirmed_by": 1,
-      "summary": "Study Details | NCT07981298 | A Clinical Study of a c-Met-Targeted PET Tracer for the Evaluation of Malignant Tumors ClinicalTrials.gov."
+      "summary": "Study Details | NCT07981779 | Calisthenic Exercise and Dual-Task Training in Children With Mental Retardation ClinicalTrials.gov."
     },
     {
       "title": "Study Details | NCT07981259 | Furosemide Stress Test to Predict CRRT in AKI Patients - ClinicalTrials.gov",
@@ -1818,12 +1810,12 @@
       "summary": "Study Details | NCT07981259 | Furosemide Stress Test to Predict CRRT in AKI Patients ClinicalTrials.gov."
     },
     {
-      "title": "Study Details | NCT07981779 | Calisthenic Exercise and Dual-Task Training in Children With Mental Retardation - ClinicalTrials.gov",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sQ19hWUx6azlVWXY5dmFhQi1ITVJRdW94M3RacS1sc1NxNEdLZDd3dHlVMHp3THhkdFhBLTQ3MlRWZDNfa1FqVllYQ1R2czg4SWNIZVVmSQ?oc=5",
+      "title": "Study Details | NCT07981298 | A Clinical Study of a c-Met-Targeted PET Tracer for the Evaluation of Malignant Tumors - ClinicalTrials.gov",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51Qm85MDdpcW1qWVhFQ1ZGUDNLMjZPTUtjMHY1X3RDTkJXRUdyT19NeFpOTVhJNHZKY1hwYTBQOHZkcXJOYW90SmNDRjBvT05GY1RNVEprNA?oc=5",
       "date": "2026-12-08T08:00:00Z",
       "source": "ClinicalTrials.gov",
       "confirmed_by": 1,
-      "summary": "Study Details | NCT07981779 | Calisthenic Exercise and Dual-Task Training in Children With Mental Retardation ClinicalTrials.gov."
+      "summary": "Study Details | NCT07981298 | A Clinical Study of a c-Met-Targeted PET Tracer for the Evaluation of Malignant Tumors ClinicalTrials.gov."
     },
     {
       "title": "Study Details | NCT07979322 | Comparing Symptom Relief First With Starting Antibiotics Right Away for Uncomplicated and Recurrent Bladder Infections - ClinicalTrials.gov",
@@ -1894,7 +1886,7 @@
     {
       "title": "The biggest job market stories of the year - BioSpace",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVXRxSlkwWEJWd2lsVElBbzM4SkNFVmxJazUwSHF6VU9FemxOaTQyRGJab3A5TlFTN3YtbzBzUllDVlN1dEdxMnc4VGdNRG9fQmVoV09wbkRJZmJnYUhnWTJ2RWtzdm1iLXdYT3JEd1V0b1hjYV9obnFiMkpVYV9rTHp1Tlc?oc=5",
-      "date": "2026-12-10T05:03:45Z",
+      "date": "2026-12-10T05:05:38Z",
       "source": "BioSpace",
       "confirmed_by": 1,
       "summary": "The biggest job market stories of the year BioSpace."
