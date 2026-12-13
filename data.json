@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T12:00:02Z",
+  "last_updated": "2026-12-13T12:03:46Z",
   "poland": [
     {
       "title": "Łykasz je dla zdrowia. Razem mogą sobie szkodzić - Medonet",
@@ -213,7 +213,7 @@
       "title": "Znaleźliśmy Dla Ciebie - pacjent.gov.pl",
       "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQZDkyTk9FeTYxN0tQNHlKdVc2MzVRSGNPOU5MclFKMDFiX21NN0xscGpDZlptTTU3ZVJtenBRc0JhVjNGbzFnRFNmZ0ZNQnBaR29adEl0SW02RnpLYzFBS19SUHR2ZmVqdnZ4Sm5jbXJEMjVlX0dQU3Ztc2sybm9kV05JM09DdTVKWFFOOVN4bFMxVllFMTJyQllOdThTbGJfUkYtMXA5Wmhmd3REMTJzdHAzTk1YY0RRM1Iwd1JaV3YtRXc3LXhsVDJFVlBhWHJXdGhkVXZldjdCRC0wWDE3ZWswRHpxTldtaFdqNXl1VWlZZEF3Snh5WTZxX3p3TDc1UExFR0hnQXp1aDVTN3pFMnp3Y0RYMFJIc1JWTnBVS2ZKYm9rNDhLcGNuRW1DQQ?oc=5",
       "date": "2026-12-13T01:54:14Z",
-      "source": "Internetowe Konto Pacjenta",
+      "source": "Ministerstwo Zdrowia RP",
       "confirmed_by": 1,
       "summary": "Znaleźliśmy Dla Ciebie pacjent.gov.pl."
     },
@@ -1496,14 +1496,6 @@
       "summary": "Current Epidemic Trends (Based on Rt) | CFA: Modeling and Forecasting Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "Illness Levels Over Time | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/respiratory-viruses/data/activity-levels.html",
-      "date": "2026-12-11T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "Illness Levels Over Time | Respiratory Illnesses Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
       "title": "Hospitalizations and Deaths | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://www.cdc.gov/respiratory-viruses/data/illness-severity.html",
       "date": "2026-12-11T08:00:00Z",
@@ -1528,6 +1520,14 @@
       "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
+      "title": "Respiratory Illnesses Data Channel - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/respiratory-viruses/data/index.html",
+      "date": "2026-12-11T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "Respiratory Illnesses Data Channel Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
       "title": "Buruli ulcer (Mycobacterium ulcerans infection) - World Health Organization (WHO)",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS3dEX3p2UHNLUE16OHAzYi1hNVlObnhKbk5LSlVrMzBHZjhfeXkxOHFLcGJDVUMwZTJfZnhTTER3RDRzWml3X21aNGItSXZQUGFhdEdtaVNaTmtyTlhiVFlfa0x2eW9NLXJFa0xYMVVnRUFYMTluSVhtbzdtMmhBeVhkTDU4UElIUXlxclJhOExEaF9pdGNOeVFMbDg?oc=5",
       "date": "2026-12-11T08:00:00Z",
@@ -1536,12 +1536,12 @@
       "summary": "Buruli ulcer (Mycobacterium ulcerans infection) World Health Organization (WHO)."
     },
     {
-      "title": "Respiratory Illnesses Data Channel - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/respiratory-viruses/data/index.html",
+      "title": "Illness Levels Over Time | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/respiratory-viruses/data/activity-levels.html",
       "date": "2026-12-11T08:00:00Z",
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
-      "summary": "Respiratory Illnesses Data Channel Centers for Disease Control and Prevention | CDC (.gov)."
+      "summary": "Illness Levels Over Time | Respiratory Illnesses Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Wastewater Data for Measles - Centers for Disease Control and Prevention | CDC (.gov)",
