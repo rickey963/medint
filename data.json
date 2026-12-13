@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T13:28:18Z",
+  "last_updated": "2026-12-13T13:32:13Z",
   "poland": [
     {
       "title": "Młodzi coraz częściej mają raka. To może być \"główny winowajca\" - Medonet",
@@ -8,6 +8,22 @@
       "source": "Medonet",
       "confirmed_by": 1,
       "summary": "Młodzi coraz częściej mają raka. To może być \"główny winowajca\" Medonet."
+    },
+    {
+      "title": "Najczęstszy błąd przy noszeniu protezy. Tak rośnie ryzyko infekcji i ran - Medonet",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdHFUUUFlOTVLZDduY2NySUhnbXpkM3pYZjBZU1J4b2IwR2dDZS1rblRjY21lR2tpWTFpck1za2RLN2FnODdCSjl6TDAxdTVSVkxlQ1FNVEJ2MllpckRkTzBMZmtwYktZeENXREdCS3RsMV9iUnRlUEN1cndhZ2loTVN4dUNKNTlQS2hCVGFqNnM2dGplSEhaUmlzbEl5dnNXQjB6dWRscnJxeTZCc1VFSl9ka0ZZVXEzVTlKczdBRC1JemVVR2Zfd0VpX185Z1Ntc0Mwcw?oc=5",
+      "date": "2026-12-13T11:41:00Z",
+      "source": "Medonet",
+      "confirmed_by": 1,
+      "summary": "Najczęstszy błąd przy noszeniu protezy. Tak rośnie ryzyko infekcji i ran Medonet."
+    },
+    {
+      "title": "System eZWM (e - Narodowy Fundusz Zdrowia (NFZ)",
+      "url": "https://ezwm.nfz.gov.pl/",
+      "date": "2026-12-13T11:39:46Z",
+      "source": "Narodowy Fundusz Zdrowia",
+      "confirmed_by": 3,
+      "summary": "System eZWM (e Narodowy Fundusz Zdrowia (NFZ)."
     },
     {
       "title": "Łykasz je dla zdrowia. Razem mogą sobie szkodzić - Medonet",
@@ -384,22 +400,6 @@
       "source": "Polityka Zdrowotna",
       "confirmed_by": 1,
       "summary": "Nowy wariant COVID-19 PJ.2.1 w Europie. Co mówią dane WHO? PolitykaZdrowotna.com."
-    },
-    {
-      "title": "Co jeść dla zdrowia mózgu? Neurolog zdradza swoje cztery ulubione wybory - Medonet",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcXdWZUhCMzVHN3p4OVNZcFYtZkNUOVlWOGMzRjhITF9oUUQtT2FEeU80a01Fc2FuQXdLc0ZtXzc3WldvckdtcFAtbVhVdXhOQm5jRWZKNnpJTVROLV9SSUlUczJDY3dLZVB3Ykd3QUZVWkxzd0ZIdy1EcGlkcHdoWFdXRkg3ZWZJRlk4cy1EeDk3N09qUFRvQ3ZkYWFMZlk1SG91T1RFd0ZxWmpzdnd0YXc4M1lMckZPZjI3VHNCUFFETGhCWTVGMlZURllpa2RVekJ0NWgtQUIwS2RrQ1NKek5mM0VXZlJfLTlB?oc=5",
-      "date": "2026-12-12T13:57:00Z",
-      "source": "Medonet",
-      "confirmed_by": 1,
-      "summary": "Co jeść dla zdrowia mózgu? Neurolog zdradza swoje cztery ulubione wybory Medonet."
-    },
-    {
-      "title": "System eZWM (e - Narodowy Fundusz Zdrowia (NFZ)",
-      "url": "https://ezwm.nfz.gov.pl/",
-      "date": "2026-12-12T11:55:22Z",
-      "source": "Narodowy Fundusz Zdrowia",
-      "confirmed_by": 1,
-      "summary": "System eZWM (e Narodowy Fundusz Zdrowia (NFZ)."
     }
   ],
   "world": [
@@ -1520,12 +1520,12 @@
       "summary": "COVID-19 Ensemble Forecasts Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+      "title": "Cyclospora Case Data | Cyclosporiasis - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/cyclosporiasis/cases/index.html",
       "date": "2026-12-11T08:00:00Z",
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
-      "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
+      "summary": "Cyclospora Case Data | Cyclosporiasis Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Buruli ulcer (Mycobacterium ulcerans infection) - World Health Organization (WHO)",
@@ -1534,6 +1534,14 @@
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "Buruli ulcer (Mycobacterium ulcerans infection) World Health Organization (WHO)."
+    },
+    {
+      "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+      "date": "2026-12-11T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Respiratory Illnesses Data Channel - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1550,14 +1558,6 @@
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "Wastewater Data for Measles Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
-      "title": "Cyclospora Case Data | Cyclosporiasis - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/cyclosporiasis/cases/index.html",
-      "date": "2026-12-11T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "Cyclospora Case Data | Cyclosporiasis Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "State/Territory Wastewater Data for Respiratory Viruses - Centers for Disease Control and Prevention | CDC (.gov)",
