@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T12:11:51Z",
+  "last_updated": "2026-12-13T12:15:57Z",
   "poland": [
     {
       "title": "Łykasz je dla zdrowia. Razem mogą sobie szkodzić - Medonet",
@@ -1496,6 +1496,14 @@
       "summary": "Current Epidemic Trends (Based on Rt) | CFA: Modeling and Forecasting Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
+      "title": "Illness Levels Over Time | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/respiratory-viruses/data/activity-levels.html",
+      "date": "2026-12-11T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "Illness Levels Over Time | Respiratory Illnesses Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
       "title": "Hospitalizations and Deaths | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://www.cdc.gov/respiratory-viruses/data/illness-severity.html",
       "date": "2026-12-11T08:00:00Z",
@@ -1504,12 +1512,28 @@
       "summary": "Hospitalizations and Deaths | Respiratory Illnesses Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
+      "title": "COVID-19 Ensemble Forecasts - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/cfa-modeling-and-forecasting/covid19-data-vis/index.html",
+      "date": "2026-12-11T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "COVID-19 Ensemble Forecasts Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
       "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
       "date": "2026-12-11T08:00:00Z",
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "Buruli ulcer (Mycobacterium ulcerans infection) - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS3dEX3p2UHNLUE16OHAzYi1hNVlObnhKbk5LSlVrMzBHZjhfeXkxOHFLcGJDVUMwZTJfZnhTTER3RDRzWml3X21aNGItSXZQUGFhdEdtaVNaTmtyTlhiVFlfa0x2eW9NLXJFa0xYMVVnRUFYMTluSVhtbzdtMmhBeVhkTDU4UElIUXlxclJhOExEaF9pdGNOeVFMbDg?oc=5",
+      "date": "2026-12-11T08:00:00Z",
+      "source": "WHO Disease Outbreak News",
+      "confirmed_by": 1,
+      "summary": "Buruli ulcer (Mycobacterium ulcerans infection) World Health Organization (WHO)."
     },
     {
       "title": "Respiratory Illnesses Data Channel - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1528,36 +1552,12 @@
       "summary": "Wastewater Data for Measles Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "Buruli ulcer (Mycobacterium ulcerans infection) - World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS3dEX3p2UHNLUE16OHAzYi1hNVlObnhKbk5LSlVrMzBHZjhfeXkxOHFLcGJDVUMwZTJfZnhTTER3RDRzWml3X21aNGItSXZQUGFhdEdtaVNaTmtyTlhiVFlfa0x2eW9NLXJFa0xYMVVnRUFYMTluSVhtbzdtMmhBeVhkTDU4UElIUXlxclJhOExEaF9pdGNOeVFMbDg?oc=5",
-      "date": "2026-12-11T08:00:00Z",
-      "source": "WHO Disease Outbreak News",
-      "confirmed_by": 1,
-      "summary": "Buruli ulcer (Mycobacterium ulcerans infection) World Health Organization (WHO)."
-    },
-    {
       "title": "State/Territory Wastewater Data for Respiratory Viruses - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://www.cdc.gov/wastewater/respiratory-viruses/state.html",
       "date": "2026-12-11T08:00:00Z",
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "State/Territory Wastewater Data for Respiratory Viruses Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
-      "title": "COVID-19 Ensemble Forecasts - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/cfa-modeling-and-forecasting/covid19-data-vis/index.html",
-      "date": "2026-12-11T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "COVID-19 Ensemble Forecasts Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
-      "title": "Illness Levels Over Time | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/respiratory-viruses/data/activity-levels.html",
-      "date": "2026-12-11T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "Illness Levels Over Time | Respiratory Illnesses Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Table 3 - Molecular and Serologic Evidence of Alphacoronavirus CCoV-HuPn-2018 in Patients with Pneumonia and Healthy Persons, Sarawak, Malaysia - Volume 33, Number 1—January 2027 - Emerging Infectious Diseases journal - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1626,20 +1626,20 @@
       "summary": "Chronic Venous Disease (CVD): Contributing Factors; Healing Factors TrialSite News."
     },
     {
-      "title": "Advanced Organ Selection Using InsighTx During Ex Vivo Lung Perfusion (EVLP): ASTUTE Trial (ASTUTE) - ClinicalTrials.gov",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ0tSQlktMnFNSGo1VExZMk1HYjExZ0JvMmpEVVo3T1BvY3Q2UzBZNHN0S2FTVVdRaHE5b1IyUFh4R3ZvSkdjYnFsek1hN24yMHN4V2VyZjNsRkdPTXd1M0lFTHRlUVFxRk41QmpNbFFYWFRPUGVtVjh0SjJNN2ppM1diTXlISkpWSTlSQQ?oc=5",
-      "date": "2026-12-11T21:01:27Z",
-      "source": "ClinicalTrials.gov",
-      "confirmed_by": 1,
-      "summary": "Advanced Organ Selection Using InsighTx During Ex Vivo Lung Perfusion (EVLP): ASTUTE Trial (ASTUTE) ClinicalTrials.gov."
-    },
-    {
       "title": "Prospective Cohort of Biomarkers and Outcomes in Acute Ischemic Stroke After Thrombectomy - ClinicalTrials.gov",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcnlieTZtREhteFdTX3VEYV82aUF0NE93Y2JSRUctZ1RHWjEtZDdhU3Q3U1p1cUJwcGdTdGR1eTluRG5RZzR0bllHWjR0S3I5RXBEYXVKbjU3Slp2ZFNXTlFrNWJXeFBaR01wN3pjbEdPTXlDeHRvQ213THBkWFB3QXV5c01XWGJMLWw1Rg?oc=5",
       "date": "2026-12-11T21:01:27Z",
       "source": "ClinicalTrials.gov",
       "confirmed_by": 1,
       "summary": "Prospective Cohort of Biomarkers and Outcomes in Acute Ischemic Stroke After Thrombectomy ClinicalTrials.gov."
+    },
+    {
+      "title": "Advanced Organ Selection Using InsighTx During Ex Vivo Lung Perfusion (EVLP): ASTUTE Trial (ASTUTE) - ClinicalTrials.gov",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ0tSQlktMnFNSGo1VExZMk1HYjExZ0JvMmpEVVo3T1BvY3Q2UzBZNHN0S2FTVVdRaHE5b1IyUFh4R3ZvSkdjYnFsek1hN24yMHN4V2VyZjNsRkdPTXd1M0lFTHRlUVFxRk41QmpNbFFYWFRPUGVtVjh0SjJNN2ppM1diTXlISkpWSTlSQQ?oc=5",
+      "date": "2026-12-11T21:01:27Z",
+      "source": "ClinicalTrials.gov",
+      "confirmed_by": 1,
+      "summary": "Advanced Organ Selection Using InsighTx During Ex Vivo Lung Perfusion (EVLP): ASTUTE Trial (ASTUTE) ClinicalTrials.gov."
     },
     {
       "title": "Study Details | NCT07987525 | Comparing tVNS to rTMS and tDCS for Patients With Bipolar Depression - ClinicalTrials.gov",
