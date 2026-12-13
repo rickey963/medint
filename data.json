@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T10:54:21Z",
+  "last_updated": "2026-12-13T10:58:13Z",
   "poland": [
     {
       "title": "Bierzesz witaminę D. Tego połączenia lepiej unikać - Medonet",
@@ -1496,6 +1496,14 @@
       "summary": "Current Epidemic Trends (Based on Rt) | CFA: Modeling and Forecasting Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
+      "title": "Hospitalizations and Deaths | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/respiratory-viruses/data/illness-severity.html",
+      "date": "2026-12-11T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "Hospitalizations and Deaths | Respiratory Illnesses Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
       "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
       "date": "2026-12-11T08:00:00Z",
@@ -1512,20 +1520,20 @@
       "summary": "Respiratory Illnesses Data Channel Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "Wastewater Data for Measles - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aVEdMVUZYNDM1b09vUHZmZktrLXoweWRLVTVSN0NyYlEtN0dwaXRkQ3h5Z3Q0SWx1T3dUUGZSd3pRNjc4R3NGRDd1azV3cWFfUGhhbk8zaFR1dTRkZTJfN0xUQWlqSTBYbTBMWA?oc=5",
-      "date": "2026-12-11T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "Wastewater Data for Measles Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
       "title": "Buruli ulcer (Mycobacterium ulcerans infection) - World Health Organization (WHO)",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS3dEX3p2UHNLUE16OHAzYi1hNVlObnhKbk5LSlVrMzBHZjhfeXkxOHFLcGJDVUMwZTJfZnhTTER3RDRzWml3X21aNGItSXZQUGFhdEdtaVNaTmtyTlhiVFlfa0x2eW9NLXJFa0xYMVVnRUFYMTluSVhtbzdtMmhBeVhkTDU4UElIUXlxclJhOExEaF9pdGNOeVFMbDg?oc=5",
       "date": "2026-12-11T08:00:00Z",
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "Buruli ulcer (Mycobacterium ulcerans infection) World Health Organization (WHO)."
+    },
+    {
+      "title": "Wastewater Data for Measles - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aVEdMVUZYNDM1b09vUHZmZktrLXoweWRLVTVSN0NyYlEtN0dwaXRkQ3h5Z3Q0SWx1T3dUUGZSd3pRNjc4R3NGRDd1azV3cWFfUGhhbk8zaFR1dTRkZTJfN0xUQWlqSTBYbTBMWA?oc=5",
+      "date": "2026-12-11T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "Wastewater Data for Measles Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "COVID-19 Ensemble Forecasts - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1598,14 +1606,6 @@
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "Itraconazole-Resistant Non–Wild-Type Sporothrix schenckii Harboring Cyp51 A302T Mutation in Cats, Bangkok Metropolitan Region, Thailand, 2017–2024 Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
-      "title": "Malaria: indigenous deaths - World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa25URHJYMFdVQVFYVDJHN1R3VFdScVpObjJJWHFJOHZLVTdEYURVS1hDdVlaMEVCcnlQbGtFb3FsOEJMMXc3TkMyTElaMnp1aFMwR1pxM1d5WVA4Q1g0UC1vRjhpZ3pSVE5ycjVNWEJEd0plZlNIeVgyXzYzR1piTmg4a1g3bGd0dUc1eE5SZWZublVRMXVzeQ?oc=5",
-      "date": "2026-12-11T02:18:27Z",
-      "source": "WHO Disease Outbreak News",
-      "confirmed_by": 1,
-      "summary": "Malaria: indigenous deaths World Health Organization (WHO)."
     }
   ],
   "clinical_trials": [
