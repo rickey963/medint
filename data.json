@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-13T12:20:01Z",
+  "last_updated": "2026-12-13T12:24:00Z",
   "poland": [
+    {
+      "title": "System eZWM (e - Narodowy Fundusz Zdrowia (NFZ)",
+      "url": "https://ezwm.nfz.gov.pl/",
+      "date": "2026-12-13T11:39:46Z",
+      "source": "Narodowy Fundusz Zdrowia",
+      "confirmed_by": 3,
+      "summary": "System eZWM (e Narodowy Fundusz Zdrowia (NFZ)."
+    },
     {
       "title": "Łykasz je dla zdrowia. Razem mogą sobie szkodzić - Medonet",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcUd6eHhGNUluZU5TNWRvSmNMVVY1dmotS3ZqbkNWRmhIZElHWXhSQnNDVzNpdUtGMGpUbHYyNGpWM0xpOW5lUXZoOE4wNWFEWmJpTHR6SndReVVud2ZLSkZubkdRNGJDVTFCUmE5Z2phNEY3VzRqc3M0T0hPTWgwc01TTUNvcGtaVUJiazZPSmJuclduOXhWUE91RDJSR2p0NnZ6Z2VPUmwzRllLUEJtS2tBMmdJR2lubkYxbmlrQTFpa3FKdXBlRTBB?oc=5",
@@ -290,6 +298,14 @@
       "summary": "Okrągły Stół Młodych na II Forum Zdrowia Dzieci [GALERIA] Rynek Zdrowia."
     },
     {
+      "title": "Dane podmiotu - Centralny Wykaz Świadczeniodawców - Narodowy Fundusz Zdrowia (NFZ)",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0M01QNllmYm5oZEh3djVUbW1sUmtGbGpRcXNQWDNFcktTSlI4V2pMWlJHaDBqdVM2NHFkOWpSWmN3QkJaaHBwRDJZTmtNQzBfLXNlV3lKeTNYWkpYbnZtRHRUQUlPWERxSmxJdDNtdVg?oc=5",
+      "date": "2026-12-12T15:33:32Z",
+      "source": "Narodowy Fundusz Zdrowia",
+      "confirmed_by": 1,
+      "summary": "Dane podmiotu - Centralny Wykaz Świadczeniodawców Narodowy Fundusz Zdrowia (NFZ)."
+    },
+    {
       "title": "MAŁGORZATA SZCZEPANEK - artykuły i informacje - Termedia",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqcTcyOGdfeFFoNHFLYkU5QmVvVVB3NzJESV9NZG1yb240XzJsYTIwUUV1NVlDdjlVV3c3X2thc2U3ampLTjVlLVRFYkdtRDdreW9QeXl5QUw3QTNOY1YwZHlRUE1yUQ?oc=5",
       "date": "2026-12-12T15:28:07Z",
@@ -334,7 +350,7 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TS2pMcHdRdWRJQnNsclZOd1lrTmRQSjlrWEVDUC0yS3htc2ZTUE9IX1p0YnRCVGctN3k2dEdpV2Y4UFFReUNKbjZLQXZUMU5samltNm5LdFd6ZFltdGYwTnNFTlFwcTdaZktrYzdJOA?oc=5",
       "date": "2026-12-12T15:00:13Z",
       "source": "Narodowy Fundusz Zdrowia",
-      "confirmed_by": 3,
+      "confirmed_by": 1,
       "summary": "Dane podmiotu - Centralny Wykaz Świadczeniodawców Narodowy Fundusz Zdrowia (NFZ)."
     },
     {
@@ -384,22 +400,6 @@
       "source": "Medonet",
       "confirmed_by": 1,
       "summary": "Nadmiar potasu długo nie daje objawów. Tak wpływa na serce i mięśnie Medonet."
-    },
-    {
-      "title": "Prezydent podpisał ustawę o zarobkach lekarzy. Ekspertka wskazuje na poważne zagrożenia dla pacjentów - PolitykaZdrowotna.com",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sUjlzSUFiSXJBMTM3dk41c0xoMjBEWGRkZk1yY0Nnc2czV3pQX2tBQU1TQ3FiaEZ1cXhYQ3d6YlFaVWo1b3NGR2UxMl9tQmR6SlJzd3ZIOGh4SWVidFRUMkdqUWkzYUFZLTJta1JUblQ5alN1Tm9xaFZ3?oc=5",
-      "date": "2026-12-12T13:30:00Z",
-      "source": "Polityka Zdrowotna",
-      "confirmed_by": 2,
-      "summary": "Prezydent podpisał ustawę o zarobkach lekarzy. Ekspertka wskazuje na poważne zagrożenia dla pacjentów PolitykaZdrowotna.com."
-    },
-    {
-      "title": "Demencja atakuje nawet po trzydziestce. \"Objawy bywają mylone ze stresem\" - Medonet",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQd3VTdXZ6bnF2blZfdHNNSm5iNTY1dURkLWFSLU1jWElnT2tZN0RCUklNNmJweWVWUUFLRGdqYnpnY09HUnVQckRhQjhqdEstZ0NzY3V1M0tWUGRrOVRSQUttLTl6VXc5eDZFY0NlTjdyWDZZWFJVN05JYXE2REp1VFBfMmo0aG5uaTJWdmhsek1lc3NWaF9rUHk3dE01VmVtSTZyck5EOWgyVGR5WkVvdmNtbTNUN3Uta0hYMnFTSkxnUDU1VnBQZG0wbnVFSWw2RmFnUHd3SzdEaEpQ?oc=5",
-      "date": "2026-12-12T13:13:22Z",
-      "source": "Medonet",
-      "confirmed_by": 1,
-      "summary": "Demencja atakuje nawet po trzydziestce. \"Objawy bywają mylone ze stresem\" Medonet."
     }
   ],
   "world": [
@@ -1496,14 +1496,6 @@
       "summary": "Current Epidemic Trends (Based on Rt) | CFA: Modeling and Forecasting Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "Illness Levels Over Time | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/respiratory-viruses/data/activity-levels.html",
-      "date": "2026-12-11T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "Illness Levels Over Time | Respiratory Illnesses Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
       "title": "Hospitalizations and Deaths | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://www.cdc.gov/respiratory-viruses/data/illness-severity.html",
       "date": "2026-12-11T08:00:00Z",
@@ -1550,6 +1542,14 @@
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "Wastewater Data for Measles Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "Illness Levels Over Time | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/respiratory-viruses/data/activity-levels.html",
+      "date": "2026-12-11T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "Illness Levels Over Time | Respiratory Illnesses Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "State/Territory Wastewater Data for Respiratory Viruses - Centers for Disease Control and Prevention | CDC (.gov)",
