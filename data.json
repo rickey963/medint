@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T11:51:40Z",
+  "last_updated": "2026-12-13T11:55:51Z",
   "poland": [
     {
       "title": "Łykasz je dla zdrowia. Razem mogą sobie szkodzić - Medonet",
@@ -1496,20 +1496,20 @@
       "summary": "Current Epidemic Trends (Based on Rt) | CFA: Modeling and Forecasting Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
+      "title": "Illness Levels Over Time | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/respiratory-viruses/data/activity-levels.html",
+      "date": "2026-12-11T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "Illness Levels Over Time | Respiratory Illnesses Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
       "title": "Hospitalizations and Deaths | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://www.cdc.gov/respiratory-viruses/data/illness-severity.html",
       "date": "2026-12-11T08:00:00Z",
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "Hospitalizations and Deaths | Respiratory Illnesses Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
-      "title": "COVID-19 Ensemble Forecasts - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/cfa-modeling-and-forecasting/covid19-data-vis/index.html",
-      "date": "2026-12-11T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "COVID-19 Ensemble Forecasts Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1536,20 +1536,20 @@
       "summary": "Buruli ulcer (Mycobacterium ulcerans infection) World Health Organization (WHO)."
     },
     {
-      "title": "Illness Levels Over Time | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/respiratory-viruses/data/activity-levels.html",
-      "date": "2026-12-11T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "Illness Levels Over Time | Respiratory Illnesses Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
       "title": "Wastewater Data for Measles - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aVEdMVUZYNDM1b09vUHZmZktrLXoweWRLVTVSN0NyYlEtN0dwaXRkQ3h5Z3Q0SWx1T3dUUGZSd3pRNjc4R3NGRDd1azV3cWFfUGhhbk8zaFR1dTRkZTJfN0xUQWlqSTBYbTBMWA?oc=5",
       "date": "2026-12-11T08:00:00Z",
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "Wastewater Data for Measles Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "COVID-19 Ensemble Forecasts - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/cfa-modeling-and-forecasting/covid19-data-vis/index.html",
+      "date": "2026-12-11T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "COVID-19 Ensemble Forecasts Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Table 3 - Molecular and Serologic Evidence of Alphacoronavirus CCoV-HuPn-2018 in Patients with Pneumonia and Healthy Persons, Sarawak, Malaysia - Volume 33, Number 1—January 2027 - Emerging Infectious Diseases journal - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1786,12 +1786,28 @@
       "summary": "Influence of the Brain State on Transcranial Magnetic Stimulation (TMS) in Healthy Adults ClinicalTrials.gov."
     },
     {
+      "title": "Study Details | NCT07985575 | Safety Study of Vascudyne's Small Diameter Acellular Tissue Engineered Vessel (ATEV) for Coronary Artery Bypass - ClinicalTrials.gov",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBETjhXbDFIMzk2QWJVNjVSbmhOMFZWLUZEZzBsRkxFSTFlU2JKblk2QnJCNUlTZDF0cHY2WjRlSktXcmZva0xSenRzV3BjaDZNOVBYdVBQaw?oc=5",
+      "date": "2026-12-11T01:09:13Z",
+      "source": "ClinicalTrials.gov",
+      "confirmed_by": 1,
+      "summary": "Study Details | NCT07985575 | Safety Study of Vascudyne's Small Diameter Acellular Tissue Engineered Vessel (ATEV) for Coronary Artery Bypass ClinicalTrials.gov."
+    },
+    {
       "title": "Study Details | NCT07986472 | Effectiveness of Bridge Dry Swallowing Exercise on Symptoms Frequency and Quality of Life Among Patients With Gastroesophageal Reflux Disease - ClinicalTrials.gov",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPdnNFbm5sRkhJR3MzczVoZEdmdUtkd1E1ZlJ5NmpIdWtIRFEzLXdUQ0xWVkk0aUNUNUlUVTRFMUNUWlRzV2trTkhhc2dvYUMxVnFQQjNETQ?oc=5",
       "date": "2026-12-11T01:08:16Z",
       "source": "ClinicalTrials.gov",
       "confirmed_by": 1,
       "summary": "Study Details | NCT07986472 | Effectiveness of Bridge Dry Swallowing Exercise on Symptoms Frequency and Quality of Life Among Patients With Gastroesophageal Reflux Disease ClinicalTrials.gov."
+    },
+    {
+      "title": "The Effect of Autologous Albumin Gel Mixed With Injectable Liquid Platelet-Rich Fibrin On Canine Retraction - ClinicalTrials.gov",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04aXdmdmQ1SHg3QXpCTTVKcklnZnNQQnYyUmlDYV9SNnM0SXZTRlhwd18wVm1fRVpTQUxtd3M5cEZwWkQyMFRtd1k3b09MekR0R0ZQQXhPWQ?oc=5",
+      "date": "2026-12-11T01:04:42Z",
+      "source": "ClinicalTrials.gov",
+      "confirmed_by": 1,
+      "summary": "The Effect of Autologous Albumin Gel Mixed With Injectable Liquid Platelet-Rich Fibrin On Canine Retraction ClinicalTrials.gov."
     },
     {
       "title": "Study Details | NCT07986394 | Retrospective Observational Study of Treatment Outcomes With Darolutamide, Apalutamide, or Enzalutamide Plus Hormone Therapy in People With Metastatic Hormone-sensitive Prostate Cancer - ClinicalTrials.gov",
@@ -1984,14 +2000,6 @@
       "source": "ClinicalTrials.gov",
       "confirmed_by": 1,
       "summary": "Study Details | NCT07986108 | Rinzimetostat Hepatic Impairment Study ClinicalTrials.gov."
-    },
-    {
-      "title": "Study Details | NCT07983105 | Enhancing EM Residency Education Through CBL Learning Via Webinars - ClinicalTrials.gov",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9WOFhLQ1lSSEc1aGJvUHlLdnBKRjFqZzFJaEJfeVd5aFI3eFVFWmZJczVnUjBrU0FUY2ZnUVdxRTBpZTZjUy0xV2dRTEZyc1Nwdy1fNERfUnJGY3VlNUg0bmREQ0NUNWJuSWF5d3BScDZoYnA2Q2Rz?oc=5",
-      "date": "2026-12-10T11:51:51Z",
-      "source": "ClinicalTrials.gov",
-      "confirmed_by": 1,
-      "summary": "Study Details | NCT07983105 | Enhancing EM Residency Education Through CBL Learning Via Webinars ClinicalTrials.gov."
     }
   ],
   "pharma_market": [
