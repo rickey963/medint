@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T19:38:47Z",
+  "last_updated": "2026-12-14T19:42:43Z",
   "poland": [
     {
       "title": "Alkohol wciąż traktujemy jako element spotkań. Skutki picia odczuwają także inni - PolitykaZdrowotna.com",
@@ -40,6 +40,14 @@
       "source": "Rynek Zdrowia",
       "confirmed_by": 1,
       "summary": "Grupa krwi, leki, choroby i operacje. Wielkie zmiany w dostępie do danych pacjentów Rynek Zdrowia."
+    },
+    {
+      "title": "Klinika Pulmonologii, Chorób Wewnętrznych, Pulmonologii Onkologicznej i Transplantologicznej - remedium.md",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQRWpWSGpFZUFaS1ZwNFJQczFsMjBVWWRwaGJQQUJLVVhjWEJSVl90OE1UUGlScnJMbVRYQjVvSHZ0ckZ4M3ZrUzN4Q19NMng5VWlnOXl0Qjg5WVI2bzNFbVgyMmdrajBxNWRtWXNTY1VlZTBKWi1JTFNGOTd0OVlPbzVEQnVEdnc3VEp6dlVtQVNHYnZsWWg3TG9aMVRhLXAxYU9saFFpOVJwYi1kRHRXbG9VOFdTSVJCWUJXaE0zNXFXX3h6d1p1ZXBoY2ZfWE04QWt4dnRpQ1BvSWY0UFNzaGN5RkkzY2x6bXlwRlNHOC1PSmZiWHJuNXBYeFNYUnBuYUNlaEt5amU3YmVnbml1RFpudmZRXzU0YXNuZ3RlSm9IYndHaFRqb3RkMEd6aUdhTk5DMVF3VTRHZw?oc=5",
+      "date": "2026-12-14T17:41:22Z",
+      "source": "Remedium.md",
+      "confirmed_by": 1,
+      "summary": "Klinika Pulmonologii, Chorób Wewnętrznych, Pulmonologii Onkologicznej i Transplantologicznej remedium.md."
     },
     {
       "title": "Nadwykonania w przyrodzie nie istnieją? - Termedia",
@@ -392,14 +400,6 @@
       "source": "Polityka Zdrowotna",
       "confirmed_by": 1,
       "summary": "„W nocy czas ma często kluczowe znaczenie”. Farmaceutka Sylwia Chwil dla PolitykaZdrowotna.com o dostępie do leków PolitykaZdrowotna.com."
-    },
-    {
-      "title": "IV Kongres Medycyny przez przypadki - TRANSMISJA | Konferencja stacjonarna - Termedia",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS1dTWDRCY3F5cnpzcGVJNno1S1plWkdudWU0LW9GcFNWbnlMTHE4WlZ5NEt2dUdSWThkcDI3QkNBa3NjME5fR3Y4cVNDUTJGWC1LY3BndmZRWU8zUkQ5SWdaZ0VYckwtNzlOTXZtOW5leXdyMFR1QWNXc29RbHVlZU9EZmdSZ3VlSjFDbTlydEsyUFEzVktmQlFqdWUxUTQ?oc=5",
-      "date": "2026-12-14T13:28:01Z",
-      "source": "Termedia",
-      "confirmed_by": 1,
-      "summary": "IV Kongres Medycyny przez przypadki - TRANSMISJA | Konferencja stacjonarna Termedia."
     }
   ],
   "world": [
@@ -572,12 +572,12 @@
       "summary": "Next-generation blood thinner from Bristol Myers Squibb, J&J fails another key trial STAT."
     },
     {
-      "title": "ADA 2027 Standards Expand CGM, SGLT2i, and GLP-1 Guidance - Medscape",
+      "title": "ADA 2027 Standards of Care Expand CGM, SGLT2i, and GLP-1 Guidance - Medscape",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM0s2NEd1MmxWTllVZHJDWXhzWGdMVmJtQnB6SjJOTU1RbGVHMHJxdGNwOXZGdDlHcTZUZUtfN2VuMnZKZkVsTHNrWldjT2J1OVZuNkZrdWpKNnFuMXJ1R3V6SE5uQ0lYM3d4VlhaRWo3WnJXM0N6dURDSUZhTC1tRFdpS05IVFBpWXo4RXFZbzAzeGxQdzRaTFRNblNJRG5ucVE4Vy1lT2xOajlVM29j?oc=5",
       "date": "2026-12-14T13:02:11Z",
       "source": "Medscape",
       "confirmed_by": 1,
-      "summary": "ADA 2027 Standards Expand CGM, SGLT2i, and GLP-1 Guidance Medscape."
+      "summary": "ADA 2027 Standards of Care Expand CGM, SGLT2i, and GLP-1 Guidance Medscape."
     },
     {
       "title": "Oruka Therapeutics’ psoriasis drug succeeds in key study, setting it up to potentially rival Skyrizi - STAT",
@@ -1052,14 +1052,6 @@
       "source": "Naczelna Izba Lekarska",
       "confirmed_by": 1,
       "summary": "Narodowa Debata o Zdrowiu: w Sejmie powstała komisja konsultacyjna NIL."
-    },
-    {
-      "title": "What your family history can reveal about your heart risk - Earth.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEJGNGdkTzU0TUhIUUZtWlpPM1loNm50UzBwS0hpOENQSDBLYzdOVlBCRzM4MTFmbnREdjRtNEZCdEJwRXdoUy13WWJmTmxkNC0xeUcxVUloVnBGTHFybnVHRnh3Y3lWV3lybXFSZ3RJaTE4aEx3Mm5kWl9PRjY3eVc5d1hSbG83d0RSVE1LbWwxNkYw?oc=5",
-      "date": "2026-12-11T11:31:00Z",
-      "source": "Wytyczne AHA/ACC",
-      "confirmed_by": 1,
-      "summary": "What your family history can reveal about your heart risk Earth.com."
     },
     {
       "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1924,6 +1916,14 @@
   ],
   "pharma_market": [
     {
+      "title": "How Sanofi and Insmed negotiated their lightning-fast $41 billion deal - Endpoints News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZTFSakk4bll5VmpBRTlTNC1HOXNFMnFpNV9lbUt0QllGei1oQmJBbGc1QzBXbG1BQkxzb2h1X19uRy1FdEhyUEpIZlREdE5peEpFNlZnMDh0UTZGcV9IODlEVVk4Nk9LdkdRaGV5ZzZmTzRoSTEwc2hIVVdXSFJHWnB5Z2JjUDEyaFdPV0FtLTFzTGJDZTQwSA?oc=5",
+      "date": "2026-12-14T19:34:00Z",
+      "source": "Endpoints News",
+      "confirmed_by": 1,
+      "summary": "How Sanofi and Insmed negotiated their lightning-fast $41 billion deal Endpoints News."
+    },
+    {
       "title": "Rethinking Oncology Innovation: Genmab's Integrated R&D Model - Fierce Pharma",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR2lBdDVNUzRtNVFBbmpnM1dXMFpULWtmS29ZRHA1dkhOdmxuNHJVNzBGYko3RHNnOGRrSHpqOVBQdkp5ZEFhdG44bFZVQ2MwQ21CZ1poTFBtaE83eENyckM0d2ZwaXBmSmtKSVdaYmp4NFpsMDkxZE5walVvMVNXemYyV2paVUFPNkhwbGZsSmFiUzdBSWxIRVd6cHF1UQ?oc=5",
       "date": "2026-12-14T19:06:09Z",
@@ -2026,6 +2026,14 @@
       "source": "FiercePharma",
       "confirmed_by": 1,
       "summary": "Arrowhead flips FDA review voucher for $210M, stays on track for Ionis showdown Fierce Pharma."
+    },
+    {
+      "title": "Cabaletta crashes on report of patient death in CAR T cell autoimmune trial - BioSpace",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWXo1MVZ4YXRwaFJoZmVBZTRrOGlxVlFHZmFuc1ROa0Y0Vllzb2NCbUFIdzBIbURhMGtCVW5iNXc4Wi1aaWxTVE9PWFlBMG9CV29pYm4zcjBTVTF0Sjkwbkd3ZDFvalRrdUVUc1RDeDhRM0ozMS1mX2hoY05XZEx2cEd5Qm93RjBRRktWekI2ajZEb3lBbDVSQzg4bXhUcDFsTXRaVW1ZZUkySFB2SEV3a0lMeE16QzNj?oc=5",
+      "date": "2026-12-14T15:56:15Z",
+      "source": "BioSpace",
+      "confirmed_by": 1,
+      "summary": "Cabaletta crashes on report of patient death in CAR T cell autoimmune trial BioSpace."
     },
     {
       "title": "PMS Q&A Clinic on Product User Interface (PUI) and Application Programming Interface (API) - March 2027 - European Medicines Agency (EMA)",
@@ -2306,22 +2314,6 @@
       "source": "FDA Drug News",
       "confirmed_by": 1,
       "summary": "Class 1 Device Recall Navigation SW Cranial EM U.S. Food and Drug Administration (.gov)."
-    },
-    {
-      "title": "Seizures and cephalexin interactions are they dangerous? - Drugs.com",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVG9hMnpWc0V5V2RzeWlMR3FKZDZpYWJKOGo3ZFM4UUNvSGdZdlVWUjlFd1ZYZF94MWlaTnBCZWFFcURQSlZVTUctbnduT21CNDB4TDJoaDl5WEsyQW1jcEZ1QzYwR3c3VGlLUUdWaWg2WFE0a1V3QVNtclItSmpvZXFYbVJKX1ZBVUd5WHp3?oc=5",
-      "date": "2026-12-13T08:21:55Z",
-      "source": "Drugs.com",
-      "confirmed_by": 1,
-      "summary": "Seizures and cephalexin interactions are they dangerous? Drugs.com."
-    },
-    {
-      "title": "Repotrectinib + Tylenol Cold & Cough Daytime: Can You Take Them Together? - Drugs.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUTBJeDRfNzFOVUFmOUF4djRnSkJnTzdwb2FOVmZhcEw0bkowS2hKVnE5Rlc4NXlIT3lDUXRoaVR3SndVSlRMQl83ZC1mTDdlX05Qa1YtMU5wOWV6THJPcUFLY1VlOW5XUXZFMUNxUVNrWEJnUTZ4Qk5xa0gtUUxta1NSaWE4X0FZbEd3Vi02dTZFR3BNZW1SNDRfaVk5YXNKX3NTRk5aZ3RLQQ?oc=5",
-      "date": "2026-12-13T07:47:19Z",
-      "source": "Drugs.com",
-      "confirmed_by": 1,
-      "summary": "Repotrectinib + Tylenol Cold & Cough Daytime: Can You Take Them Together? Drugs.com."
     }
   ],
   "critical_alerts": [
