@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-14T08:35:40Z",
+  "last_updated": "2026-12-14T08:39:46Z",
   "poland": [
+    {
+      "title": "Migrena menstruacyjna. Wstępne wyniki blokady nerwu wykazały napady krótsze średnio o 25 godzin - PolitykaZdrowotna.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCWW12X1g4anBCUnFKRTVxSklLaEpPRmRYSzk2U0xsaWxxTHM3YWlPVUxXOUxxbnItOTktUllSNE1sRWQ1VGpkYVRnWW1ERXo2eVoyQ1ZLNjk3MGk5SWQzbzBFVkltamhvWGlDc0VuMUpESDV4am9R?oc=5",
+      "date": "2026-12-14T08:30:00Z",
+      "source": "Polityka Zdrowotna",
+      "confirmed_by": 1,
+      "summary": "Migrena menstruacyjna. Wstępne wyniki blokady nerwu wykazały napady krótsze średnio o 25 godzin PolitykaZdrowotna.com."
+    },
     {
       "title": "Zdecydowały oczekiwania społeczne - Medycyna Praktyczna",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1yX1VaSENnM3VDelJfQXA3SGFiM3gzRTBoMVhVajFWOUlzUEFyQnB6M1ZHR3VFaC0wdkRvcm53NHhmUkRSNmxzUTFqSzRwalhHdXJ4aU5DYUs2X2xwMHREcmMzOVRnbkxGdGtUczBDeElLZHh2eFBUTDBFYw?oc=5",
@@ -392,14 +400,6 @@
       "source": "Puls Medycyny",
       "confirmed_by": 1,
       "summary": "Bilans tygodnia – gorący piątek mroźnego grudnia. Prezydent podpisał ważne ustawy Puls Medycyny."
-    },
-    {
-      "title": "Szpitalne oddziały ratunkowe (SOR) - Narodowy Fundusz Zdrowia (NFZ)",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Vdm42MElxNmFrWVlfVWV3aDRwaG9obE92QXlmbktqdTFpcjl1bFZmN3QzeHNWVGdub3VPNmdQb2tEZFhBdHpUcjB3?oc=5",
-      "date": "2026-12-13T08:51:13Z",
-      "source": "Narodowy Fundusz Zdrowia",
-      "confirmed_by": 3,
-      "summary": "Szpitalne oddziały ratunkowe (SOR) Narodowy Fundusz Zdrowia (NFZ)."
     }
   ],
   "world": [
@@ -978,7 +978,7 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04N0RaVFkybkVzNDJDbVl2UzAwcTF5Q0NqZndBVEg3aG9lWTd5TkhSUjZ6d3NJVUJEcTJHZmE5VmRnem9WdWdQTWY0aFdKUUZySHFNSUNxa0pZV3FJeDNTX2NpUHY0WmN3b2c?oc=5",
       "date": "2026-12-11T16:28:29Z",
       "source": "CDC (rekomendacje)",
-      "confirmed_by": 1,
+      "confirmed_by": 3,
       "summary": "Weekly US Influenza Surveillance Report: Key Updates for Week 48, ending December 5, 2026 Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
@@ -1122,7 +1122,7 @@
       "url": "https://www.cdc.gov/measles/data-research/index.html",
       "date": "2026-12-11T08:00:00Z",
       "source": "CDC (rekomendacje)",
-      "confirmed_by": 1,
+      "confirmed_by": 2,
       "summary": "Measles Cases and Outbreaks Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
@@ -1134,20 +1134,20 @@
       "summary": "Respiratory Illnesses Data Channel Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
+      "title": "Men and women face distinct heart health risks, new guidelines warn - Red Lake Nation News",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbW5kbFBmVDAtZmFUV2ZJOUp4U3gzUDQwRERWRnhLQmdHWGtoSkoxREdDZmlsUHJPV3hxaW5hZDhmbzZ4VkljMXVDUHNlMkhBdTZpMkNOY2ZIN05mNlc1V2dQeXZsNzMtTi1iQTBXeVdiaVpCQ0c1cTBCc0FiUVRmZHVNZk9tUmFqWVJqVDVZc1NrWVBLZ2ZCekRkN091dWxwRzJkV0FmamUzeHF0NGloaWxkc3pDSWpESHZ4OTB4bzZualVwTFgyUE0xb0JSenEyNlI5VA?oc=5",
+      "date": "2026-12-11T07:48:34Z",
+      "source": "Wytyczne AHA/ACC",
+      "confirmed_by": 1,
+      "summary": "Men and women face distinct heart health risks, new guidelines warn Red Lake Nation News."
+    },
+    {
       "title": "New clinical initiative to make coronary artery calcium testing more consistent - www.heart.org",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTFRyLWFVOERSemZLanhNN0k3UWl1LVRwajh6SkZQb1cyTGNXS0FHN21BRnJOdUR5akFzSmdoSndpV2lZMUIwOC1JbHc1VVFWUUcwMVM4b2hnQmJISWZzcHNwcmtzSW9vdmlXTGVsZjVTcUJDdDlPSDdJd01GRzAtaFJ5OGtNdWVGQTNDVDhnVGdkYjhkQ2ROLWptM25sTkpuWDNjTlo0Y0U3VXI0LWMwQg?oc=5",
       "date": "2026-12-11T02:43:42Z",
       "source": "Wytyczne AHA/ACC",
       "confirmed_by": 1,
       "summary": "New clinical initiative to make coronary artery calcium testing more consistent www.heart.org."
-    },
-    {
-      "title": "New heart guideline drops the red-wine benefit message and flags frequent marijuana use as a cardiovascular risk - Medical Daily",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVGpta3ZVeU5LeFdhX3ZmVVpLSkpmTDl6dGZuQjI4aUp5dk5wVElyZXgxNE9nc3lXZ0Nhb25obEFBVGp0NEpNSDlSdF9VNmlsMHk3NnFzcnBvMW44ekZRQzh5dkxRTFBCTjRoMnktVnBTUHB0WHNRcGJpTHRubjQ3RHlhckdWQnV5Smc?oc=5",
-      "date": "2026-12-11T01:58:22Z",
-      "source": "Wytyczne AHA/ACC",
-      "confirmed_by": 1,
-      "summary": "New heart guideline drops the red-wine benefit message and flags frequent marijuana use as a cardiovascular risk Medical Daily."
     },
     {
       "title": "Measles Guidance for the Front Line: What Clinicians Need to Know - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1166,28 +1166,12 @@
       "summary": "Postexposure Prophylaxis for Bacillus anthracis Exposure Associated with Cow Necropsy — Utah, February 2026 Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "Rekomendacja Prezesa – Rybrevant (amiwantamab) - Agencja Oceny Technologii Medycznych i Taryfikacji",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd0lnQmZhcE4wQUlMMGoyekZ6WjZfb04zLXVuTWFJOE5odThCV2t1cE11NVZkRmRBeTNlSFZPZVIzd2JORVlOQVRlNEIxcS10Tlh1QUJmMXNuX1NUQ1llcU94dTlYQkg3aG1zdi1aMU8yTlFJZXFENXQ2Smk2LU50czN3ejJ4V0VMR1hUV0E4R2JFUnc?oc=5",
-      "date": "2026-12-10T14:48:17Z",
-      "source": "AOTMiT",
-      "confirmed_by": 1,
-      "summary": "Rekomendacja Prezesa – Rybrevant (amiwantamab) Agencja Oceny Technologii Medycznych i Taryfikacji."
-    },
-    {
       "title": "Working towards more equitable cancer care, one local challenge at a time - European Society For Medical Oncology | ESMO",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR3VTLWlXdnduQ29JQUg0TlRadEFBRU12M080T3pKdm8tXzh1T2tFdVZic1JxeXhLa2c4cHNkWFVNOVlKS3FURE8xVkxUajAza2xqaW4wUEtWMzVpNWZzY1ItdUdMSXIyZExNTV9EYjE2dklxZVBqNVdlZWxTY3dRYml2QnEtUEY0Q0tWS1pZcEpVTVRRdGEtcC1XZVk0NXRHaUxIVVdFNTJORUg3YXAyTEpZSC1abVhpTnZj?oc=5",
       "date": "2026-12-10T08:00:00Z",
       "source": "ESMO (onkologia)",
       "confirmed_by": 1,
       "summary": "Working towards more equitable cancer care, one local challenge at a time European Society For Medical Oncology | ESMO."
-    },
-    {
-      "title": "Cyfrowe rozwiązania w psychiatrii. Co ma potwierdzoną skuteczność i jak wykorzystać to w praktyce klinicznej? - NIL",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aRWFjWFBKaUlNSkwxLVFfZTFRR1ZkTDc5Z3lUSjdwWXE0RFdoUnZ3VGFZdEhtSV9fMGRvdVgwRUV6WG45ZWx0V2hnZXllRmZNUWhaWTczZw?oc=5",
-      "date": "2026-12-08T14:41:53Z",
-      "source": "Naczelna Izba Lekarska",
-      "confirmed_by": 1,
-      "summary": "Cyfrowe rozwiązania w psychiatrii. Co ma potwierdzoną skuteczność i jak wykorzystać to w praktyce klinicznej? NIL."
     },
     {
       "title": "Statins alter the composition of atherosclerotic plaques independently of cholesterol lowering - European Society of Cardiology",
