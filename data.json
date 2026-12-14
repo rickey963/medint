@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T12:19:21Z",
+  "last_updated": "2026-12-14T12:23:03Z",
   "poland": [
     {
       "title": "Refundacja leków z obowiązkową diagnostyką. MZ planuje nowe rozwiązanie - Puls Medycyny",
@@ -420,6 +420,14 @@
       "summary": "From two investors, a look at the future of medical data STAT."
     },
     {
+      "title": "Noninflammatory Factors Common in Difficult-to-Manage PsA - Medscape",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb0JNeHFWSkI3cmNMeUo2WHRncHgxamY0dFY3MVN3eWRFVXc4ektqcHdGQllOZ1g2RmYtOTZpS3JaejhQQjh3V2ZlLVAzNzU0TERYa0JJSzl0T0RPcDhiQ2lCN1NfOU1HdkFkcmF0czdWbXFPQzdTMFF0bVotbmRZT2JXOW93eE5fdUZDRkxFYzk4ZTFSa180bE9mUzVkMlVsQ0NZ?oc=5",
+      "date": "2026-12-14T12:00:24Z",
+      "source": "Medscape",
+      "confirmed_by": 1,
+      "summary": "Noninflammatory Factors Common in Difficult-to-Manage PsA Medscape."
+    },
+    {
       "title": "Severe UTI Linked to Higher Bladder Cancer Mortality - Medscape",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaEtacm4yYjNrbWtxMzNubng1cElEM1p0WGpXQTg4ODFidDBVS1ROQmtUOUREQVp6RWxaVW81NUVnVjNMZzBQcHBnMDZBQkUtM1RmV1lOaEYzX05jWEVWRFA2Z1hUQ1h2bk5kQTFmdTl4TkJXc0ZpblhndHVsek42SGF5RzVJdU1YY3FjYWxLMzVCVzB0MVpNZmg1c0xWU2dPWXA3XzZfaw?oc=5",
       "date": "2026-12-14T12:00:10Z",
@@ -434,6 +442,14 @@
       "source": "Medscape",
       "confirmed_by": 1,
       "summary": "Viruses Beyond SARS-CoV-2 Affect Nursing Facility Residents Medscape."
+    },
+    {
+      "title": "More than a song: bringing “Ageing is Living” to life - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVzl5WWNFM2FQbDJpaVRiaEFlckJ2V0VvaHdHYUU5VG5pQXduRjBJU1U4M282WlA3eTVRZ2hNWlM0eGM4QkxndW1SSS0xeVgyMXBsQmRjNHMtb2hzN3JuQldYRXE1UlpyTkgzLTlybF9XNG9VZ0Y4MVJ2U1Vobm15YUt3WFo2WEZ4U1NjS3VDZndjQWdRX1Q5T0dGaThkMTM0cUoyWDlfRlFFeGZFNzcxLQ?oc=5",
+      "date": "2026-12-14T10:57:08Z",
+      "source": "WHO",
+      "confirmed_by": 1,
+      "summary": "More than a song: bringing “Ageing is Living” to life World Health Organization (WHO)."
     },
     {
       "title": "CHMP Recommends Antibody Therapy for Membranous Nephropathy - Medscape",
@@ -786,22 +802,6 @@
       "source": "NEJM",
       "confirmed_by": 2,
       "summary": "Anitocabtagene Autoleucel in Patients with Relapsed or Refractory Multiple Myeloma NEJM."
-    },
-    {
-      "title": "Post a Job - BMJ Careers - The BMJ",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00N3pEa242WE9BZGNiMy16VFVzclEzM25yWnVhRHFHRUphcHpUZEhqcHZoY0QxVkVaRlp6Zm5qcmZOVXZlWm45QU5kMTFVdnRwdlI5amFobXBhaXJvcFRn?oc=5",
-      "date": "2026-12-12T19:17:02Z",
-      "source": "The BMJ",
-      "confirmed_by": 1,
-      "summary": "Post a Job - BMJ Careers The BMJ."
-    },
-    {
-      "title": "STAT@ASH: Medicine’s Bleeding Edge - STAT",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54S3EwRW13UWdOZmMzTlVVX2FQLUJ2cUV3eVdYMHNWV0ZxdjVzLXlPdFh3VmQ0a25mSkRoNUdTQWJFaTNtWTE1WUhSNzdjUlUyREN3TEY0bk9NcV9hcEV2SWx4WU9JcWc?oc=5",
-      "date": "2026-12-12T19:11:12Z",
-      "source": "STAT News",
-      "confirmed_by": 1,
-      "summary": "STAT@ASH: Medicine’s Bleeding Edge STAT."
     }
   ],
   "guidelines": [
@@ -1126,20 +1126,20 @@
       "summary": "Respiratory Illnesses Data Channel Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "Men and women face distinct heart health risks, new guidelines warn - Red Lake Nation News",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbW5kbFBmVDAtZmFUV2ZJOUp4U3gzUDQwRERWRnhLQmdHWGtoSkoxREdDZmlsUHJPV3hxaW5hZDhmbzZ4VkljMXVDUHNlMkhBdTZpMkNOY2ZIN05mNlc1V2dQeXZsNzMtTi1iQTBXeVdiaVpCQ0c1cTBCc0FiUVRmZHVNZk9tUmFqWVJqVDVZc1NrWVBLZ2ZCekRkN091dWxwRzJkV0FmamUzeHF0NGloaWxkc3pDSWpESHZ4OTB4bzZualVwTFgyUE0xb0JSenEyNlI5VA?oc=5",
-      "date": "2026-12-11T07:48:34Z",
-      "source": "Wytyczne AHA/ACC",
-      "confirmed_by": 1,
-      "summary": "Men and women face distinct heart health risks, new guidelines warn Red Lake Nation News."
-    },
-    {
       "title": "Men and women face distinct heart health risks, new guidelines warn - The Washington Post",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaEQ4Y184eUlmS01aQ1hQWllUT05VUmpMRUNpMGFCV3NCdWZpdElhRzl3b3RsTHBfZGZBZm02RnJSSTNzaXBSenA3cW9CWGNhVkRvMEpnUVpqZnNTLUxGOFEzdmJjSkFuQnhWUFYwTmhZUHIxUlJsMmp4cE5iRVR5LVdpX1B1T3ZHNEJFb0VQNUxEQ0k2TEtIU1RfZklrV2JQamdrRWlVeVZVcVMzTDZDZm1BRQ?oc=5",
       "date": "2026-12-11T03:00:00Z",
       "source": "Wytyczne AHA/ACC",
       "confirmed_by": 1,
       "summary": "Men and women face distinct heart health risks, new guidelines warn The Washington Post."
+    },
+    {
+      "title": "New clinical initiative to make coronary artery calcium testing more consistent - www.heart.org",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTFRyLWFVOERSemZLanhNN0k3UWl1LVRwajh6SkZQb1cyTGNXS0FHN21BRnJOdUR5akFzSmdoSndpV2lZMUIwOC1JbHc1VVFWUUcwMVM4b2hnQmJISWZzcHNwcmtzSW9vdmlXTGVsZjVTcUJDdDlPSDdJd01GRzAtaFJ5OGtNdWVGQTNDVDhnVGdkYjhkQ2ROLWptM25sTkpuWDNjTlo0Y0U3VXI0LWMwQg?oc=5",
+      "date": "2026-12-11T02:43:42Z",
+      "source": "Wytyczne AHA/ACC",
+      "confirmed_by": 1,
+      "summary": "New clinical initiative to make coronary artery calcium testing more consistent www.heart.org."
     },
     {
       "title": "Measles Guidance for the Front Line: What Clinicians Need to Know - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1248,14 +1248,6 @@
       "summary": "Technical consultation on MERS-CoV vaccination in camels as a One Health intervention World Health Organization (WHO)."
     },
     {
-      "title": "Universal Health Coverage Day 2026 - World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mYnhxSzVDUURXcEdxM1JwRndJYmxxRU9kM0Y5NzZ3R0lkN0xERDk2RENzRGZndUFvRU9UcUVCWnFBWWRBaW9CdWVkbXJmaUxoRHhTQWZsVXdBaG16VlktTTZCQkt4SWxtUlhLQ2x1S2JMUQ?oc=5",
-      "date": "2026-12-12T18:35:28Z",
-      "source": "WHO Disease Outbreak News",
-      "confirmed_by": 1,
-      "summary": "Universal Health Coverage Day 2026 World Health Organization (WHO)."
-    },
-    {
       "title": "Novel Orthonairovirus in Crocidurine Shrews, South Korea, 2022–2024 - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjN0ROcTRjSXNOSDRjRkdpSnFFU2tHQnBIUjFXbmxiN29PUmhqM2J4T1hoREVPekNPa0FEZ3hkVDAwVGx3andVR2lwaXJReF9RcDg0XzN1dGVaVHBtSlBlZmNpMTM?oc=5",
       "date": "2026-12-12T11:49:29Z",
@@ -1270,6 +1262,14 @@
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "State of health financing globally 2026 - Executive summary World Health Organization (WHO)."
+    },
+    {
+      "title": "Universal Health Coverage Day 2026 - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mYnhxSzVDUURXcEdxM1JwRndJYmxxRU9kM0Y5NzZ3R0lkN0xERDk2RENzRGZndUFvRU9UcUVCWnFBWWRBaW9CdWVkbXJmaUxoRHhTQWZsVXdBaG16VlktTTZCQkt4SWxtUlhLQ2x1S2JMUQ?oc=5",
+      "date": "2026-12-12T08:00:00Z",
+      "source": "WHO Disease Outbreak News",
+      "confirmed_by": 1,
+      "summary": "Universal Health Coverage Day 2026 World Health Organization (WHO)."
     },
     {
       "title": "Figure 3 - Lower Pathogenicity but Similar Genital Shedding of Monkeypox Virus Clade Ib versus Zoonotic Clade Ia in Rodent Model, 2025 - Volume 33, Number 1—January 2027 - Emerging Infectious Diseases journal - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1576,6 +1576,14 @@
       "source": "Clinical Trials Arena",
       "confirmed_by": 1,
       "summary": "ASH 2026: Pierre Fabre reports updated Phase III results for EBV+ PTLD therapy Clinical Trials Arena."
+    },
+    {
+      "title": "Weak family ties linked to higher risk of cardiovascular disease - Clinical Trials Arena",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVnlLOUdTajdDWlY4cWJ6SjZLQnFnNFVNS1RGcDRlTW91eHZtWlJIRXRKdENLbnNMRkN3YnpPQTBUVG8tSldPUzJhRXFiam5nM19iRnBLN3RyRS1iV1BiQ0tiLXVPZnBRaXEyX2RMY1VJRVlHQmtYSGpIYmxZWXdMNkNzTV93VnBPTC1DdEp6NmdkbWptR3lCa0hGWTFSZw?oc=5",
+      "date": "2026-12-14T10:26:46Z",
+      "source": "Clinical Trials Arena",
+      "confirmed_by": 1,
+      "summary": "Weak family ties linked to higher risk of cardiovascular disease Clinical Trials Arena."
     },
     {
       "title": "ASH 2026: Myeloma trial diversity gap clouds major PFS gains - Clinical Trials Arena",
@@ -2160,6 +2168,14 @@
       "summary": "Enhancing financial protection for affordable healthcare in Africa WHO | Regional Office for Africa."
     },
     {
+      "title": "More than a song: bringing “Ageing is Living” to life - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVzl5WWNFM2FQbDJpaVRiaEFlckJ2V0VvaHdHYUU5VG5pQXduRjBJU1U4M282WlA3eTVRZ2hNWlM0eGM4QkxndW1SSS0xeVgyMXBsQmRjNHMtb2hzN3JuQldYRXE1UlpyTkgzLTlybF9XNG9VZ0Y4MVJ2U1Vobm15YUt3WFo2WEZ4U1NjS3VDZndjQWdRX1Q5T0dGaThkMTM0cUoyWDlfRlFFeGZFNzcxLQ?oc=5",
+      "date": "2026-12-14T10:57:08Z",
+      "source": "WHO",
+      "confirmed_by": 1,
+      "summary": "More than a song: bringing “Ageing is Living” to life World Health Organization (WHO)."
+    },
+    {
       "title": "Strengthening disease surveillance in Sudan through digital tools and frontline epidemiology training - World Health Organization (WHO)",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLUNfUGpfLXU5dnNtbHFWXzl5d0FrRXc1aTlkYkV2dFNDcXVPeXZqNllxejU3VFZQalJodURocGt1VzF5LXlpSHF5TTZ6Q2ItWU9MVVoxU3ZjWS0zUFFhSms0MUltd0FNUFJvdUE4dDdDMGFWSzh2ZmJnNUxCOW9ZRlpobUdlNVcxOEYyQVJxOVpFaGZYamtscXBrdFNzdXVrNDkyN3pDazJZZG5ocUh5ekhPeWRia1ppaHVFVEVkdUtSNjdaZWVFWC1NWlZnWE14Q1ZEWFBhX2UyVmw4UDNj?oc=5",
       "date": "2026-12-14T03:40:57Z",
@@ -2182,14 +2198,6 @@
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "Extraordinary Meeting of the Strategic Advisory Group of Experts (SAGE) on Immunization - 15 December 2026 World Health Organization (WHO)."
-    },
-    {
-      "title": "Webinar: Measuring health services outcomes in humanitarian settings - World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOem9LbG5HWng4Z1FaYXZ3LVJ6WGtQenl6eERsYURNRWExZy0tNnhaaUxTYzZGd2NoQVdXUUVxX0V4VnJVNVloRnlubmxtLVBCbmU3TG9Vc1lGY015a3ZobFRiX2VtdXF5YmNwbjhzcHExSjVHZU4zVllJVVdLZ3l0Qno4YUhwdDBUemh3WGpvNkhPd05MRUw1OVhOY0dIdGcyLXFvem02QlM4Wi1aMUZoR2pseURqdXI0cjEzWmdpWnEzdHJqWm01U2RyQ1RVUTRRaFR1eV9lYw?oc=5",
-      "date": "2026-12-14T00:47:46Z",
-      "source": "WHO",
-      "confirmed_by": 1,
-      "summary": "Webinar: Measuring health services outcomes in humanitarian settings World Health Organization (WHO)."
     }
   ]
 }
