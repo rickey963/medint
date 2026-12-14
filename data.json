@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T01:31:50Z",
+  "last_updated": "2026-12-14T01:35:56Z",
   "poland": [
     {
       "title": "Bogate kraje dominują w badaniach klinicznych. Naukowcy przeanalizowali dane 185,6 mln uczestników - Alert Medyczny",
@@ -1142,6 +1142,14 @@
       "summary": "Measles Cases and Outbreaks Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
+      "title": "Respiratory Illnesses Data Channel - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/respiratory-viruses/data/index.html",
+      "date": "2026-12-11T08:00:00Z",
+      "source": "CDC (rekomendacje)",
+      "confirmed_by": 1,
+      "summary": "Respiratory Illnesses Data Channel Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
       "title": "Men and women face distinct heart health risks, new guidelines warn - Red Lake Nation News",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbW5kbFBmVDAtZmFUV2ZJOUp4U3gzUDQwRERWRnhLQmdHWGtoSkoxREdDZmlsUHJPV3hxaW5hZDhmbzZ4VkljMXVDUHNlMkhBdTZpMkNOY2ZIN05mNlc1V2dQeXZsNzMtTi1iQTBXeVdiaVpCQ0c1cTBCc0FiUVRmZHVNZk9tUmFqWVJqVDVZc1NrWVBLZ2ZCekRkN091dWxwRzJkV0FmamUzeHF0NGloaWxkc3pDSWpESHZ4OTB4bzZualVwTFgyUE0xb0JSenEyNlI5VA?oc=5",
       "date": "2026-12-11T07:48:34Z",
@@ -1188,14 +1196,6 @@
       "source": "ESMO (onkologia)",
       "confirmed_by": 1,
       "summary": "Working towards more equitable cancer care, one local challenge at a time European Society For Medical Oncology | ESMO."
-    },
-    {
-      "title": "Pertussis Surveillance — United States, 2010–2025 - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBUQUhHQXhuZHlwRTFlQ0hZa2pEZHdtWVhIUTJjSHkzVUdnQlk0ZWV5eTRHWXJ0WHpsTEZvd3Q5NkIwcWZHQktCN3JfWnFscDNadEJzVHMtbkx2eFRIdjhodA?oc=5",
-      "date": "2026-12-10T08:00:00Z",
-      "source": "CDC (rekomendacje)",
-      "confirmed_by": 1,
-      "summary": "Pertussis Surveillance — United States, 2010–2025 Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Statins alter the composition of atherosclerotic plaques independently of cholesterol lowering - European Society of Cardiology",
@@ -1836,20 +1836,20 @@
   ],
   "pharma_market": [
     {
-      "title": "Arayhu (atomoxetine) Liquid for ADHD Dosage & Side Effects - Drugs.com",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1VN1BJb0U3LTlISlI4NV9pWFNBRmdzSEFPeVRGa1VWVmRIMFNTYTA1cVBUVEp1djg5YUZKNnlBSTJqWkZyUGU5aA?oc=5",
-      "date": "2026-12-13T23:33:20Z",
-      "source": "Drugs.com",
-      "confirmed_by": 1,
-      "summary": "Arayhu (atomoxetine) Liquid for ADHD Dosage & Side Effects Drugs.com."
-    },
-    {
       "title": "Novartis Pelabresib Shows Sustained Clinical Benefit at Nearly 3 Years in Phase III MANIFEST-2 Study of First-Line Myelofibrosis - Drugs.com",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNXlvZUpyODNIZ1I2STVucThRbUJjSm1kcGNYT2RkV0JMQW1fNkhNSXBkU1FVenRySXB3aUw2T2lBOGtfeGswa2FMNUYza1hTUGxSR2YyX05VZFJVNTNHNDBmRkx2SlQ3VXNiYmVGRlN4dXlEUUVhUnYzN09Tc0cweFgzZ3ZMSEIyNm1NWUpfOGNuZTlXTVRfRWxnMVRUTFNiTnZ0YVVQOXNVNGl3b25xNFJCMjlTRkprV1A3dUJmVHdnczh5UlVvWE5IalNodzVsTXFieHlTMWNTSEE?oc=5",
       "date": "2026-12-13T23:33:20Z",
       "source": "Drugs.com",
       "confirmed_by": 1,
       "summary": "Novartis Pelabresib Shows Sustained Clinical Benefit at Nearly 3 Years in Phase III MANIFEST-2 Study of First-Line Myelofibrosis Drugs.com."
+    },
+    {
+      "title": "Arayhu (atomoxetine) Liquid for ADHD Dosage & Side Effects - Drugs.com",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1VN1BJb0U3LTlISlI4NV9pWFNBRmdzSEFPeVRGa1VWVmRIMFNTYTA1cVBUVEp1djg5YUZKNnlBSTJqWkZyUGU5aA?oc=5",
+      "date": "2026-12-13T23:33:20Z",
+      "source": "Drugs.com",
+      "confirmed_by": 1,
+      "summary": "Arayhu (atomoxetine) Liquid for ADHD Dosage & Side Effects Drugs.com."
     },
     {
       "title": "#ASH26: Pfizer chases J&J with Phase 3 Elrexfio wins in earlier-line multiple myeloma - Endpoints News",
