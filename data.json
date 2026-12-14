@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T01:06:56Z",
+  "last_updated": "2026-12-14T01:11:10Z",
   "poland": [
     {
       "title": "Bogate kraje dominują w badaniach klinicznych. Naukowcy przeanalizowali dane 185,6 mln uczestników - Alert Medyczny",
@@ -16,14 +16,6 @@
       "source": "alertmedyczny.pl",
       "confirmed_by": 1,
       "summary": "Żywy opatrunek eliminuje oporne bakterie w 24 godziny. Wyniki badań Alert Medyczny."
-    },
-    {
-      "title": "System eZWM (e - Narodowy Fundusz Zdrowia (NFZ)",
-      "url": "https://ezwm.nfz.gov.pl/",
-      "date": "2026-12-13T23:10:46Z",
-      "source": "Narodowy Fundusz Zdrowia",
-      "confirmed_by": 2,
-      "summary": "System eZWM (e Narodowy Fundusz Zdrowia (NFZ)."
     },
     {
       "title": "USTAWA O WYNAGRODZENIACH I CZASIE PRACY LEKARZY - artykuły i informacje - Termedia",
@@ -136,6 +128,14 @@
       "source": "Medonet",
       "confirmed_by": 1,
       "summary": "Najczęstszy błąd przy noszeniu protezy. Tak rośnie ryzyko infekcji i ran Medonet."
+    },
+    {
+      "title": "System eZWM (e - Narodowy Fundusz Zdrowia (NFZ)",
+      "url": "https://ezwm.nfz.gov.pl/",
+      "date": "2026-12-13T11:39:46Z",
+      "source": "Narodowy Fundusz Zdrowia",
+      "confirmed_by": 1,
+      "summary": "System eZWM (e Narodowy Fundusz Zdrowia (NFZ)."
     },
     {
       "title": "Łykasz je dla zdrowia. Razem mogą sobie szkodzić - Medonet",
@@ -428,12 +428,12 @@
       "summary": "Basal Insulin and Hypoglycemia Risk: What the Evidence Shows Diabetes In Control."
     },
     {
-      "title": "Red Cell Exchange Transfusions Tied to Fewer Severe Events in High-Risk SCD - Medscape",
+      "title": "Red Cell Exchange Tied to Fewer Severe Events in SCD - Medscape",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY2pkR1lobGZzdE1TSUE0cTZWWVZEZ1FnNmtaMDFKblFZRVVEWVMwRjRWVEsxNTA5Mk9uV3hnZzNlRG96d3ByS2Zrd3N0bDEzcndnREg2QWRSSE5mN09lZ3A4YTZFU2x1dXJSMXJPRnRuMnRwWkZGVFJrZ0E4bUZVNkJybjhPZmZyNHhpYm9lM3hGUHBhTm1uUHBpNWpsU1IyRG5kMGlfc25FeHBmdzFN?oc=5",
       "date": "2026-12-13T19:03:19Z",
       "source": "Medscape",
       "confirmed_by": 1,
-      "summary": "Red Cell Exchange Transfusions Tied to Fewer Severe Events in High-Risk SCD Medscape."
+      "summary": "Red Cell Exchange Tied to Fewer Severe Events in SCD Medscape."
     },
     {
       "title": "Ivosidenib and Intensive Chemotherapy in IDH1 -Mutant Acute Myeloid Leukemia - NEJM",
@@ -1832,22 +1832,6 @@
       "source": "ClinicalTrials.gov",
       "confirmed_by": 1,
       "summary": "Influence of the Brain State on Transcranial Magnetic Stimulation (TMS) in Healthy Adults ClinicalTrials.gov."
-    },
-    {
-      "title": "Study Details | NCT07985575 | Safety Study of Vascudyne's Small Diameter Acellular Tissue Engineered Vessel (ATEV) for Coronary Artery Bypass - ClinicalTrials.gov",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBETjhXbDFIMzk2QWJVNjVSbmhOMFZWLUZEZzBsRkxFSTFlU2JKblk2QnJCNUlTZDF0cHY2WjRlSktXcmZva0xSenRzV3BjaDZNOVBYdVBQaw?oc=5",
-      "date": "2026-12-11T01:09:13Z",
-      "source": "ClinicalTrials.gov",
-      "confirmed_by": 1,
-      "summary": "Study Details | NCT07985575 | Safety Study of Vascudyne's Small Diameter Acellular Tissue Engineered Vessel (ATEV) for Coronary Artery Bypass ClinicalTrials.gov."
-    },
-    {
-      "title": "Study Details | NCT07986472 | Effectiveness of Bridge Dry Swallowing Exercise on Symptoms Frequency and Quality of Life Among Patients With Gastroesophageal Reflux Disease - ClinicalTrials.gov",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPdnNFbm5sRkhJR3MzczVoZEdmdUtkd1E1ZlJ5NmpIdWtIRFEzLXdUQ0xWVkk0aUNUNUlUVTRFMUNUWlRzV2trTkhhc2dvYUMxVnFQQjNETQ?oc=5",
-      "date": "2026-12-11T01:08:16Z",
-      "source": "ClinicalTrials.gov",
-      "confirmed_by": 1,
-      "summary": "Study Details | NCT07986472 | Effectiveness of Bridge Dry Swallowing Exercise on Symptoms Frequency and Quality of Life Among Patients With Gastroesophageal Reflux Disease ClinicalTrials.gov."
     }
   ],
   "pharma_market": [
