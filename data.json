@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T07:52:33Z",
+  "last_updated": "2026-12-14T07:56:20Z",
   "poland": [
     {
       "title": "Ustawa podpisana. I co dalej? - Ochrona zdrowia - mp.pl",
@@ -94,7 +94,7 @@
       "url": "https://ezwm.nfz.gov.pl/",
       "date": "2026-12-13T23:10:46Z",
       "source": "Narodowy Fundusz Zdrowia",
-      "confirmed_by": 1,
+      "confirmed_by": 2,
       "summary": "System eZWM (e Narodowy Fundusz Zdrowia (NFZ)."
     },
     {
@@ -298,6 +298,14 @@
       "summary": "Masz migotanie przedsionków? Ten sposób może ograniczyć arytmię aż o 45 proc. PolitykaZdrowotna.com."
     },
     {
+      "title": "INLIFE INSTYTUT ROZRODU ZWIERZĄT I BADAŃ ŻYWNOŚCI PAN - artykuły i informacje - Termedia",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY19JcDA2amhwMzBRLUtvTWdoZzU4RFJFWWp1U2FxZnFNemVIMEhoMVFTcWZrTzkwNWttRzF2WGtNd0E1NmNDdlNvM0g1aFFvRHY4VzZYMXJsclVrUk92ZmtmN2JEV2xEMFItbmF4ZHV3dTZQOUdxekZUVzJ6VkRkNFRxSjRWVE1XeHU3TGszMF8?oc=5",
+      "date": "2026-12-13T09:19:18Z",
+      "source": "Termedia",
+      "confirmed_by": 1,
+      "summary": "INLIFE INSTYTUT ROZRODU ZWIERZĄT I BADAŃ ŻYWNOŚCI PAN - artykuły i informacje Termedia."
+    },
+    {
       "title": "DEFICYT KALORYCZNY - artykuły i informacje - Termedia",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1IaUVkTnZ1U01wRzFSNDJva1B1R2FsdzFmMWRmTjlGVDY0cmhKdHpCMEdBMUo1d01oNU9SRVYyWEZ4TDFBeHB6T0FEQ3cwbHRPYWxVUURjcUluRmRlVXJMOVlB?oc=5",
       "date": "2026-12-13T09:19:17Z",
@@ -392,14 +400,6 @@
       "source": "Medonet",
       "confirmed_by": 1,
       "summary": "Zmarła była wiceminister zdrowia. \"Żal bardzo kochanego ofiarnego człowieka\" Medonet."
-    },
-    {
-      "title": "Znany od lat lek odchudza i hamuje apetyt. Naukowcy z Harvardu potwierdzają - Rynek Zdrowia",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVGlEZURjaU1hbHIxZU96WE51Q1F4TlZUZTE3TXNDQW5TcWJnNFUwLTBnYmNaU3FaWERtNjFXVXVmc3NoY1BnMVZmWUVkTHhMeDRSZkgtYTF4SkhxVTlBc0IwTDRldVFTRWJiZUlkbTE4alFnbWtnNU5iYXo1cmdub0tzUEVsaDFjTk96Z0VnWEk2WjRKTkh4dUpHV0trc2ZHMEFLWGRtX293QkhPdDZyWW03OTdVUG1TRlBDdVl4Zmp0bmZnU2RnazJFX3BYdFk?oc=5",
-      "date": "2026-12-13T07:30:00Z",
-      "source": "Rynek Zdrowia",
-      "confirmed_by": 1,
-      "summary": "Znany od lat lek odchudza i hamuje apetyt. Naukowcy z Harvardu potwierdzają Rynek Zdrowia."
     }
   ],
   "world": [
@@ -1150,20 +1150,20 @@
       "summary": "Respiratory Illnesses Data Channel Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
+      "title": "Men and women face distinct heart health risks, new guidelines warn - Red Lake Nation News",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbW5kbFBmVDAtZmFUV2ZJOUp4U3gzUDQwRERWRnhLQmdHWGtoSkoxREdDZmlsUHJPV3hxaW5hZDhmbzZ4VkljMXVDUHNlMkhBdTZpMkNOY2ZIN05mNlc1V2dQeXZsNzMtTi1iQTBXeVdiaVpCQ0c1cTBCc0FiUVRmZHVNZk9tUmFqWVJqVDVZc1NrWVBLZ2ZCekRkN091dWxwRzJkV0FmamUzeHF0NGloaWxkc3pDSWpESHZ4OTB4bzZualVwTFgyUE0xb0JSenEyNlI5VA?oc=5",
+      "date": "2026-12-11T07:48:34Z",
+      "source": "Wytyczne AHA/ACC",
+      "confirmed_by": 1,
+      "summary": "Men and women face distinct heart health risks, new guidelines warn Red Lake Nation News."
+    },
+    {
       "title": "New clinical initiative to make coronary artery calcium testing more consistent - www.heart.org",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTFRyLWFVOERSemZLanhNN0k3UWl1LVRwajh6SkZQb1cyTGNXS0FHN21BRnJOdUR5akFzSmdoSndpV2lZMUIwOC1JbHc1VVFWUUcwMVM4b2hnQmJISWZzcHNwcmtzSW9vdmlXTGVsZjVTcUJDdDlPSDdJd01GRzAtaFJ5OGtNdWVGQTNDVDhnVGdkYjhkQ2ROLWptM25sTkpuWDNjTlo0Y0U3VXI0LWMwQg?oc=5",
       "date": "2026-12-11T02:43:42Z",
       "source": "Wytyczne AHA/ACC",
       "confirmed_by": 1,
       "summary": "New clinical initiative to make coronary artery calcium testing more consistent www.heart.org."
-    },
-    {
-      "title": "New heart guideline drops the red-wine benefit message and flags frequent marijuana use as a cardiovascular risk - Medical Daily",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVGpta3ZVeU5LeFdhX3ZmVVpLSkpmTDl6dGZuQjI4aUp5dk5wVElyZXgxNE9nc3lXZ0Nhb25obEFBVGp0NEpNSDlSdF9VNmlsMHk3NnFzcnBvMW44ekZRQzh5dkxRTFBCTjRoMnktVnBTUHB0WHNRcGJpTHRubjQ3RHlhckdWQnV5Smc?oc=5",
-      "date": "2026-12-11T01:58:22Z",
-      "source": "Wytyczne AHA/ACC",
-      "confirmed_by": 1,
-      "summary": "New heart guideline drops the red-wine benefit message and flags frequent marijuana use as a cardiovascular risk Medical Daily."
     },
     {
       "title": "Measles Guidance for the Front Line: What Clinicians Need to Know - Centers for Disease Control and Prevention | CDC (.gov)",
