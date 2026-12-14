@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T14:34:22Z",
+  "last_updated": "2026-12-14T14:38:13Z",
   "poland": [
     {
       "title": "Jak Polacy korzystają z opieki farmaceutycznej? Nowe dane o szczepieniach i antykoncepcji - Alert Medyczny",
@@ -404,6 +404,14 @@
   ],
   "world": [
     {
+      "title": "Pharmalittle: We're reading about a nearing AstraZeneca deal, U.K. rules on mRNA cancer therapies, and more - STAT",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUU1EQUtBVUlfdnV5ekNmTEpCc1Q0VURyanFnUFJOYVNRT01mVFB1Zk1mUjNDLVJPMjBfak5PclRVUTlIMldJdmNPcGI5RmxwR0tCRHJJSmhvQ0hQb2N4MjlaVm9fLXVHQmNZQTdfQXcxUWw2TkxnSS1RNTRqc054M3hHamR3UHNYdU4yNFN5dEZaSUZYOFhuMUJjSk9CdEN1UXltZ2RyQ1FUb3FJUHVz?oc=5",
+      "date": "2026-12-14T14:31:08Z",
+      "source": "STAT News",
+      "confirmed_by": 1,
+      "summary": "Pharmalittle: We're reading about a nearing AstraZeneca deal, U.K. rules on mRNA cancer therapies, and more STAT."
+    },
+    {
       "title": "Combining Colonoscopy Strategies Can Help Find More Colorectal Neoplasia - Medscape",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLWdsRXVIMEkxWkhFX2JnTWhGdGNGcUloNk4xZ0RPWk9VekQ3MkZ3bWZscTU4OGE0dXBGcTNRdHlFa3hTUWlldjNkWHJCeW5RUVdnUS1XU21iTURodnlfLWpYekswYzBzOGFwQkk1X1dSLVVRMlpucjNJREpxZEc0ckVtUlgtdl80OGw1NVl4dUh0NVhON0xNWEhjT3p6NXBULVNF?oc=5",
       "date": "2026-12-14T14:13:11Z",
@@ -794,14 +802,6 @@
       "source": "The BMJ",
       "confirmed_by": 1,
       "summary": "Conjunctival ultraviolet autofluorescence area decreases with age and sunglasses use British Journal of Ophthalmology."
-    },
-    {
-      "title": "Association of secondhand smoke exposure with child astigmatism in the Hong Kong children eye study - British Journal of Ophthalmology",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94bS02R0o3a2dqYzFsa0k1V051ZnZhUVFJLVBzalZqUkgwMmxiQWNYOTNoRnJ2YTBtSWUxdnY4cHozR0xHNGtrZXVrUU1VWlhYT0NmUDZZbGhOWGFSQmZpY0piWWhDd2NEWmc?oc=5",
-      "date": "2026-12-13T08:46:54Z",
-      "source": "The BMJ",
-      "confirmed_by": 1,
-      "summary": "Association of secondhand smoke exposure with child astigmatism in the Hong Kong children eye study British Journal of Ophthalmology."
     }
   ],
   "guidelines": [
@@ -1110,12 +1110,36 @@
       "summary": "What your family history can reveal about your heart risk Earth.com."
     },
     {
-      "title": "Rekomendacja Prezesa – Rybrevant (amiwantamab) - Agencja Oceny Technologii Medycznych i Taryfikacji",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd0lnQmZhcE4wQUlMMGoyekZ6WjZfb04zLXVuTWFJOE5odThCV2t1cE11NVZkRmRBeTNlSFZPZVIzd2JORVlOQVRlNEIxcS10Tlh1QUJmMXNuX1NUQ1llcU94dTlYQkg3aG1zdi1aMU8yTlFJZXFENXQ2Smk2LU50czN3ejJ4V0VMR1hUV0E4R2JFUnc?oc=5",
-      "date": "2026-12-10T14:48:17Z",
-      "source": "AOTMiT",
+      "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/measles/data-research/index.html",
+      "date": "2026-12-11T08:00:00Z",
+      "source": "CDC (rekomendacje)",
+      "confirmed_by": 2,
+      "summary": "Measles Cases and Outbreaks Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "Respiratory Illnesses Data Channel - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/respiratory-viruses/data/index.html",
+      "date": "2026-12-11T08:00:00Z",
+      "source": "CDC (rekomendacje)",
       "confirmed_by": 1,
-      "summary": "Rekomendacja Prezesa – Rybrevant (amiwantamab) Agencja Oceny Technologii Medycznych i Taryfikacji."
+      "summary": "Respiratory Illnesses Data Channel Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "Measles Guidance for the Front Line: What Clinicians Need to Know - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcEpKM2xGeTZ2WGY3cG10UkZKRF8tbTk2aWVieVRocWc1OFJuQThDaDdfWS1mQnhuRGYzRXhkM3BfM2VDbnNYRWRLcWhWNEtNaXVOdWdTY3BWZDNaRTJWMjNtbUxvWnM4eU54NmpEMFkyVnNIQ1FUdjZjam5PbzdudlJfZm1hUWVPTDV1MHJTNnJYRkh2V3Q3Nk1qcnFfSW9JeVZxa0JSaVB3QkYt?oc=5",
+      "date": "2026-12-10T20:44:50Z",
+      "source": "CDC (rekomendacje)",
+      "confirmed_by": 1,
+      "summary": "Measles Guidance for the Front Line: What Clinicians Need to Know Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "Postexposure Prophylaxis for Bacillus anthracis Exposure Associated with Cow Necropsy — Utah, February 2026 - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zbU02NHRnVVI4RXdpXzczT2dISkt6Z09PQlNmYmlFNGZWRWswNmlnNWNiNmxEdFlzMnpjQWZ5U3QtMnpiSlB2TGxadUJCM0VQWWw1cTJ2d09DbUt1TmdxOQ?oc=5",
+      "date": "2026-12-10T18:00:46Z",
+      "source": "CDC (rekomendacje)",
+      "confirmed_by": 1,
+      "summary": "Postexposure Prophylaxis for Bacillus anthracis Exposure Associated with Cow Necropsy — Utah, February 2026 Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "AI analysis of body composition can gauge fitness of heart patients - European Society of Cardiology",
@@ -1132,14 +1156,6 @@
       "source": "ESMO (onkologia)",
       "confirmed_by": 1,
       "summary": "Working towards more equitable cancer care, one local challenge at a time European Society For Medical Oncology | ESMO."
-    },
-    {
-      "title": "Cyfrowe rozwiązania w psychiatrii. Co ma potwierdzoną skuteczność i jak wykorzystać to w praktyce klinicznej? - NIL",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aRWFjWFBKaUlNSkwxLVFfZTFRR1ZkTDc5Z3lUSjdwWXE0RFdoUnZ3VGFZdEhtSV9fMGRvdVgwRUV6WG45ZWx0V2hnZXllRmZNUWhaWTczZw?oc=5",
-      "date": "2026-12-08T14:41:53Z",
-      "source": "Naczelna Izba Lekarska",
-      "confirmed_by": 1,
-      "summary": "Cyfrowe rozwiązania w psychiatrii. Co ma potwierdzoną skuteczność i jak wykorzystać to w praktyce klinicznej? NIL."
     },
     {
       "title": "Rozporządzenie Ministra Zdrowia z dnia 1 grudnia 2026 r. zmieniające rozporządzenie w sprawie ogólnych warunków umów o udz - Dziennik Ustaw",
