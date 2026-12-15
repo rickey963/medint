@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T15:57:44Z",
+  "last_updated": "2026-12-15T16:02:00Z",
   "poland": [
     {
       "title": "Konsultant krajowy: dość finansowania terapii sprawców przestępstw seksualnych z pieniędzy NFZ - Puls Medycyny",
@@ -78,7 +78,7 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeU4tbnVaTFVHT0dsMnNKbFBpN3VqTnFfMlRmTFBoNjBkYmxTOWJTQm10eTBDNEpIMElJa1plWTJhdVpneWhmcmRXRmdqTGd1T0tXWjJqell1b3hTMUtkU04wWU5pbDRKX1FLR2hVd3YtQ1NfemZJbERkTzdMa3lSQnNPR3czRXQ5dUdLbTJ5OWs2M2t0TnNjak40NDU0dw?oc=5",
       "date": "2026-12-15T14:29:16Z",
       "source": "Narodowy Fundusz Zdrowia",
-      "confirmed_by": 1,
+      "confirmed_by": 6,
       "summary": "Komunikat dla świadczeniodawców Narodowy Fundusz Zdrowia (NFZ)."
     },
     {
@@ -242,6 +242,14 @@
       "summary": "Ponad 80 tys. fake newsów w 2026 roku. Rząd uruchamia portal StopDezinfo.pl do walki z dezinformacją PolitykaZdrowotna.com."
     },
     {
+      "title": "AP-KOLCE - NFZ - Narodowy Fundusz Zdrowia (NFZ)",
+      "url": "https://kolejki-online.nfz.gov.pl/ap-kolce/user/kolejkiwys/kolejkalst@default",
+      "date": "2026-12-15T13:27:09Z",
+      "source": "Narodowy Fundusz Zdrowia",
+      "confirmed_by": 1,
+      "summary": "AP-KOLCE - NFZ Narodowy Fundusz Zdrowia (NFZ)."
+    },
+    {
       "title": "Z którymi krajami Polska wymienia dane z kart pacjenta? MZ podało szczegóły - Alert Medyczny",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUFFPM2ZubV9CSE9wNHFGeWp4OWp1VnRsWi01VHVSRUZ6d0Npams5UEdDZFBjMm9kM0NFOUJjN0NBeEZocVlvVlBSX216M2wxWmo3aFVld08ycVRwQ1Raa3owNnBrc0dUdmpMMmRnUkF6aFpJTmFhQ1h1aW1GdUF5a2RGQTlyY2dNd3ZxSXVLWTYzTjlwTjU1ZTA4UVA4YTg0dHc?oc=5",
       "date": "2026-12-15T13:27:00Z",
@@ -392,14 +400,6 @@
       "source": "alertmedyczny.pl",
       "confirmed_by": 1,
       "summary": "Prof. Krzysztof Szczałuba nowym konsultantem krajowym w dziedzinie genetyki klinicznej Alert Medyczny."
-    },
-    {
-      "title": "1,2 mln zł rocznie na lek dla jednego pacjenta. Prof. Mucha o finansowaniu leczenia - PolitykaZdrowotna.com",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMEVlUEUzMDNzMGVDSUstUmpESDVyZk1YLWJ5MGE5NmxlODJJa01hT3NzeExpektNdWVDQnNjODVmd1lIWDRXYlZNOWlValdPWjUtT1VJR1plTjFUalNYc1BMdEIyU3NucU5JUEs3TmUwbXJuWnlURXlJWGUyOFVTdUtR?oc=5",
-      "date": "2026-12-15T11:30:00Z",
-      "source": "Polityka Zdrowotna",
-      "confirmed_by": 1,
-      "summary": "1,2 mln zł rocznie na lek dla jednego pacjenta. Prof. Mucha o finansowaniu leczenia PolitykaZdrowotna.com."
     }
   ],
   "world": [
@@ -1070,22 +1070,6 @@
       "summary": "How to Treat Recurrent/Metastatic Cervical Cancer after Progression on Immunotherapy ESMO OncologyPRO."
     },
     {
-      "title": "How to Decide what Biomarkers to Test in Gastric Cancer - ESMO OncologyPRO",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZlhsb2h1d2pUZVpWZncxZGVldThCZno4cnI4YVRmdVRmYllNREpLSHNYczhaNUo4b0xRM1JNZ2lUdG9LaVctaG1HY0YyQ0F2NEJZSGduWTlwcW04eXJ6d19DVVcwZUwzc2FsQVdaVWhpb0FMTTdFMXl2bU55Y1NaSzlxc0hVcmtLQlJmS2xWSkJvRDhWcUxIbzR1SnRIQQ?oc=5",
-      "date": "2026-12-11T12:14:33Z",
-      "source": "ESMO (onkologia)",
-      "confirmed_by": 1,
-      "summary": "How to Decide what Biomarkers to Test in Gastric Cancer ESMO OncologyPRO."
-    },
-    {
-      "title": "Narodowa Debata o Zdrowiu: w Sejmie powstała komisja konsultacyjna - NIL",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVTBLdXdmQndEVmVBR2k4aS1KRGk0c09udm1qZWNueDE5aGFES3Q1eW5wamNYNWR6TjB0R1pfME9KcjlfX0kzYUw5LUtHa24wTlFVblVMM0VzR3RITGF5RnFYVHh2UlVlVkxkU3hIblpNOExKZTMzazN4ejJ6S1R0dEN1bXFiQWV6QTl2X2ZTSFBONWFvZGxpZUNHakVpcHcxWExJ?oc=5",
-      "date": "2026-12-11T12:00:52Z",
-      "source": "Naczelna Izba Lekarska",
-      "confirmed_by": 1,
-      "summary": "Narodowa Debata o Zdrowiu: w Sejmie powstała komisja konsultacyjna NIL."
-    },
-    {
       "title": "ESC Cardio Genomics 2026 on ESC 365 - ESC 365",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xQ3lWd2xFZFBRZ0FsRW9XbnB3ZHJ6Qk5fUDZENkt4N0NtN3dqQ3hVbXRobFRBVEozMmtiX0JaS1RBT1BIbzBveHctaGlvbVE?oc=5",
       "date": "2026-12-11T08:00:00Z",
@@ -1094,12 +1078,12 @@
       "summary": "ESC Cardio Genomics 2026 on ESC 365 ESC 365."
     },
     {
-      "title": "Men and women face distinct heart health risks, new guidelines warn - Red Lake Nation News",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbW5kbFBmVDAtZmFUV2ZJOUp4U3gzUDQwRERWRnhLQmdHWGtoSkoxREdDZmlsUHJPV3hxaW5hZDhmbzZ4VkljMXVDUHNlMkhBdTZpMkNOY2ZIN05mNlc1V2dQeXZsNzMtTi1iQTBXeVdiaVpCQ0c1cTBCc0FiUVRmZHVNZk9tUmFqWVJqVDVZc1NrWVBLZ2ZCekRkN091dWxwRzJkV0FmamUzeHF0NGloaWxkc3pDSWpESHZ4OTB4bzZualVwTFgyUE0xb0JSenEyNlI5VA?oc=5",
-      "date": "2026-12-11T07:48:34Z",
+      "title": "Men and women face distinct heart health risks, new guidelines warn - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaEQ4Y184eUlmS01aQ1hQWllUT05VUmpMRUNpMGFCV3NCdWZpdElhRzl3b3RsTHBfZGZBZm02RnJSSTNzaXBSenA3cW9CWGNhVkRvMEpnUVpqZnNTLUxGOFEzdmJjSkFuQnhWUFYwTmhZUHIxUlJsMmp4cE5iRVR5LVdpX1B1T3ZHNEJFb0VQNUxEQ0k2TEtIU1RfZklrV2JQamdrRWlVeVZVcVMzTDZDZm1BRQ?oc=5",
+      "date": "2026-12-11T03:00:00Z",
       "source": "Wytyczne AHA/ACC",
       "confirmed_by": 1,
-      "summary": "Men and women face distinct heart health risks, new guidelines warn Red Lake Nation News."
+      "summary": "Men and women face distinct heart health risks, new guidelines warn The Washington Post."
     },
     {
       "title": "Postexposure Prophylaxis for Bacillus anthracis Exposure Associated with Cow Necropsy — Utah, February 2026 - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1556,7 +1540,7 @@
     {
       "title": "Independent Censorship-Free Media for Health & Biomedical Research - TrialSite News",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZSm5xNHZQRmFVZUV4VDNDOFZ2T3ByNEdsenRPejdBVDVxYTNSOGlkUXhwOUNSVGRtQjVrZUlwdHk2dHd1bzVWYUpQMTFDb0M0ZmF6bDRMRnE?oc=5",
-      "date": "2026-12-15T14:15:35Z",
+      "date": "2026-12-15T13:16:12Z",
       "source": "TrialSite News",
       "confirmed_by": 1,
       "summary": "Independent Censorship-Free Media for Health & Biomedical Research TrialSite News."
@@ -1939,6 +1923,14 @@
     }
   ],
   "pharma_market": [
+    {
+      "title": "AMA chimes in on AI sandboxes - Endpoints News",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIbDVnaV9mMGNTY1ZBVUxxRGhUMVc3dXIxUnRZaWo1eGNNRjFPdEU5TmRHVGlRY25BV2JIbDgxcWVlUkRYNnpGZnJkSHgxRGY1WmZNam5GdE15SE5CRWY0TC1EYw?oc=5",
+      "date": "2026-12-15T15:54:00Z",
+      "source": "Endpoints News",
+      "confirmed_by": 1,
+      "summary": "AMA chimes in on AI sandboxes Endpoints News."
+    },
     {
       "title": "Merck’s anti-TL1A drug succeeds in Phase 3 UC study, fails mid-stage arthritis trial - Endpoints News",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOR1RUamxueGFXVzJNT3J0ZlV3VWx0bGtMaEh6N09wYlJVV0lTYndVbVJ6X1BITlFaWVNuSUI0elRRQTJobTRMVVpaa1c0WTlOUEtXQXo4RnBPNXZhODJzeXJ2aHVlVmJNbHREcTIta1g1VGZpX0VMMWVLZk1PN0VCWEg5Ry0yeEdJazkyUU1MUWx2MHduQWRRVWVUbTJ6Q3BNM3A4N2ExLVZNZw?oc=5",
@@ -2330,14 +2322,6 @@
       "source": "FDA Drug News",
       "confirmed_by": 1,
       "summary": "TPLC - Total Product Life Cycle U.S. Food and Drug Administration (.gov)."
-    },
-    {
-      "title": "Device Classification Under Section 513(f)(2)(De Novo) - U.S. Food and Drug Administration (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxNbFVyQ1ZRNm5lVURyWUlrbTM0R0FaVmIwZWlNWnpMdnpKeWFGUW1KV3hTRG5CM1Z3MExtaXNPeU1JSHYyU2M3VWJiakRIeE5wNGpvbkpFZkdYUDg2STNucXlKMjdnZEZ1U2s4cWhjazlVR01ZbGw4bnNpWGlQdUhpZHhJbUZsS0xBaGRWYmNPaVVrZWZmaFI1LWpBMVBPQ2RsWThuY0w2RWNtVWxaeXpHcTE5ak1lUlptdjNmOXB6dUpNd2d0ODlsYU5jbTBNVmtlY3p0VkRkV2IzOGQyd0p3ZVNWQ3cxM25WaTlDeE5KWVM2UXdqT1ZwS0NfYV9SZjc5YTd2ZkN5M3J6Nmt4UHJNS1BodFFvd1E3M2tJX0R3R3RNZEJlTjNTWThMeDlhRFJuOXM2SlF5bVRsUzB6MFk0YThaVUpIRmpWc3Z4dFdOQzJrM3dIa3JmY1V2Q0o5YkVpdF9GaFJYTm9ja29wcGlPYjN6bUdQd0FWc0pIYW0yYmNJUnR4Nks3NWNNWkNaazNfUDJUSjZkYlFVOElseVNmQUZEQ0dfOE9VQllKRFdJVUhHOW8xT2pyVVVGclZCTnFZNWtMZXFvbUxUNzh3dllr?oc=5",
-      "date": "2026-12-15T07:13:27Z",
-      "source": "FDA Drug News",
-      "confirmed_by": 1,
-      "summary": "Device Classification Under Section 513(f)(2)(De Novo) U.S. Food and Drug Administration (.gov)."
     }
   ],
   "critical_alerts": [
