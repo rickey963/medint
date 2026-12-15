@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T01:31:47Z",
+  "last_updated": "2026-12-15T01:36:00Z",
   "poland": [
     {
       "title": "Koniec z zakazem picia wody przed operacją. NHS zmienia zalecenia dla szpitali - Alert Medyczny",
@@ -1096,6 +1096,14 @@
   ],
   "epidemiology": [
     {
+      "title": "WHO Health Emergencies EPI-WIN webinar: El Niño and health (III): from early warning to community action - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNb3d5NWVqTmRwZWktNDFrS0VJa1RLU29yenRoY2w5d0xRQXoxSm9URkl0X0pZbG16dFdfT21LUXpFcEFnc01tUzE0UVZZajFCNTlpV25Cc0VucEdRMFRXNTI3TVdmQkdXZkRzcFAzYW01QzNwdEY1UXZVc3NfOG1NeW5NbTNoZzFkQTdCaHMxa0lYOEpwb0J1S29PSGtYNGNGT1pBbnZnZVp0VTBsaFlZRHY3VUZvcXl6b0VEOFYxT3JndG1tSm9qb3ZvX0FDbTA0QkdNanE0Skx3dHYxOS1ZWFo5OWhLSDRKTTYzOGkyckxsMU55NlRXOUw1Q2VDWVFQdHdJMmhR?oc=5",
+      "date": "2026-12-15T01:30:23Z",
+      "source": "WHO Disease Outbreak News",
+      "confirmed_by": 1,
+      "summary": "WHO Health Emergencies EPI-WIN webinar: El Niño and health (III): from early warning to community action World Health Organization (WHO)."
+    },
+    {
       "title": "Dermatophilosis Diagnostic Challenges and Potential Underrepresentation of 2026 Outbreak, the Netherlands - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUMlZFSVhodmNEOERLdldTMEs2a1FTV001b3BwbFZtQUhKQzZQbllicnotTUJnNTdIZkREbHFjQnNCSFcydFB6T2VIMjREMzVQUWNfWmpyVkZnQQ?oc=5",
       "date": "2026-12-14T22:03:28Z",
@@ -1142,14 +1150,6 @@
       "source": "CIDRAP",
       "confirmed_by": 1,
       "summary": "Unvaccinated teen in Ohio dies from measles complications, the state's first such death in decades CIDRAP."
-    },
-    {
-      "title": "WHO Health Emergencies EPI-WIN webinar: El Niño and health (III): from early warning to community action - World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNb3d5NWVqTmRwZWktNDFrS0VJa1RLU29yenRoY2w5d0xRQXoxSm9URkl0X0pZbG16dFdfT21LUXpFcEFnc01tUzE0UVZZajFCNTlpV25Cc0VucEdRMFRXNTI3TVdmQkdXZkRzcFAzYW01QzNwdEY1UXZVc3NfOG1NeW5NbTNoZzFkQTdCaHMxa0lYOEpwb0J1S29PSGtYNGNGT1pBbnZnZVp0VTBsaFlZRHY3VUZvcXl6b0VEOFYxT3JndG1tSm9qb3ZvX0FDbTA0QkdNanE0Skx3dHYxOS1ZWFo5OWhLSDRKTTYzOGkyckxsMU55NlRXOUw1Q2VDWVFQdHdJMmhR?oc=5",
-      "date": "2026-12-14T19:30:23Z",
-      "source": "WHO Disease Outbreak News",
-      "confirmed_by": 1,
-      "summary": "WHO Health Emergencies EPI-WIN webinar: El Niño and health (III): from early warning to community action World Health Organization (WHO)."
     },
     {
       "title": "WHO global civil society listening session on ending the epidemics of HIV, TB, viral hepatitis and STIs - World Health Organization (WHO)",
@@ -1368,20 +1368,20 @@
       "summary": "Natural Trichuris trichiura Infections in Endemic Hydromyini Rodents, Papua New Guinea, 2019–2023 Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "Wild Mice and Shrews as Natural Reservoirs of Emerging Tickborne Yezo Virus, Hokkaido, Japan, 2023–2025 - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhcHBxZ015R09yQWl6RmJYLXJnaUVyQ19jYzJJTzdQS2phd0ktX1B0YXppNzFES21QaUZJcWZZSk1MdWxuNWZ5ZEtWbEVnTl9LclFkT3B1eE8tNk1sZHpNdEdDOXBYUQ?oc=5",
-      "date": "2026-12-12T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "Wild Mice and Shrews as Natural Reservoirs of Emerging Tickborne Yezo Virus, Hokkaido, Japan, 2023–2025 Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
       "title": "State of Health Financing Globally 2026 - World Health Organization (WHO)",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVWRTQnk0dUQwRkRFUXp6cWdtQ2U2UzhKU0wxOXIwZXhxcHRBRWVKMGowWFdJUmlCMUZGZHBKMUFuV0p5X28wY29hUWRDRk5NUmFXYV9hWHdrXzZ4WGFKby12SXpsM2RkZ0dfdTdQWFpwSzR3ZEZpRFdmRDVrMkl6eDcwNkhmelhhLTYzLVZ4OUhwQ3dTN2ZJTWpYYk9uM1BFQ1dodF93?oc=5",
       "date": "2026-12-12T08:00:00Z",
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "State of Health Financing Globally 2026 World Health Organization (WHO)."
+    },
+    {
+      "title": "Wild Mice and Shrews as Natural Reservoirs of Emerging Tickborne Yezo Virus, Hokkaido, Japan, 2023–2025 - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhcHBxZ015R09yQWl6RmJYLXJnaUVyQ19jYzJJTzdQS2phd0ktX1B0YXppNzFES21QaUZJcWZZSk1MdWxuNWZ5ZEtWbEVnTl9LclFkT3B1eE8tNk1sZHpNdEdDOXBYUQ?oc=5",
+      "date": "2026-12-12T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "Wild Mice and Shrews as Natural Reservoirs of Emerging Tickborne Yezo Virus, Hokkaido, Japan, 2023–2025 Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Universal Health Coverage Day 2026 - World Health Organization (WHO)",
@@ -1916,20 +1916,20 @@
       "summary": "Crescent Biopharma Announces Grants of Inducement Awards - December 14, 2026 BioSpace."
     },
     {
-      "title": "Combinations of Air Pollutants Linked to Reduced Lung Function - Drugs.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZTFWLXlxNGxfSEMxRUNwdTZvZ3c0RFhwcFFDRExGRmE5emNUWVZZN0trV2ZGdEswcmtvaXBjQl9EbmdCbFRrdTJDM2VPYXNRSlJGNGltMjVkVExNSFQyblF1NG40S0tPWUxSSjI5SkpJUjREbzRpbFlCVkNSemxQUWlPdGJCQWJLalFZOVFHaWhIeHdYd1IwZDRfZw?oc=5",
-      "date": "2026-12-14T23:39:21Z",
-      "source": "Drugs.com",
-      "confirmed_by": 1,
-      "summary": "Combinations of Air Pollutants Linked to Reduced Lung Function Drugs.com."
-    },
-    {
       "title": "Study Looks at Prevalence of Diabetic Retinopathy Assessment - Drugs.com",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd3RRVFVYUUliOEdUMWs2b2xoUzYtUUNIOHpaOHhyNkVaaFJ6U25IM3FVLTZDTFZ4ZkN0THJhSXNwTVNPN2pUSkF6LTM1WDZGRTNnUFZXOGtyNnpzUzFJNk9ldXg5SkZRb3NlV2ZyTWM5OXV6TFZfb1pIS1BoRXRWQ3pNeXRTeU9nSTJTOWdhSE5JbkNFbHROSQ?oc=5",
       "date": "2026-12-14T23:39:21Z",
       "source": "Drugs.com",
       "confirmed_by": 1,
       "summary": "Study Looks at Prevalence of Diabetic Retinopathy Assessment Drugs.com."
+    },
+    {
+      "title": "Combinations of Air Pollutants Linked to Reduced Lung Function - Drugs.com",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZTFWLXlxNGxfSEMxRUNwdTZvZ3c0RFhwcFFDRExGRmE5emNUWVZZN0trV2ZGdEswcmtvaXBjQl9EbmdCbFRrdTJDM2VPYXNRSlJGNGltMjVkVExNSFQyblF1NG40S0tPWUxSSjI5SkpJUjREbzRpbFlCVkNSemxQUWlPdGJCQWJLalFZOVFHaWhIeHdYd1IwZDRfZw?oc=5",
+      "date": "2026-12-14T23:39:21Z",
+      "source": "Drugs.com",
+      "confirmed_by": 1,
+      "summary": "Combinations of Air Pollutants Linked to Reduced Lung Function Drugs.com."
     },
     {
       "title": "Hibsago Interactions Checker - Drugs.com",
@@ -1991,6 +1991,14 @@
       "title": "TPLC - Total Product Life Cycle - U.S. Food and Drug Administration (.gov)",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORmVTTlhRSGhnVzdGcnpNMGxQWU4tQ25MSjFrSVR5Mnp4ZXdZUVlvc3VCbkc1ZzJna25PWlI1Vjg1MTAxS3ViY3VKZjVsLTRBb3JuTEF4akoweE5fOVhDbjlfaU03SHdsMGZsV0I2OUdDRVhWMDVBUEcxQ0pKc2RZUDByZ3cwNGZ1cHJVemhhQlBHQ0FSQy1NWnUwOHZveGRpeWVGUDFOQ1Z1WDNrbGJuM1JjUlRyeXhGQW5DZFFBM3BhMTBUcEpHNFRmRnBhaHotSEFLNW9hVEwtbk9CTGQ4WDRrdw?oc=5",
       "date": "2026-12-14T21:06:10Z",
+      "source": "FDA Drug News",
+      "confirmed_by": 1,
+      "summary": "TPLC - Total Product Life Cycle U.S. Food and Drug Administration (.gov)."
+    },
+    {
+      "title": "TPLC - Total Product Life Cycle - U.S. Food and Drug Administration (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQTBabnNQZ05weVRSRTdZV01GeFpQTUpFdDFhVHJoQ2JxVEdFOTFWUE5vck1HMURibl9JZ1hQX09Yemd1ZTBCYWp2RVVaUHZxaWlBb3BXeDdKUVdMWFo3NmI1WTRLc0FSVzBDWUdyUTZYN1IyYzd2aDh1VnRUaThNblBRSm5IRkdnRkRjQW1aY0Q0M0c1ZkNOX3R1SlVPUVpzUEpwYmhDRVRUVUVKZ0xhU3diNF9VMjdzUF9SY1dzaVlna19XdzNEVGl3UXV4LThzTlVKQmhQZ2Mya19HYW40eUlVeGFHaE9lNVg2X29FRnJGYWtkcEY0?oc=5",
+      "date": "2026-12-14T21:06:01Z",
       "source": "FDA Drug News",
       "confirmed_by": 1,
       "summary": "TPLC - Total Product Life Cycle U.S. Food and Drug Administration (.gov)."
@@ -2290,14 +2298,6 @@
       "source": "Endpoints News",
       "confirmed_by": 1,
       "summary": "Oruka surges after it touts yearly data for Skyrizi challenger, pushes up Phase 3 trial Endpoints News."
-    },
-    {
-      "title": "Use Of Alzheimer's Blood Tests Rising Rapidly In United States - Drugs.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT1ZCOGVvcjVuNWJla0llbzZiRHFad2czdDA1b212MWdmTDFWVDYtSnlKMnhkMFdxZ2hvWElzampvTUlDZ1AtOFdUbHprdmlXSnFVX01qTE1NWjVhaXJ2VVZJM1RKeU9uQmhpNm0xOEVkRUZwTWhZcUh0ZnA0OE1HYUdmVUpYSEVKR1doNjF6eFpmNnNqWXc?oc=5",
-      "date": "2026-12-14T14:39:25Z",
-      "source": "Drugs.com",
-      "confirmed_by": 1,
-      "summary": "Use Of Alzheimer's Blood Tests Rising Rapidly In United States Drugs.com."
     }
   ],
   "critical_alerts": [
@@ -2344,6 +2344,14 @@
   ],
   "daily_top5": [
     {
+      "title": "WHO Health Emergencies EPI-WIN webinar: El Niño and health (III): from early warning to community action - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNb3d5NWVqTmRwZWktNDFrS0VJa1RLU29yenRoY2w5d0xRQXoxSm9URkl0X0pZbG16dFdfT21LUXpFcEFnc01tUzE0UVZZajFCNTlpV25Cc0VucEdRMFRXNTI3TVdmQkdXZkRzcFAzYW01QzNwdEY1UXZVc3NfOG1NeW5NbTNoZzFkQTdCaHMxa0lYOEpwb0J1S29PSGtYNGNGT1pBbnZnZVp0VTBsaFlZRHY3VUZvcXl6b0VEOFYxT3JndG1tSm9qb3ZvX0FDbTA0QkdNanE0Skx3dHYxOS1ZWFo5OWhLSDRKTTYzOGkyckxsMU55NlRXOUw1Q2VDWVFQdHdJMmhR?oc=5",
+      "date": "2026-12-15T01:30:23Z",
+      "source": "WHO Disease Outbreak News",
+      "confirmed_by": 1,
+      "summary": "WHO Health Emergencies EPI-WIN webinar: El Niño and health (III): from early warning to community action World Health Organization (WHO)."
+    },
+    {
       "title": "The utility of respiratory viral testing in the risk stratification of young febrile infants presenting to emergency care settin - The Lancet",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT3pVZnAyeEQ2R3pCZEhvckxfanQ2SEtZdVI1VnhpMFQwN21BTWJac2RFeUptVkEtbkMyYmJ0SXJBR3BEcUlPU080SmZCTWl5bk9HWDhkMXZ4dUhKY1YtekhvR044bFp1Q2hnZ0JGcTJiR1JuclN0Nml2SjR2LWZHNA?oc=5",
       "date": "2026-12-15T00:15:08Z",
@@ -2366,14 +2374,6 @@
       "source": "NEJM",
       "confirmed_by": 1,
       "summary": "Eight Years Later: Is Adjuvant Osimertinib Still Delivering? NEJM Clinician."
-    },
-    {
-      "title": "Lifetime risk and life-years lost for cardiovascular diseases in Sweden: a nationwide registry-based study - The Lancet",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdWQyRXJQT0RoM0tCWjJTbVlBTkVFQ1pnT1BqeHMxdFUwRlZBaXBJWDd5eFY3OXh2b1BOLURMQTNwcXpkNlJNcktrMVZKNHFrWkJsTDItWlJoekZwbUk4QkdRZUZnQldaZjR5YnZLNVJWekw3S3pCN3AwSEZsUEtZdmVwNVYzZlhXa0Fv?oc=5",
-      "date": "2026-12-14T22:43:48Z",
-      "source": "The Lancet",
-      "confirmed_by": 1,
-      "summary": "Lifetime risk and life-years lost for cardiovascular diseases in Sweden: a nationwide registry-based study The Lancet."
     },
     {
       "title": "WHO global civil society listening session on ending the epidemics of HIV, TB, viral hepatitis and STIs - World Health Organization (WHO)",
