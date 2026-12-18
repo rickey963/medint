@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T14:10:00Z",
+  "last_updated": "2026-12-18T14:14:36Z",
   "poland": [
     {
       "title": "Katarzyna Kęcka zrezygnowała ze stanowiska wiceministry zdrowia - Alert Medyczny",
@@ -420,6 +420,14 @@
       "summary": "Healthy Life Expectancy (HALE): Definition | WHO/Europe European Health Information Gateway."
     },
     {
+      "title": "Time for a ‘Code ICH’? New Guideline Makes the Case - Medscape",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObU0yY0ExQW9HZWoyTFhHNldxTm54OXZzZ0luYUpjM0I4MTVNT3JtZERqMVNMdWg2WXNUU0VueXVUY1IyMjFweTNsUEpvdU5HRnFZVGhtMVFvcTU3M2pxdzQ1MmlQc1hPbzdXdUZOYVNkTWhjekJjUEZNazJTXzdfUDdhd2FnX2pZbVRhQ2xzUXlWZw?oc=5",
+      "date": "2026-12-18T13:14:01Z",
+      "source": "Medscape",
+      "confirmed_by": 1,
+      "summary": "Time for a ‘Code ICH’? New Guideline Makes the Case Medscape."
+    },
+    {
       "title": "Low Psychological Resilience Common in Patients With IBD - Medscape",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdUkzX2NpLW5CV3hidmlZeER4QWxtYzhJTjZ3VXR3ZkFhcFFKR3h0WEdkbXJYSU9UMWtlQmxfM25rR0dhSkxuVTNhSVI1NW9BOUlsMWZnb2tjakhmclgzcG5paHdSUHJqMWhiT3ZZdXZzUkVKRHJZWEhLMlFubDJ4cmhLYlJ1a3hUSjVCcjdaZHNUY3BzNjBMOTUyMExhTS1Hcm9OYU5KRmR1UQ?oc=5",
       "date": "2026-12-18T12:10:43Z",
@@ -794,14 +802,6 @@
       "source": "WHO",
       "confirmed_by": 1,
       "summary": "Preparing for future pandemics by addressing human, animal and environmental health in Pakistan World Health Organization (WHO)."
-    },
-    {
-      "title": "U.K. proceeds with registry for drug and device makers to report payments made to doctors - STAT",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX2lnekhDeHFrUjVvOVRRM3RmYnVEblFRT2Z2THgzSUo1S09CWF9rdDNFdmJrOWt5Y3BwOENNVkFaN29ucXJvdmxFZXVpS0pNNVZXNS1HV1JieVU4SEpsQjVWQ19IdXNXWjBwSmVVcDUtVUV1X3pyWGhHWURvVFRsZTlPWnpvVE03dDUyOEV5N2hJMlM4eV9yVW5rb1FodWpVb1FXeTY3YU1ZYmM0RjRwRUliaG1HbUxtRXN4MzNzeXo?oc=5",
-      "date": "2026-12-17T14:40:56Z",
-      "source": "STAT News",
-      "confirmed_by": 1,
-      "summary": "U.K. proceeds with registry for drug and device makers to report payments made to doctors STAT."
     }
   ],
   "guidelines": [
@@ -1098,7 +1098,7 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LM244cGtrU25SOEVIQ1YxSTNyTGdZeS1lMk9iT3J6ZmVQOEdUUXdLZkU2RF9UUmpmYnFVX1Y3WlpDYWN5Y1AwWm0tMFR5ZmkwSnptbnRLTUg0Q1k?oc=5",
       "date": "2026-12-16T08:00:00Z",
       "source": "Dziennik Ustaw RP",
-      "confirmed_by": 1,
+      "confirmed_by": 4,
       "summary": "Ustawa z dnia 19 listopada 2026 r. o zmianie ustawy o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych or Dziennik Ustaw."
     },
     {
@@ -1560,20 +1560,28 @@
       "summary": "Measles Cases and Outbreaks Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "1 CENTERS FOR DISEASE CONTROL AND PREVENTION - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaWs4b0FVYjBxc1k5YjZscDB1b2lFdlV0V2F2cHFxYjdvSnVsWUxFbVd5b2wzTUFhT3lYemItRzdNVkQtd3dTSTlrTTZIcjlPVTlkaVpnWXFPSzRiYlB6T0x6b2VTWWtna0o2c1d4b2JnaXpody1nV29XQ2Z2ZnVjZlJBSk1RM25RWXctaW0xWEt2SjZBSm93N19iQV9kZw?oc=5",
-      "date": "2026-12-16T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "1 CENTERS FOR DISEASE CONTROL AND PREVENTION Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
       "title": "Current Outbreaks | Foodborne Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://www.cdc.gov/foodborne-outbreaks/outbreaks/index.html",
       "date": "2026-12-16T08:00:00Z",
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "Current Outbreaks | Foodborne Outbreaks Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "Dengue in the United States: Current Year Data (2026) - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/dengue/data-research/facts-stats/current-data.html",
+      "date": "2026-12-16T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "Dengue in the United States: Current Year Data (2026) Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "1 CENTERS FOR DISEASE CONTROL AND PREVENTION - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaWs4b0FVYjBxc1k5YjZscDB1b2lFdlV0V2F2cHFxYjdvSnVsWUxFbVd5b2wzTUFhT3lYemItRzdNVkQtd3dTSTlrTTZIcjlPVTlkaVpnWXFPSzRiYlB6T0x6b2VTWWtna0o2c1d4b2JnaXpody1nV29XQ2Z2ZnVjZlJBSk1RM25RWXctaW0xWEt2SjZBSm93N19iQV9kZw?oc=5",
+      "date": "2026-12-16T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "1 CENTERS FOR DISEASE CONTROL AND PREVENTION Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Dengue in the United States: Historic Data (2010-2025) - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1598,14 +1606,6 @@
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "Call for consultant: Women and health data mapping and visualization World Health Organization (WHO)."
-    },
-    {
-      "title": "Monkeypox Virus Surveillance in Wastewater, North Carolina, USA, October 2023–May 2025 - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zckozV3RPVTlOYVBmal9kMkktbHp0cXBNcUh0WU5nMXdWN2Z5MUVBVHZydm9TOWU5ZzV0VTNTa3RZWDRsaWZvbjBVQkdFQVhOdDVfYVlFQWRINVZwRTNr?oc=5",
-      "date": "2026-12-16T07:20:17Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "Monkeypox Virus Surveillance in Wastewater, North Carolina, USA, October 2023–May 2025 Centers for Disease Control and Prevention | CDC (.gov)."
     }
   ],
   "clinical_trials": [
