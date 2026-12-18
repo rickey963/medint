@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T15:36:25Z",
+  "last_updated": "2026-12-18T15:40:49Z",
   "poland": [
     {
       "title": "Zmiany w domowej wentylacji mechanicznej od stycznia. MZ odpowiada na obawy pacjentów - Alert Medyczny",
@@ -22,7 +22,7 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aVnZZSzdJU29sTTJTekpPMkdjdlNZM05kOXg4dnRjYWY4bE9FSmtaU3lBcnJIU0g4Qm9OeTVIUmdiaS03TXNINEZQVm9zeGpKeUxweWlWTGE2cl9tWG9OWkJZaFAwRW5lSUN3czdrQmtpZHVDVXFDV0VveGQ?oc=5",
       "date": "2026-12-18T14:27:00Z",
       "source": "Polityka Zdrowotna",
-      "confirmed_by": 2,
+      "confirmed_by": 3,
       "summary": "Katarzyna Kęcka odchodzi ze stanowiska wiceminister zdrowia. Rezygnacja po aferze z MBA PolitykaZdrowotna.com."
     },
     {
@@ -452,6 +452,14 @@
       "summary": "Time for a ‘Code ICH’? New Guideline Makes the Case Medscape."
     },
     {
+      "title": "JAMA expresses concern over ‘Havana syndrome’ investigations - STAT",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcDNYeUxmUnI3NmdrcEFyRVNRbDdzRmpsUGdIZjlQb2p3Y1JidC16THBrejZsTks4VjA4ZE8xQUdmTlBxeFZWYWlZMGVfbTl0cURKZGhJbHVtMng1RFVQTkJJeGJZbGRYNEduSUktQTFRSDVwdWxDZ2JzaFhxV3pLSkNqR0NWZ09yWnBpMG83OWRfRUpFZFR4X1VwSm81VlpDUUE5ODZNM2Y?oc=5",
+      "date": "2026-12-18T13:03:36Z",
+      "source": "STAT News",
+      "confirmed_by": 1,
+      "summary": "JAMA expresses concern over ‘Havana syndrome’ investigations STAT."
+    },
+    {
       "title": "Low Psychological Resilience Common in Patients With IBD - Medscape",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdUkzX2NpLW5CV3hidmlZeER4QWxtYzhJTjZ3VXR3ZkFhcFFKR3h0WEdkbXJYSU9UMWtlQmxfM25rR0dhSkxuVTNhSVI1NW9BOUlsMWZnb2tjakhmclgzcG5paHdSUHJqMWhiT3ZZdXZzUkVKRHJZWEhLMlFubDJ4cmhLYlJ1a3hUSjVCcjdaZHNUY3BzNjBMOTUyMExhTS1Hcm9OYU5KRmR1UQ?oc=5",
       "date": "2026-12-18T12:10:43Z",
@@ -794,14 +802,6 @@
       "source": "STAT News",
       "confirmed_by": 1,
       "summary": "CDC backs vaccines in measles fight STAT."
-    },
-    {
-      "title": "Auricular Acupressure for Rosacea - NEJM Clinician",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSWUxTW9SNnB4MTMzeXlZU2JIU1A1aTVrVFVhbnB3dmpXYlVVTnhvazhRZFR5QTgyVjZhVlk2WWlyRTdfV19ZM1dJdFp4MUFEd1ByQXFNdzJGdF9mZ3RCcThURy10U20zb2NVaTYtbW5OQlZHS21BNm5WVDJJd3JBeDJjRmJWd1ZWTFR1WkhXeW56OThvRDFhb2pRV3RELWdKenpVZEg5VQ?oc=5",
-      "date": "2026-12-17T15:12:09Z",
-      "source": "NEJM",
-      "confirmed_by": 1,
-      "summary": "Auricular Acupressure for Rosacea NEJM Clinician."
     }
   ],
   "guidelines": [
@@ -1584,14 +1584,6 @@
       "summary": "Current Outbreaks | Foodborne Outbreaks Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "Dengue in the United States: Current Year Data (2026) - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/dengue/data-research/facts-stats/current-data.html",
-      "date": "2026-12-16T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "Dengue in the United States: Current Year Data (2026) Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
       "title": "About the National Antimicrobial Resistance Monitoring System (NARMS) - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WbS14VFBpTjhNbjYtTGNubHE2NExHcE5NcnZUejE1SnRsa3dGVmhMRHd3NU9LNFFhMzlSdlpxQ3RzMEJhSFFvMGtxVGR6SnlrU2Zvbg?oc=5",
       "date": "2026-12-16T08:00:00Z",
@@ -1606,6 +1598,14 @@
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "Dengue in the United States: Historic Data (2010-2025) Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "Dengue in the United States: Current Year Data (2026) - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/dengue/data-research/facts-stats/current-data.html",
+      "date": "2026-12-16T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "Dengue in the United States: Current Year Data (2026) Centers for Disease Control and Prevention | CDC (.gov)."
     }
   ],
   "clinical_trials": [
