@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T09:16:23Z",
+  "last_updated": "2026-12-19T09:20:55Z",
   "poland": [
     {
       "title": "Zanieczyszczenie powietrza wiąże się z 22% wyższym ryzykiem śmierci z powodu demencji - Alert Medyczny",
@@ -16,6 +16,14 @@
       "source": "Medonet",
       "confirmed_by": 1,
       "summary": "Myślała, że ma guza mózgu. Prawda o mężu była przerażająca Medonet."
+    },
+    {
+      "title": "Nie tylko kaszel i gorączka. Dominujący dziś wariant znanego wirusa daje też inne objawy - Rynek Zdrowia",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOREVRVHNoYzM1OFJ2em1tOVZGWl9FY25XNUszNWxuQ3ktU09DejB6aGc0TFRUUF9LQ2JvRjEtQU1kMlVjd3JkYldFRC11RW5IQ25NZjVSN2J6cGU0VWk3eTdFcGJyN1hubjlqMXEzd2FGc0JNbURYeld1NkdsSk9sRW15UE5sTmVqemstOTBqRTNRWm9NdzlNdW83TlIxaEg3VU1qQXF1OUM4U0lUcm9mZzdGVjM0amRLOUctck9OVUp0MDFmc0xaSUpnRUxPd2tyWTZVOUM4X1hxSk9KTDVR?oc=5",
+      "date": "2026-12-19T07:47:00Z",
+      "source": "Rynek Zdrowia",
+      "confirmed_by": 1,
+      "summary": "Nie tylko kaszel i gorączka. Dominujący dziś wariant znanego wirusa daje też inne objawy Rynek Zdrowia."
     },
     {
       "title": "Borówki poprawiają ukrwienie mózgu. Naukowcy zbadali efekt jednej filiżanki dziennie - Alert Medyczny",
@@ -392,14 +400,6 @@
       "source": "Medonet",
       "confirmed_by": 1,
       "summary": "Tak nami manipulują. Były telemarketer zdradza metody Medonet."
-    },
-    {
-      "title": "Cyberatak na firmę obsługującą szpitale. Grupa Impel ostrzega klientów - Alert Medyczny",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZmZZUXRteFBUUVpLUDEtMXJLSEFpdVBQUDVPa09GY3dUQmVGbGNrQnZMT2VOODVBWGpTNTFMQl85bmtjMkozS3VZZWx3eWo2ZHRjUWdYUy1wN0RLc3VEeVZPNmIwYmU2c0phMW1KRGlnY25tRG9NNHI4aElQUHBEaHcyRnByWlNlVHBFOFVNM0hybWF4RHlyTW4wdw?oc=5",
-      "date": "2026-12-18T13:30:19Z",
-      "source": "alertmedyczny.pl",
-      "confirmed_by": 1,
-      "summary": "Cyberatak na firmę obsługującą szpitale. Grupa Impel ostrzega klientów Alert Medyczny."
     }
   ],
   "world": [
@@ -1050,7 +1050,7 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15UzV5U0lTT045d1NoMDd1MnRjR1FZaVMwVEQzUG5FdTJ3eU12TEtDeDJ0N1d5dy1PV0JNRnhzT2tud3Nvd0s0NW5wQk42MzQ0c3o0LXFGXzhVZ2dYMDhodA?oc=5",
       "date": "2026-12-17T19:30:01Z",
       "source": "CDC (rekomendacje)",
-      "confirmed_by": 4,
+      "confirmed_by": 1,
       "summary": "Hepatitis C Outbreak Linked to Infected Health Care ... Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
@@ -1076,6 +1076,14 @@
       "source": "Wytyczne AHA/ACC",
       "confirmed_by": 1,
       "summary": "New stroke guidelines urge faster hospital response for intracerebral hemorrhage News-Medical."
+    },
+    {
+      "title": "Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - Webull",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCaGZzSmZTLVZockFrM3hpR1lVa2FtQXl4NlZnUGZjV3c3ejFyd0hsQ0tDSkhmbzBkOENxN3lvaXFpWUh4TU8xY0UtZlgyWHJ3T2xCTF8xdVA?oc=5",
+      "date": "2026-12-17T16:49:33Z",
+      "source": "Wytyczne kliniczne",
+      "confirmed_by": 1,
+      "summary": "Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome Webull."
     },
     {
       "title": "An adapted American College of Cardiology and American Heart Association guideline for preoperative echocardiogram identifies trauma patients at highest risk of perioperative cardiac events after urgent orthopedic and spine surgery | Newswise - Newswise",
@@ -1196,14 +1204,6 @@
       "source": "NICE",
       "confirmed_by": 1,
       "summary": "Information for the public | Decitabine–cedazuridine with venetoclax for untreated acute myeloid leukaemia when standard induction chemotherapy is unsuitable | Guidance NICE website."
-    },
-    {
-      "title": "AI could help NHS pathologists detect more prostate cancers - NICE website",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbmZWakJISERzSFJzU3NzWTU4Q0pZNWg4MFdvMkEwNXFCQ0VDeUI5Uk5wN1dlT09oX2pWRVRjamZqbVpIWXlpYjNoMHJxT3dIWTRuT3JfMjZNb3Azd1NoVmVFb0p4blBBMEs5ZFJLY0RmNkVmYWlReURhZXhTTk5IU0xPV2pBYlI3WDZBUHRsUVFxdmM1eThaWVlod3ZVZw?oc=5",
-      "date": "2026-12-17T00:00:00Z",
-      "source": "NICE",
-      "confirmed_by": 1,
-      "summary": "AI could help NHS pathologists detect more prostate cancers NICE website."
     }
   ],
   "epidemiology": [
@@ -1835,6 +1835,14 @@
     },
     {
       "title": "Study Details | NCT08003775 | Organ-Specific Biological Ageing Clock in Obesity - ClinicalTrials.gov",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QQ29tcEQ3LUVBX2t0QWMyUlQ2YWxaM2FFUW81SW9LV1dvMnRfSE9tdHBGOUlSR3VYYk83b3NTM0xnOWhzS0c0VjAxWlVBUTQ2NnBRVkp4QQ?oc=5",
+      "date": "2026-12-18T14:01:06Z",
+      "source": "ClinicalTrials.gov",
+      "confirmed_by": 1,
+      "summary": "Study Details | NCT08003775 | Organ-Specific Biological Ageing Clock in Obesity ClinicalTrials.gov."
+    },
+    {
+      "title": "Study Details | NCT08003775 | Organ-Specific Biological Ageing Clock in Obesity - ClinicalTrials.gov",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tYWtBYUJrbVNEODRkTDhBdkJ5OUlUeWtjN1p0QU1BdVZjQlFnS1k3UXlHSDVNTzYwRDRxYTl6MXJFLXpMZnlxYXJoNVpDUXJ3TEY1Zmd0WThhVEZjOGpxLURfREJFWHVtNkNFcFhqMW9qdnFDNENR?oc=5",
       "date": "2026-12-18T14:01:06Z",
       "source": "ClinicalTrials.gov",
@@ -2000,14 +2008,6 @@
       "source": "ClinicalTrials.gov",
       "confirmed_by": 1,
       "summary": "Study Details | NCT08000239 | AMT-130 in Huntington's Disease ClinicalTrials.gov."
-    },
-    {
-      "title": "Can Sponsors Really Trace How AI Influences Clinical Decisions? - Applied Clinical Trials Online",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa2R5d0hEMVQtSnBTcXlTWm9mdHlGa3duM3J6bjVBemY2aXo4YzBnMnJSd3lmTExfN2ZQS3ZSY1JIZGxOTUxJTFFMVW5Jb0VuVGQ1dFQzRGE0V1ZrNnNxb0lFQXBEa2lRUlBvOGdBWWd6M1B4UVJMQ0VWcEs1dUdLeE1TcmRpcWFpODY4QkQwN1lJaHY4Q0YxcFNxR0tOUy0xQkJTclprOVF5a0dwalJDZg?oc=5",
-      "date": "2026-12-17T18:37:52Z",
-      "source": "Applied Clinical Trials",
-      "confirmed_by": 1,
-      "summary": "Can Sponsors Really Trace How AI Influences Clinical Decisions? Applied Clinical Trials Online."
     }
   ],
   "pharma_market": [
