@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T14:30:33Z",
+  "last_updated": "2026-12-20T14:34:38Z",
   "poland": [
     {
       "title": "Terapia genowa poprawia wzrok nawet 100-krotnie. Efekt utrzymuje się już trzy lata - PolitykaZdrowotna.com",
@@ -32,6 +32,14 @@
       "source": "Medonet",
       "confirmed_by": 1,
       "summary": "Dlaczego pokolenie Z boi się spotkań świątecznych? Odpowiedź nie jest taka oczywista Medonet."
+    },
+    {
+      "title": "VR pomaga dzieciom pokonać strach przed igłami. Naukowcy sprawdzili nową metodę - PolitykaZdrowotna.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fSUY4LVg2VDhTVGoycWdtRndzRjhnN09hM2V4a3hSWDl0QWZfUUhNVU5WWlZ2dDY5MGVkRGswd1NoZC14MGRVQ25ScUdVaUdJSTk0R2l1YzVDOW12NDQ3cmZCbV9hSERpX2dwVG9QVllQaU9rMWFv?oc=5",
+      "date": "2026-12-20T11:30:00Z",
+      "source": "Polityka Zdrowotna",
+      "confirmed_by": 1,
+      "summary": "VR pomaga dzieciom pokonać strach przed igłami. Naukowcy sprawdzili nową metodę PolitykaZdrowotna.com."
     },
     {
       "title": "Zamówienia publiczne - Narodowy Fundusz Zdrowia (NFZ)",
@@ -392,14 +400,6 @@
       "source": "Medycyna Praktyczna",
       "confirmed_by": 1,
       "summary": "Stomatolog skazany za wyłudzenie refundacji - Z kraju - Kurier Medycyna Praktyczna."
-    },
-    {
-      "title": "54 dni czekania na specjalistę - Z kraju - Kurier - Medycyna Praktyczna",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5dVFmaFBVMzVYU2x0dW9BMTJTTGM3eGI4TEJMdW8wdndtbHY3V0pOaVNKeFdmR1lDOTBaZ1RvMnVCWEJudmdrNG1fV19qNG1ZNkRxc0tYSU84amNwRFE4NVFCVG9KMXJYM3JZUXpXbw?oc=5",
-      "date": "2026-12-19T15:36:15Z",
-      "source": "Medycyna Praktyczna",
-      "confirmed_by": 1,
-      "summary": "54 dni czekania na specjalistę - Z kraju - Kurier Medycyna Praktyczna."
     }
   ],
   "world": [
@@ -1122,7 +1122,7 @@
       "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
       "date": "2026-12-18T08:00:00Z",
       "source": "CDC (rekomendacje)",
-      "confirmed_by": 5,
+      "confirmed_by": 1,
       "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
@@ -1440,6 +1440,14 @@
       "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
+      "title": "Sinus Infection Basics - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IOFV4STZqT2hTN1VvZVIwUDBKcVFEOXp4ZFNJdDN5NTNiS21tNXd2SmRubzNiWFhpQlppejJIXzdydTJ5a2lTX2ZPb2czbjNaM1VxQm83Mkdad0RXT3JCaFlR?oc=5",
+      "date": "2026-12-18T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "Sinus Infection Basics Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
       "title": "Foodborne Disease Outbreak Surveillance System - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kdlBKX0xOcVZHTDM4Y2VZQ3U1WkU5czFySGVGZDFudVg0OXdscFdFNGpFUlpKcWlaWHdVOHVVb1Mza1BQUm8tQmlMeEROd1c5SHlN?oc=5",
       "date": "2026-12-18T08:00:00Z",
@@ -1512,20 +1520,20 @@
       "summary": "Illness Levels Over Time | Respiratory Illnesses Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "Wastewater Data for Measles - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aVEdMVUZYNDM1b09vUHZmZktrLXoweWRLVTVSN0NyYlEtN0dwaXRkQ3h5Z3Q0SWx1T3dUUGZSd3pRNjc4R3NGRDd1azV3cWFfUGhhbk8zaFR1dTRkZTJfN0xUQWlqSTBYbTBMWA?oc=5",
-      "date": "2026-12-18T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "Wastewater Data for Measles Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
       "title": "New WHO guidance to support integrated prevention and control of respiratory viruses - World Health Organization (WHO)",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYlg4YVUzeWlJQlM2VlZWTTdWS2V5NC1WQW9LUVRxbDI3WTVnM0Fadm9HRk9ZaTJuVFJ1U3B2cjRLTFRpVldLNlZDOVpDcnRKTzBoRnF1SnZhYXAtaThFMHpVdjJzcDRHNmlIcEhhc0VuLTZrR05qamRhT0ZRb0RwQVFtcE9makZiT01DeDJxSFItbFVCbldUMzdETV85Y3BndUpabm1VT1NpWGNCZTZEd1kwMEkyM1JTZi1wUUlWa05kanRteTRQTi05WFBlYWtNbmg4?oc=5",
       "date": "2026-12-18T08:00:00Z",
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "New WHO guidance to support integrated prevention and control of respiratory viruses World Health Organization (WHO)."
+    },
+    {
+      "title": "Wastewater Data for Measles - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aVEdMVUZYNDM1b09vUHZmZktrLXoweWRLVTVSN0NyYlEtN0dwaXRkQ3h5Z3Q0SWx1T3dUUGZSd3pRNjc4R3NGRDd1azV3cWFfUGhhbk8zaFR1dTRkZTJfN0xUQWlqSTBYbTBMWA?oc=5",
+      "date": "2026-12-18T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "Wastewater Data for Measles Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Respiratory Illnesses Data Channel - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1550,14 +1558,6 @@
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "Forecasts of Flu Emergency Department Visit Percentages | FluSight Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
-      "title": "Sinus Infection Basics - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IOFV4STZqT2hTN1VvZVIwUDBKcVFEOXp4ZFNJdDN5NTNiS21tNXd2SmRubzNiWFhpQlppejJIXzdydTJ5a2lTX2ZPb2czbjNaM1VxQm83Mkdad0RXT3JCaFlR?oc=5",
-      "date": "2026-12-18T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "Sinus Infection Basics Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Wastewater Data for Avian Influenza A(H5) - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -2220,14 +2220,6 @@
       "summary": "\"1238\" Pill Images Drugs.com."
     },
     {
-      "title": "'Wegovy Plus'? Novo could lean on branding as its GLP-1/amylin obesity drug faces commercial headwinds - Endpoints News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVnZ2SmVNdk1qelplWFVxbTZfa2JmTklZSnJVWF9lV1R6SzhtaWU1cWx2akk5dDFEeDlDWVh3V1RFclkyVHhsWWpBMGpYZXZ1WmpnR1V3VUpSSktWMXpPeEY1Q0VWYkM5TlVVb3pHWDBBRmRBanZFZVNfQTFXR2l6MWNHYjZ4TFVRdHpEaw?oc=5",
-      "date": "2026-12-19T11:01:46Z",
-      "source": "Endpoints News",
-      "confirmed_by": 1,
-      "summary": "'Wegovy Plus'? Novo could lean on branding as its GLP-1/amylin obesity drug faces commercial headwinds Endpoints News."
-    },
-    {
       "title": "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more - Endpoints News",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdnlWcEdncm9xWUVhd3BhOHZEdEg0bm8zOEFlQWVXLVBoX25Eb3BtLXoyT0o2ZTJtRXAtMHc1OUVsdnJ0THhDeDVYVjl5d1prRDA1RkttQkFvNTlNUGJGMUN0dnB4eG9vRHJodGZNUnowamJ5WW9SZElteE4yelhtbndjd21id3hBWFZ6OHYzTDRPQWdhT3dqOE1Ed3d3ZVFxakE?oc=5",
       "date": "2026-12-19T11:00:00Z",
@@ -2410,6 +2402,14 @@
       "source": "FDA Drug News",
       "confirmed_by": 1,
       "summary": "Nonprescription (Over-the-Counter) Drugs | Consumer Information U.S. Food and Drug Administration (.gov)."
+    },
+    {
+      "title": "Praxis stopped a trial early for efficacy. The FDA says the call was ripe for bias - Endpoints News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd19yeVExMzBVdDZwWDdNaFczOTZWZlhmOWpBTjBKWTJNMUROTS1FU2J2YW9QSlBfb21WWEtMb2NwTEFvMHNMVHpzVVhrU0VtN0ZQMnotamR3SUQxVlpyY05MaTEyRnllY3pGZXNJQjh4amN0SXhlOU9zcjUzZFNZWFNtM1p1b1M0SXkxZENmbmFQbEZ0MXhrUXNEb2hZR3F6UjQ0YVQ1bjY?oc=5",
+      "date": "2026-12-18T18:39:00Z",
+      "source": "Endpoints News",
+      "confirmed_by": 1,
+      "summary": "Praxis stopped a trial early for efficacy. The FDA says the call was ripe for bias Endpoints News."
     }
   ],
   "critical_alerts": [
@@ -2450,7 +2450,7 @@
       "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
       "date": "2026-12-18T08:00:00Z",
       "source": "CDC (rekomendacje)",
-      "confirmed_by": 5,
+      "confirmed_by": 1,
       "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
     }
   ],
