@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-20T10:06:08Z",
+  "last_updated": "2026-12-20T10:10:22Z",
   "poland": [
     {
       "title": "Kwasy omega-3 mogą wspomagać walkę z rakiem. Naukowcy odkryli mechanizm - Alert Medyczny",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQWVNX2ZSRXRjWG51SVRpbktSYmRhTUxEdmxaS1VuQ2dUUWxkN3V3bjZ0QTBzTVM4ZUpIX1d5S0xlejNzWlBGckdNNVJCNEJNN2MxT2N0TktUYmdadmJRUGtNMy1NYnNienplYkNrOVRKcm9tZDJpT1M1b0dZWTNlUzRBOE15TTJ1a0hRZnBrUEs3YzVFTC1ZbXJuS1I?oc=5",
-      "date": "2026-12-20T09:48:24Z",
+      "date": "2026-12-20T09:48:01Z",
       "source": "alertmedyczny.pl",
       "confirmed_by": 1,
       "summary": "Kwasy omega-3 mogą wspomagać walkę z rakiem. Naukowcy odkryli mechanizm Alert Medyczny."
@@ -1094,6 +1094,14 @@
       "summary": "Video | Dr. Dan Jones on HYP26 - 89 HBP heightens other risks www.heart.org."
     },
     {
+      "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+      "date": "2026-12-18T08:00:00Z",
+      "source": "CDC (rekomendacje)",
+      "confirmed_by": 5,
+      "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
       "title": "Echocardiography in pulmonary hypertension from EACVI 2026 on ESC 365 - ESC 365",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyc0VmV3JBTEhCTjR2UThEakZKaGNrazU3NEp5X2Q5YV9zMm5MeGF1Ujd6UnV5OElCZlQtaGhQTDZzeWM1ems4UWRITEI2dW1IaE1Rc2IydjM1ZFdUbjFaLWJXZzdyVUE?oc=5",
       "date": "2026-12-18T07:50:18Z",
@@ -1146,7 +1154,7 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15UzV5U0lTT045d1NoMDd1MnRjR1FZaVMwVEQzUG5FdTJ3eU12TEtDeDJ0N1d5dy1PV0JNRnhzT2tud3Nvd0s0NW5wQk42MzQ0c3o0LXFGXzhVZ2dYMDhodA?oc=5",
       "date": "2026-12-17T19:30:01Z",
       "source": "CDC (rekomendacje)",
-      "confirmed_by": 4,
+      "confirmed_by": 1,
       "summary": "Hepatitis C Outbreak Linked to Infected Health Care ... Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
@@ -1178,7 +1186,7 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kLVZ0TmpjemVMT3dseEQzUXNJYjRPWUtnVVRRQXR2TlJLQUYzRkMwWUg5ejRFdzRYWVh5LTNTTG5LUTU1WXRTOVZGMm0yekNILVBPZEJ6d0FhN3o3MkJuWQ?oc=5",
       "date": "2026-12-17T17:59:26Z",
       "source": "CDC (rekomendacje)",
-      "confirmed_by": 2,
+      "confirmed_by": 1,
       "summary": "Valley Fever Outbreak Among Construction Workers at ... Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
@@ -1196,14 +1204,6 @@
       "source": "Wytyczne AHA/ACC",
       "confirmed_by": 1,
       "summary": "An adapted American College of Cardiology and American Heart Association guideline for preoperative echocardiogram identifies trauma patients at highest risk of perioperative cardiac events after urgent orthopedic and spine surgery | Newswise Newswise."
-    },
-    {
-      "title": "ESMO announces first recipients of ESMO Clinical Trials Funding initiative - European Society For Medical Oncology | ESMO",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdVJ0NXpHVG4teXVtOVpWLUZ0MXlFbktkQXNkX0Ric1VPajFNOVNjREM3ZC1MZUtUQTdMZG10R2MzUms5cnl1ZlRpMWlqa3o3V2g0b1lGR1AwY05nT21qNDlLakF0T0M3WkRLUGZzdjFiTThyaFpBanAxU0tBRldad3UydF9NSlJJY3Nwd285TVA2SWlzQTNZY1dEYWNXeW9BQTJoNFNCbmY0c08yUXBSMkZkSlNXYXFxUmU2dlF3?oc=5",
-      "date": "2026-12-17T16:08:03Z",
-      "source": "ESMO (onkologia)",
-      "confirmed_by": 1,
-      "summary": "ESMO announces first recipients of ESMO Clinical Trials Funding initiative European Society For Medical Oncology | ESMO."
     }
   ],
   "epidemiology": [
@@ -2449,8 +2449,8 @@
       "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
       "date": "2026-12-18T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
+      "source": "CDC (rekomendacje)",
+      "confirmed_by": 5,
       "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
