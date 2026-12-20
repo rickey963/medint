@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T22:24:00Z",
+  "last_updated": "2026-12-20T22:28:02Z",
   "poland": [
     {
       "title": "Pierścienie naczyniowe | Wybrane wrodzone wady serca | Wrodzone wady serca | Pediatria – podręcznik | Premium - Medycyna Praktyczna",
@@ -189,8 +189,8 @@
       "title": "Znaleźliśmy Dla Ciebie - pacjent.gov.pl",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbm1rVUcxc01JMXRQQ3pzMDNhMHBiNHBpQ1p6Y0ZSYkZDRzVfQzFYa1J1d25QMjh2YnlvcGJESy1kWEtQd29peUVOWUJlU19qdHVfcU1tdU1ZeHlEa1ltZ3dDdUdhaEs4WnhuUGxRYVFsUTlmMkdIbnA5a2tocWx4QU13emtKVDZwY243T3h5QlRBcmhoUWR0d2lNaTYxaEtBR2x0Y0lkU3RkRmFKaVBHUWdSV2xnTVZWZ09Vd3RrTE5fVmlPN0ZBOGlCQzFzZnlKdm9Ra0R6RDg0a3VMTkVWaE1QQW9PWlBYRXc?oc=5",
       "date": "2026-12-20T13:11:57Z",
-      "source": "Internetowe Konto Pacjenta",
-      "confirmed_by": 2,
+      "source": "Ministerstwo Zdrowia RP",
+      "confirmed_by": 1,
       "summary": "Znaleźliśmy Dla Ciebie pacjent.gov.pl."
     },
     {
@@ -1560,14 +1560,6 @@
       "summary": "Measles Cases and Outbreaks Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "About Vibrio Infection - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKWVE2TlJZRWJieGN1T0lwLXY5dmlxejRTVFJCV3Q0c19iQjd5WFlILWpQdVZNWTljTXNmVV83THFrMFJVMWsxd09mcmVTT3JnYnZ3b3ln?oc=5",
-      "date": "2026-12-18T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "About Vibrio Infection Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
       "title": "Illness Levels Over Time | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://www.cdc.gov/respiratory-viruses/data/activity-levels.html",
       "date": "2026-12-18T08:00:00Z",
@@ -1576,20 +1568,28 @@
       "summary": "Illness Levels Over Time | Respiratory Illnesses Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "Wastewater Data for Measles - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aVEdMVUZYNDM1b09vUHZmZktrLXoweWRLVTVSN0NyYlEtN0dwaXRkQ3h5Z3Q0SWx1T3dUUGZSd3pRNjc4R3NGRDd1azV3cWFfUGhhbk8zaFR1dTRkZTJfN0xUQWlqSTBYbTBMWA?oc=5",
-      "date": "2026-12-18T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "Wastewater Data for Measles Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
       "title": "Respiratory Illnesses Data Channel - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://www.cdc.gov/respiratory-viruses/data/index.html",
       "date": "2026-12-18T08:00:00Z",
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "Respiratory Illnesses Data Channel Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "About Vibrio Infection - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKWVE2TlJZRWJieGN1T0lwLXY5dmlxejRTVFJCV3Q0c19iQjd5WFlILWpQdVZNWTljTXNmVV83THFrMFJVMWsxd09mcmVTT3JnYnZ3b3ln?oc=5",
+      "date": "2026-12-18T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "About Vibrio Infection Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "Wastewater Data for Measles - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aVEdMVUZYNDM1b09vUHZmZktrLXoweWRLVTVSN0NyYlEtN0dwaXRkQ3h5Z3Q0SWx1T3dUUGZSd3pRNjc4R3NGRDd1azV3cWFfUGhhbk8zaFR1dTRkZTJfN0xUQWlqSTBYbTBMWA?oc=5",
+      "date": "2026-12-18T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "Wastewater Data for Measles Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Multiplex PCR to Detect High-Consequence Pathogens in Hospitalized Patients with Acute Febrile Illness, Uganda, 2019–2023 - Centers for Disease Control and Prevention | CDC (.gov)",
