@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T10:18:43Z",
+  "last_updated": "2026-12-20T10:22:37Z",
   "poland": [
     {
       "title": "Kwasy omega-3 mogą wspomagać walkę z rakiem. Naukowcy odkryli mechanizm - Alert Medyczny",
@@ -8,6 +8,14 @@
       "source": "alertmedyczny.pl",
       "confirmed_by": 1,
       "summary": "Kwasy omega-3 mogą wspomagać walkę z rakiem. Naukowcy odkryli mechanizm Alert Medyczny."
+    },
+    {
+      "title": "Przełom w leczeniu wrodzonej ślepoty? Po trzech latach efekty wciąż zaskakują - Medonet",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYm5TR01TT050WV96UjgyUUNpTVlGNUVGU2FVY3RHSFZNbGV0Qm9XRHZHWjB1dVVnOWhYVXRmWDZITnJvUlp1X2pVNW5PLUZESU1ocTB2RjcyR09Wd2hEaktndGhUcnl3YXFlQklvbm94M3lLeHE1cU1SWGw5aUdLZkkweGxCOVJEZ1BXX2FKWmpVWTBpdEdUUDhsT3Fpc05IVEdJU2VsblFlX29MaHJMVmM2Z0EwenRiU1h3b2lPX3RrbzFsLVBUVUN2SXVaWWFTTEwzZQ?oc=5",
+      "date": "2026-12-20T09:32:00Z",
+      "source": "Medonet",
+      "confirmed_by": 1,
+      "summary": "Przełom w leczeniu wrodzonej ślepoty? Po trzech latach efekty wciąż zaskakują Medonet."
     },
     {
       "title": "Stan zapalny może przyspieszać chorobę Alzheimera. Związek z zielonej herbaty daje obiecujące wyniki - Alert Medyczny",
@@ -392,14 +400,6 @@
       "source": "Medonet",
       "confirmed_by": 1,
       "summary": "Święta z toksycznym rodzicem. Psychoterapeuci radzą, jak to przetrwać. \"Złość może być silna\" Medonet."
-    },
-    {
-      "title": "Dane podmiotu - Centralny Wykaz Świadczeniodawców - Narodowy Fundusz Zdrowia (NFZ)",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qSjczZzRiLUt3emhBbnV3cWRyVm80OHdTMWtpc3RZd0F2TE5rSy0tM1Z5ZjN6MUxDekJPMy1ydDJIbXRoNm9sNHBHOUdobTlNVUVySjY2TTBtdGU3S3lwQm9IYWxXclpVX2h1NXp0YlRKdw?oc=5",
-      "date": "2026-12-19T10:03:45Z",
-      "source": "Narodowy Fundusz Zdrowia",
-      "confirmed_by": 1,
-      "summary": "Dane podmiotu - Centralny Wykaz Świadczeniodawców Narodowy Fundusz Zdrowia (NFZ)."
     }
   ],
   "world": [
@@ -1440,6 +1440,14 @@
       "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
+      "title": "Current Epidemic Trends (Based on Rt) | CFA: Modeling and Forecasting - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/cfa-modeling-and-forecasting/rt-estimates/index.html",
+      "date": "2026-12-18T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "Current Epidemic Trends (Based on Rt) | CFA: Modeling and Forecasting Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
       "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://www.cdc.gov/measles/data-research/index.html",
       "date": "2026-12-18T08:00:00Z",
@@ -1598,14 +1606,6 @@
       "source": "ECDC",
       "confirmed_by": 1,
       "summary": "Ebola disease outbreak caused by Bundibugyo virus – Multi-country – 2026 European Centre for Disease Prevention and Control (ECDC)."
-    },
-    {
-      "title": "WHO Director-General returns to the Democratic Republic of the Congo to stress need for peace to support the fight against Ebola - World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORDc3NkxIRzBMZjNTSzBsVHZHWnpULWlZclIzbTdPMjM0NWlKdmZudjVMdnBHTUtNSUl1c1Ayand2SDZqQkY3a2Z6aUxXOGxHMDlGMTlDWTJRWTBpNlpia3pHbzR1YTNvWkV1QkVFVXJpeDFaOWtuWTA4bXVyTno5cGhUamZTNFRHZUlBVkYxNW52WmY5ajZBc2x0MksyRHE4TmNwVzRrTHBuSVU5VVluMm9KZGNPamgwMmZPb19XNnpON0EtYWo2SlNfNEFvT01hNDFLX1owdlFvbGNlZVdpMUJGYzVnQWd6Y3BDUGZOYVhFcEc2TVdwcWNEQ0Y1dw?oc=5",
-      "date": "2026-12-17T19:35:44Z",
-      "source": "WHO Disease Outbreak News",
-      "confirmed_by": 1,
-      "summary": "WHO Director-General returns to the Democratic Republic of the Congo to stress need for peace to support the fight against Ebola World Health Organization (WHO)."
     }
   ],
   "clinical_trials": [
@@ -1704,14 +1704,6 @@
       "source": "ClinicalTrials.gov",
       "confirmed_by": 1,
       "summary": "Study Details | NCT08002501 | Subacromial Pain Syndrome Multidimensional Assessment Protocol ClinicalTrials.gov."
-    },
-    {
-      "title": "Study Details | NCT08003541 | Recurrent Breast Cancer and Repeated Breast-Conserving Therapy - ClinicalTrials.gov",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51UXpPc0VIVDIzV3l4U2ZzTldiYW4yUWJ4NXA4MGJnYmtXNXU2V0NFd3NSamVncmFrQTRMY01BSm9Oby1rcW5iR0Ewd2k0TWNYSzExV1FjWQ?oc=5",
-      "date": "2026-12-18T19:42:16Z",
-      "source": "ClinicalTrials.gov",
-      "confirmed_by": 1,
-      "summary": "Study Details | NCT08003541 | Recurrent Breast Cancer and Repeated Breast-Conserving Therapy ClinicalTrials.gov."
     },
     {
       "title": "Study Details | NCT08003437 | Using of Transforaminal Endoscopy in Lumbar Disc Prolapse - ClinicalTrials.gov",
@@ -1856,6 +1848,14 @@
       "source": "ClinicalTrials.gov",
       "confirmed_by": 1,
       "summary": "Study Details | NCT08001916 | Effects of Pre-Sleep Zumba on Fatigue, Stress, and Sleep Quality ClinicalTrials.gov."
+    },
+    {
+      "title": "Study Details | NCT08003541 | Recurrent Breast Cancer and Repeated Breast-Conserving Therapy - ClinicalTrials.gov",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51UXpPc0VIVDIzV3l4U2ZzTldiYW4yUWJ4NXA4MGJnYmtXNXU2V0NFd3NSamVncmFrQTRMY01BSm9Oby1rcW5iR0Ewd2k0TWNYSzExV1FjWQ?oc=5",
+      "date": "2026-12-18T15:19:24Z",
+      "source": "ClinicalTrials.gov",
+      "confirmed_by": 1,
+      "summary": "Study Details | NCT08003541 | Recurrent Breast Cancer and Repeated Breast-Conserving Therapy ClinicalTrials.gov."
     },
     {
       "title": "Study Details | NCT08003138 | Stroke and Artificial Intelligence (SORT) Screening Study - ClinicalTrials.gov",
@@ -2460,14 +2460,6 @@
       "source": "ECDC",
       "confirmed_by": 1,
       "summary": "Ebola disease outbreak caused by Bundibugyo virus – Multi-country – 2026 European Centre for Disease Prevention and Control (ECDC)."
-    },
-    {
-      "title": "WHO Director-General returns to the Democratic Republic of the Congo to stress need for peace to support the fight against Ebola - World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORDc3NkxIRzBMZjNTSzBsVHZHWnpULWlZclIzbTdPMjM0NWlKdmZudjVMdnBHTUtNSUl1c1Ayand2SDZqQkY3a2Z6aUxXOGxHMDlGMTlDWTJRWTBpNlpia3pHbzR1YTNvWkV1QkVFVXJpeDFaOWtuWTA4bXVyTno5cGhUamZTNFRHZUlBVkYxNW52WmY5ajZBc2x0MksyRHE4TmNwVzRrTHBuSVU5VVluMm9KZGNPamgwMmZPb19XNnpON0EtYWo2SlNfNEFvT01hNDFLX1owdlFvbGNlZVdpMUJGYzVnQWd6Y3BDUGZOYVhFcEc2TVdwcWNEQ0Y1dw?oc=5",
-      "date": "2026-12-17T19:35:44Z",
-      "source": "WHO Disease Outbreak News",
-      "confirmed_by": 1,
-      "summary": "WHO Director-General returns to the Democratic Republic of the Congo to stress need for peace to support the fight against Ebola World Health Organization (WHO)."
     }
   ],
   "daily_top5": [
