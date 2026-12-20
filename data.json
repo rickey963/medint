@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T17:40:08Z",
+  "last_updated": "2026-12-20T17:44:06Z",
   "poland": [
     {
       "title": "Przez 40 lat ufała mężowi. Nie miała pojęcia, co wypisuje o niej do jej brata - Medonet",
@@ -8,6 +8,14 @@
       "source": "Medonet",
       "confirmed_by": 1,
       "summary": "Przez 40 lat ufała mężowi. Nie miała pojęcia, co wypisuje o niej do jej brata Medonet."
+    },
+    {
+      "title": "Święta z toksycznymi bliskimi. Zastosuj te triki, żeby zachować spokój - Medonet",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWGpjWjkyWjMzWDVjWkcxNnN2OVM5Uk0teHJ5MXVJMzZabEZaMFBSRzBJUHFKMkg5aldkTThvYkVsQ3pRaTM4aVN4Z3V2QS15azJOeGV2MzA2ekxXMWJVSEFUei1IeDRBdC1HV0NuX0c1dEI0b3RYdXNCUkJhSVhFSzkzTTB0RnVTS09SZkhkX00yUnhDX0lORjJkWjkxTW02c2s5REpQQzF2d0N3bE83bUNxU0Rua3huZkE?oc=5",
+      "date": "2026-12-20T16:02:00Z",
+      "source": "Medonet",
+      "confirmed_by": 1,
+      "summary": "Święta z toksycznymi bliskimi. Zastosuj te triki, żeby zachować spokój Medonet."
     },
     {
       "title": "Gdyby nie test, nie wiedziałby, że ma grypę. \"Pacjent zaraża wkoło, choć czuje się zdrowy\" - Medonet",
@@ -168,6 +176,14 @@
       "source": "Medonet",
       "confirmed_by": 1,
       "summary": "Przełom w leczeniu wrodzonej ślepoty? Po trzech latach efekty wciąż zaskakują Medonet."
+    },
+    {
+      "title": "Metale ciężkie zwiększają oporność bakterii na antybiotyki. Niepokojące wyniki badań z Ukrainy - PolitykaZdrowotna.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SMEkzbE5VOHZENzZKYzMtU3RKcFVoV2Y4NmxESmVHN0tMSGVMMzR2ODlXTlVaTkZvTWhXV0k2Rk9CcTJ1QnA1bndSYUlHMnpZT0d2QTI0S2poYkxVR0tMV2hib1IyUHQ5SUZNUGk0REp6bk9oR1pST0FaUQ?oc=5",
+      "date": "2026-12-20T09:30:00Z",
+      "source": "Polityka Zdrowotna",
+      "confirmed_by": 1,
+      "summary": "Metale ciężkie zwiększają oporność bakterii na antybiotyki. Niepokojące wyniki badań z Ukrainy PolitykaZdrowotna.com."
     },
     {
       "title": "Dane podmiotu - Centralny Wykaz Świadczeniodawców - Narodowy Fundusz Zdrowia (NFZ)",
@@ -384,22 +400,6 @@
       "source": "Ministerstwo Zdrowia RP",
       "confirmed_by": 1,
       "summary": "Komisje senackie Senat."
-    },
-    {
-      "title": "Szpital z powołania - Termedia",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84N1NPRW5CLVhOUktmUUhVeU4yV1hOLTNoUHJGaDlBbzFOVjZQTDd4NWcyUmZicDQ0ZzBJeDZfWldLOWhoUENTQTFOYUJmOS1waDlFTnZOU3dUd00zOTFzUlRVOEg4cE5o?oc=5",
-      "date": "2026-12-19T19:40:16Z",
-      "source": "Termedia",
-      "confirmed_by": 1,
-      "summary": "Szpital z powołania Termedia."
-    },
-    {
-      "title": "Dane świadczeniodawcy - Narodowy Fundusz Zdrowia (NFZ)",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5GMjJqTUgzUExRWnMxM1ZzT3FiT3V5SEhtLTR6Wjc4bE5IbFVJZHhCY0VvZU1hbzQydDlJbGo3U0p4a2NZSktLTVcyb1daZzJtcGJDcmZzRUJFRHBmSnJqZkg1TjVSSG1EdUprcEtQYk83dw?oc=5",
-      "date": "2026-12-19T19:20:44Z",
-      "source": "Narodowy Fundusz Zdrowia",
-      "confirmed_by": 1,
-      "summary": "Dane świadczeniodawcy Narodowy Fundusz Zdrowia (NFZ)."
     }
   ],
   "world": [
@@ -1130,7 +1130,7 @@
       "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
       "date": "2026-12-18T08:00:00Z",
       "source": "CDC (rekomendacje)",
-      "confirmed_by": 1,
+      "confirmed_by": 5,
       "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
@@ -1528,20 +1528,20 @@
       "summary": "About Vibrio Infection Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "Illness Levels Over Time | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/respiratory-viruses/data/activity-levels.html",
-      "date": "2026-12-18T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "Illness Levels Over Time | Respiratory Illnesses Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
       "title": "New WHO guidance to support integrated prevention and control of respiratory viruses - World Health Organization (WHO)",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYlg4YVUzeWlJQlM2VlZWTTdWS2V5NC1WQW9LUVRxbDI3WTVnM0Fadm9HRk9ZaTJuVFJ1U3B2cjRLTFRpVldLNlZDOVpDcnRKTzBoRnF1SnZhYXAtaThFMHpVdjJzcDRHNmlIcEhhc0VuLTZrR05qamRhT0ZRb0RwQVFtcE9makZiT01DeDJxSFItbFVCbldUMzdETV85Y3BndUpabm1VT1NpWGNCZTZEd1kwMEkyM1JTZi1wUUlWa05kanRteTRQTi05WFBlYWtNbmg4?oc=5",
       "date": "2026-12-18T08:00:00Z",
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "New WHO guidance to support integrated prevention and control of respiratory viruses World Health Organization (WHO)."
+    },
+    {
+      "title": "Illness Levels Over Time | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/respiratory-viruses/data/activity-levels.html",
+      "date": "2026-12-18T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "Illness Levels Over Time | Respiratory Illnesses Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Wastewater Data for Measles - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -2450,7 +2450,7 @@
       "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
       "date": "2026-12-18T08:00:00Z",
       "source": "CDC (rekomendacje)",
-      "confirmed_by": 1,
+      "confirmed_by": 5,
       "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
     }
   ],
