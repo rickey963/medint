@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T14:46:53Z",
+  "last_updated": "2026-12-20T14:50:55Z",
   "poland": [
     {
       "title": "Terapia genowa poprawia wzrok nawet 100-krotnie. Efekt utrzymuje się już trzy lata - PolitykaZdrowotna.com",
@@ -1130,7 +1130,7 @@
       "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
       "date": "2026-12-18T08:00:00Z",
       "source": "CDC (rekomendacje)",
-      "confirmed_by": 1,
+      "confirmed_by": 5,
       "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
@@ -1440,6 +1440,14 @@
       "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
+      "title": "Sinus Infection Basics - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IOFV4STZqT2hTN1VvZVIwUDBKcVFEOXp4ZFNJdDN5NTNiS21tNXd2SmRubzNiWFhpQlppejJIXzdydTJ5a2lTX2ZPb2czbjNaM1VxQm83Mkdad0RXT3JCaFlR?oc=5",
+      "date": "2026-12-18T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "Sinus Infection Basics Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
       "title": "Foodborne Disease Outbreak Surveillance System - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kdlBKX0xOcVZHTDM4Y2VZQ3U1WkU5czFySGVGZDFudVg0OXdscFdFNGpFUlpKcWlaWHdVOHVVb1Mza1BQUm8tQmlMeEROd1c5SHlN?oc=5",
       "date": "2026-12-18T08:00:00Z",
@@ -1470,14 +1478,6 @@
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "About Listeria Infection Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
-      "title": "COVID-19 Ensemble Forecasts - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/cfa-modeling-and-forecasting/covid19-data-vis/index.html",
-      "date": "2026-12-18T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "COVID-19 Ensemble Forecasts Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "How Listeria Spread: Deli Foods and Prepared Meats - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1544,12 +1544,12 @@
       "summary": "Multiplex PCR to Detect High-Consequence Pathogens in Hospitalized Patients with Acute Febrile Illness, Uganda, 2019–2023 Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "Sinus Infection Basics - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IOFV4STZqT2hTN1VvZVIwUDBKcVFEOXp4ZFNJdDN5NTNiS21tNXd2SmRubzNiWFhpQlppejJIXzdydTJ5a2lTX2ZPb2czbjNaM1VxQm83Mkdad0RXT3JCaFlR?oc=5",
+      "title": "COVID-19 Ensemble Forecasts - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/cfa-modeling-and-forecasting/covid19-data-vis/index.html",
       "date": "2026-12-18T08:00:00Z",
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
-      "summary": "Sinus Infection Basics Centers for Disease Control and Prevention | CDC (.gov)."
+      "summary": "COVID-19 Ensemble Forecasts Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Forecasts of Flu Emergency Department Visit Percentages | FluSight - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -2450,7 +2450,7 @@
       "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
       "date": "2026-12-18T08:00:00Z",
       "source": "CDC (rekomendacje)",
-      "confirmed_by": 1,
+      "confirmed_by": 5,
       "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
     }
   ],
