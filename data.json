@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T14:17:51Z",
+  "last_updated": "2026-12-21T14:21:45Z",
   "poland": [
     {
       "title": "Ważny wyrok NSA ws. amantadyny - Medycyna Praktyczna",
@@ -192,6 +192,14 @@
       "source": "Medycyna Praktyczna",
       "confirmed_by": 1,
       "summary": "Szpitale z większymi długami w ZUS niż kopalnie Ochrona zdrowia - mp.pl."
+    },
+    {
+      "title": "Recepta na tlen - Termedia",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzYVhhWmNTNU92YTI2WkVOSi1pLXYtOUNtVktBUlVKNVhyVXBwZ3I3QTJIYmszSTRaanExdnh0R3M4RDNOM1RwQlNBWjRPMXFQTVk4ME0wTVVNMHhrOUR5TEUzOA?oc=5",
+      "date": "2026-12-21T11:25:00Z",
+      "source": "Termedia",
+      "confirmed_by": 1,
+      "summary": "Recepta na tlen Termedia."
     },
     {
       "title": "Wydarzenie towarzyszące Top Medical Trends 2027 - Termedia",
@@ -392,14 +400,6 @@
       "source": "Medycyna po Dyplomie",
       "confirmed_by": 1,
       "summary": "Maść cynkowa (Zinc) — maść — Baza leków Podyplomie.pl."
-    },
-    {
-      "title": "Fikcyjne zlecenia na wyroby medyczne. Straty NFZ mogą sięgać kilkunastu milionów złotych - Alert Medyczny",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNkJnSS1NREhMRDJSdEkybWRDSmpZTVhqcnB2ZjFQT28tNkFYMXBtNTZrWVU1LWNLRUxMdkhZNjl5SjFsU0xIb0xXU0xoM0ZBR2JlMllXb1prbnhwR0pwYXJQZFVZSWdvWG45Z044VC1hX2c3LWNNVlJ3QXB0dWxqazdGay1RTzNEM2dndV9RdlhMekhfSHdoX0tjc25FMU4yTTVWeDdJMXNIdmNUMlM3QkJB?oc=5",
-      "date": "2026-12-21T08:05:00Z",
-      "source": "alertmedyczny.pl",
-      "confirmed_by": 1,
-      "summary": "Fikcyjne zlecenia na wyroby medyczne. Straty NFZ mogą sięgać kilkunastu milionów złotych Alert Medyczny."
     }
   ],
   "world": [
@@ -1166,6 +1166,14 @@
       "summary": "Video | Dr. Dan Jones on HYP26 - 89 HBP heightens other risks www.heart.org."
     },
     {
+      "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+      "date": "2026-12-18T08:00:00Z",
+      "source": "CDC (rekomendacje)",
+      "confirmed_by": 6,
+      "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
       "title": "Guideline Emphasizes Primary Prevention of CVD Across Life Course - Infectious Disease Advisor",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOVhwV3pnN1Awams2OU9uLXJoU0lWOTJhdVc1dHVTU3RDUGhxQlI1TzNjU0RMZkxfWjJub2tHS2NrRnNobmJsQ0kxalZ2MmZFekNDZFQ3SW1uRWFTbjZGTTJVbWdoMU9pb09LcWliQnEtSG15dFhpcWdSSmpwZGlMTEVMdlVUQ0hLclhVcEtHclRSQmNlQmxwN2owTGNUNzZtaUVDTmRiMm83VzItZkdEWTFn?oc=5",
       "date": "2026-12-18T05:00:00Z",
@@ -1196,14 +1204,6 @@
       "source": "Wytyczne AHA/ACC",
       "confirmed_by": 1,
       "summary": "An Adapted American College of Cardiology and American Heart Association Guideline for Preoperative Echocardiogram Identifies Trauma Patients at Highest Risk of Perioperative Cardiac Events After Urgent Orthopedic and Spine Surgery | Newswise Newswise."
-    },
-    {
-      "title": "Hepatitis C Outbreak Linked to Infected Health Care ... - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15UzV5U0lTT045d1NoMDd1MnRjR1FZaVMwVEQzUG5FdTJ3eU12TEtDeDJ0N1d5dy1PV0JNRnhzT2tud3Nvd0s0NW5wQk42MzQ0c3o0LXFGXzhVZ2dYMDhodA?oc=5",
-      "date": "2026-12-17T19:30:01Z",
-      "source": "CDC (rekomendacje)",
-      "confirmed_by": 4,
-      "summary": "Hepatitis C Outbreak Linked to Infected Health Care ... Centers for Disease Control and Prevention | CDC (.gov)."
     }
   ],
   "epidemiology": [
@@ -2444,6 +2444,14 @@
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo World Health Organization (WHO)."
+    },
+    {
+      "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+      "date": "2026-12-18T08:00:00Z",
+      "source": "CDC (rekomendacje)",
+      "confirmed_by": 6,
+      "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
     }
   ],
   "daily_top5": [
