@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T15:02:08Z",
+  "last_updated": "2026-12-21T15:05:53Z",
   "poland": [
     {
       "title": "Psychobiotyki: czy modulowanie mikrobioty jelitowej może wpływać na zdrowie psychiczne? - Puls Medycyny",
@@ -274,6 +274,14 @@
       "summary": "Lista komórek PCMWPT 21 grudnia 2026 Narodowy Fundusz Zdrowia (NFZ)."
     },
     {
+      "title": "Dane podmiotu - Centralny Wykaz Świadczeniodawców - Narodowy Fundusz Zdrowia (NFZ)",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lMXpMY2hxUEt6OWVvRm84WGdVWTFmSUhtNjZ3ZGlYR004VUNSM2pLZXhVc1Q5Vmt6SnZmY3h0T2NWWFVWMWtJY3FITUtzNktNTzlnUDU1R2dCek1TNFdLdVA0RjJXb2U0UnVZdWVCZnI?oc=5",
+      "date": "2026-12-21T10:49:32Z",
+      "source": "Narodowy Fundusz Zdrowia",
+      "confirmed_by": 1,
+      "summary": "Dane podmiotu - Centralny Wykaz Świadczeniodawców Narodowy Fundusz Zdrowia (NFZ)."
+    },
+    {
       "title": "Szpitale z większymi długami w ZUS niż kopalnie - Z kraju - Kurier - Medycyna Praktyczna",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPODBmRzZueDZfQjBCaVpaQ0lnZlh1VVlGWlNJcWtvcjZBTUVlSlMwZnNxd3UtemcwSEhtWUlJQzFnZWFQVWpUUEdTckZxOVpqdDFYODZrUGZqR1VJMHZQMUxUT09YYVQySjdvejlBSFVkRXdKS2pnWGJhalJXNjJYVzhMX3pUQQ?oc=5",
       "date": "2026-12-21T10:45:12Z",
@@ -392,14 +400,6 @@
       "source": "Termedia",
       "confirmed_by": 1,
       "summary": "Kolejka na widoku Termedia."
-    },
-    {
-      "title": "NFZ szykuje nowe zasady w onkologii od 1 stycznia. Premiowane będą najlepsze ośrodki - Medonet",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQWFSdnI1NEFZY2QzUXhWX2xtMzU4cjJWUzVyTGt1S1hhZE1RODItRkptZExzTHFCeC1hR0hxSmoySnlxb0M4UzRsT0RsUmQwUFlWdFhmNDNkUkoySXRLeEVMWjBheV9PVTNZZW5aSm5qSjZCc2xMRzQyNHpuclNVYUtvZzRIRGUzQWhFY3RvenpLSnZTQXVWdnI1YVdvSnZ1Rl9zd2FuVjZDd3lETWJFN3hUUnJKQldIOG8xQ0lXbUZHTHBPSGFmbndOWk9pY3E0Z2pDRWlnQmdiWGRT?oc=5",
-      "date": "2026-12-21T08:32:00Z",
-      "source": "Medonet",
-      "confirmed_by": 1,
-      "summary": "NFZ szykuje nowe zasady w onkologii od 1 stycznia. Premiowane będą najlepsze ośrodki Medonet."
     }
   ],
   "world": [
@@ -1046,92 +1046,164 @@
       "summary": "Samorząd lekarski chce mieć możliwość szybciej odsuwać od pacjentów tych lekarzy, którzy dopuścili się poważnych przewinień NIL."
     },
     {
-      "title": "Cel szkolenia: - NIL",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQTVVxa1VDc3ZaT2RLUHRaMmZfS2VIZE1odFduZTI4QlpQUGFnNktVazBvUGZrRjZaODVTUXBYcThiSXV1MS1WZnFMT3lfMHRXblFwRmxtVVZBdTNJeUNPRWJBdjBIc2Q5YlJabjhDUEhOQXp5cWRBNTNfRWxicHU0bVFfX29kYTFnQUNMN1lqS2V1NDhLMXkxNG1ZZkpZVm53bmppT0d5VTM5RkljdGlJSlVOSDdmcHB5SElRM0hOdTdpMUxON19RMXdoX0NuYldhTlE5dWVtM2tPUjhQZTAxLTlEaWZJdkJlRVRKRy1wcVFKekd5d25NSUdpSkp3WWlydFNQQzd1cnJGU0RXOVV3by0zeGpGT1EtbG1WSVFjVkVnLUZCY2VucExETEUwQXFpZnhSTHh1N01lZk9JeGVpY1N3?oc=5",
-      "date": "2026-12-18T15:04:48Z",
-      "source": "Naczelna Izba Lekarska",
+      "title": "Komunikat w sprawie posiedzenia Rady ds. Taryfikacji w dniu 17 grudnia 2026 r. - Agencja Oceny Technologii Medycznych i Taryfikacji",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdE5zb2VMWk5QQXZST3pqeXdacmJPX2NhWXdRWmFDMXYtNU9sd3NkX3ZRNHB2VTJCNTFQMU5Db2lqOFljNVdHU2JremZVRlhGTmFkcWhjMThEX2g5Yk1LSS1vY0d4MHJOeWhzR091VXBidENIbF9IcEt0dlZEaWxaZ25XM29SWl9RQ0tfbDVPd0N5VzlGYjVQM3RmR1dmdjhzbGhNX3hUd0Z1cXdsdFJHQTFwdnY3bElZSlJUQ3dXMlc?oc=5",
+      "date": "2026-12-18T14:32:31Z",
+      "source": "AOTMiT",
       "confirmed_by": 1,
-      "summary": "Cel szkolenia: NIL."
+      "summary": "Komunikat w sprawie posiedzenia Rady ds. Taryfikacji w dniu 17 grudnia 2026 r. Agencja Oceny Technologii Medycznych i Taryfikacji."
     },
     {
-      "title": "Cel szkolenia: - NIL",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOU1lTblBzeXZmV0gwT3NzOFNza21vX18zSGp6eWpEQndsaEZqMEZzR3NqS3ZuWkFJbW5NM2dheHdzdXF3RmJGTkY3R2lpY3hwYldJbHh4M210Tnk0S1l4dUpfYW5PM1BfdlNONWNMa3ZVVXlDT0Z1Y2dNVXBWWnoybC1hZDlJa3lUX0lXS1BaVmNVS3M0bE9QUDVaVVJCQzZ1NmYyRmpDbkZKdEphZTNFaGZOb2J1b1lEZXBiZXZES2ItN3FPT2hjLUFSLW9jQ3JoY0oyTVBCZDFGcjYySW41OUh6VHpUQTJtTDF5SU5qc00tU3cwMHVOZklPUlhiNEdNODZVdHZJcGt6US1lVFE?oc=5",
-      "date": "2026-12-18T15:04:47Z",
-      "source": "Naczelna Izba Lekarska",
+      "title": "Rekomendacja Prezesa – Modeyso (dordaviprone) - Agencja Oceny Technologii Medycznych i Taryfikacji",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN1dkcUJ5QjV1bzEyX1FWa2E5Z05Yb1kxdTJCRHpRVmlGb0p3djdYVnpOMXRfbkFTZUt3MTJxR0VYTXE3bGllaWo1UkhjcWdwN21Sel93ZVJGLVRjcm1zT2dUNkhKVXV5NTMyQ3hkYmhtVng5R1BjSUFfNXpKWkcxTXBkaGVENmdnVFJtTWtkdVdqdw?oc=5",
+      "date": "2026-12-18T14:32:31Z",
+      "source": "AOTMiT",
       "confirmed_by": 1,
-      "summary": "Cel szkolenia: NIL."
+      "summary": "Rekomendacja Prezesa – Modeyso (dordaviprone) Agencja Oceny Technologii Medycznych i Taryfikacji."
     },
     {
-      "title": "Cel szkolenia: - NIL",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQU5MZXpOSWcwel8yS0ZWNkZ1VUREbFdsYmZ1OTRVdU1sQWZZamxBWEZ6U1VST2xEVnlEQ3BpWkNEZWNmWGVxaWkwOWlyS0VBcDhNY3pxX3FIWlc4cE5GOGdTOU1ncnhLMkhfU2NpaTFxUkJXMTY3VVowV3J5V0RyRlozOFFGQklDVE12TXFmbmZaZ3JfVi1ZR0ZHS1NVMlV3Q0dIU2lhbnRaVlpLZ3NHVHdkaFFJY1djR2hKeGE0ZXY4cG9CN1ZKdmFR?oc=5",
-      "date": "2026-12-18T15:04:46Z",
-      "source": "Naczelna Izba Lekarska",
+      "title": "Rekomendacja Prezesa – Triam (acetonid triamcynolonu) - Agencja Oceny Technologii Medycznych i Taryfikacji",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPekl6V1N2QmRuNUFvM1VnaEp5OXV4RTNjZTVWc0VybjdnY08wR1d0MVNiS2xFbVVxSUJXQVlINHplRHJNS0dmWmtIZHZ4STRISFhWU0xicmlBWWs4UXBLanRuOGx5OHd1OTJsQ3FwQ1JSMGg0OGZwRHdLb1ZILVhoU1IzY0d1T1RnaG5wU1NuaGF4MGhma1VOeWJqUzA?oc=5",
+      "date": "2026-12-18T14:32:31Z",
+      "source": "AOTMiT",
       "confirmed_by": 1,
-      "summary": "Cel szkolenia: NIL."
+      "summary": "Rekomendacja Prezesa – Triam (acetonid triamcynolonu) Agencja Oceny Technologii Medycznych i Taryfikacji."
     },
     {
-      "title": "Cel szkolenia: - NIL",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMGRnV1JKcDdWbUMtYzc4QXZ6ZkVZSDhLZ0tSRUxTTDVaRUN6TGRXeFBnaVJwWVZ3UVpORG40Q29fa1pYRmU3OHVFeEdpWDdiRzRBa01FMGhkcWd4di03TEhuTzVjT0hJNk9IMUN2XzQxaUsxa3JmNlVwdjVGMkxFekpWOHgtc045TTEyQ0dPblpTTk9DVkloaVcxVXhiNUx1X2JzbUJQNUI4Mlo1ZHh1VHl2ZHRSY1J0Wmc?oc=5",
-      "date": "2026-12-18T15:04:45Z",
-      "source": "Naczelna Izba Lekarska",
+      "title": "Video | Dr. Dan Jones on HYP26 - 89 HBP heightens other risks - www.heart.org",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTWmJ0Nmd6bzhZMVhCM25IYjBfMHlGYUQ2dnRKTHNtSzdaN1hsYmo0YlloSlNpWFNTLXZEZW9KbG1nNWtOcDI5LXR3Qml2Z0VjZVdYQW9BTGxNa0cxd3RiZEt1RVN1QTh3c3NGLQ?oc=5",
+      "date": "2026-12-18T13:00:25Z",
+      "source": "Wytyczne AHA/ACC",
       "confirmed_by": 1,
-      "summary": "Cel szkolenia: NIL."
+      "summary": "Video | Dr. Dan Jones on HYP26 - 89 HBP heightens other risks www.heart.org."
     },
     {
-      "title": "Cel szkolenia: - NIL",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYWJrUzBxekZ5SlJ5SGpSZXctRlktSFl2QklLWjJBR0FJYjFWVlpBb2gwQlV5LWR2b0RqejYyVU5mV3FiVHJmUmJVanlZZ1YyNjd4UlYwcmNCZW1ZR2F5YjFuTnc5TkNXZzFPZ1BabmJwWDM1SVNpb1NockxCanVQMVFHSWkxWXNWam5IUW9UTE5aQnlzenNCcGhaaWt2STFpcHBtTndSX1lCOVFZRnp4UHlOUHZrSnREV1FpV2Z3?oc=5",
-      "date": "2026-12-18T15:04:45Z",
-      "source": "Naczelna Izba Lekarska",
-      "confirmed_by": 1,
-      "summary": "Cel szkolenia: NIL."
+      "title": "Guideline Emphasizes Primary Prevention of CVD Across Life Course - Infectious Disease Advisor",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOVhwV3pnN1Awams2OU9uLXJoU0lWOTJhdVc1dHVTU3RDUGhxQlI1TzNjU0RMZkxfWjJub2tHS2NrRnNobmJsQ0kxalZ2MmZFekNDZFQ3SW1uRWFTbjZGTTJVbWdoMU9pb09LcWliQnEtSG15dFhpcWdSSmpwZGlMTEVMdlVUQ0hLclhVcEtHclRSQmNlQmxwN2owTGNUNzZtaUVDTmRiMm83VzItZkdEWTFn?oc=5",
+      "date": "2026-12-18T05:00:00Z",
+      "source": "Wytyczne kliniczne",
+      "confirmed_by": 3,
+      "summary": "Guideline Emphasizes Primary Prevention of CVD Across Life Course Infectious Disease Advisor."
     },
     {
-      "title": "Cel szkolenia: - NIL",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUWNMME50dVlWV3Q5YkhRYWI1cnJJaVBFa0I3QVJIeTVsYXV4dXZUUk05ajN2Y2lndV9KZXNYX0dhRml5OXRyOWdEaVJ1ZTZ5Vk4wbVBBdFJLWXJlSHRzVUFJaXNSM1F2WUY0MERPNk1FM29rY2dBOS1UbmVZOUhZemMxd29WWW03RVB4V01WUjFpem5FSllyMXZ5Mlloekh6aFM4NEFpei01OWMx?oc=5",
-      "date": "2026-12-18T15:04:45Z",
-      "source": "Naczelna Izba Lekarska",
+      "title": "CIRSE Consensus Sets Out Endovascular Care for Pelvic Venous Disorders - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZlpwazFIeVUxTUlXdi1CM1pLX0ctS0JLaFI5ZzBBUVZlRWFTeHlYd3Q3X3JsVFJERFdKamVtaW1zTnlxZHZ6ZzVwWVlpZ1VLVEJ2QXBKUWRkMm9SQnRTZ0V1TjFiNWtnVlBGcW84NVVKX0l5UG52aldDd2lGd2NTQVE2eU1hOGZUVWVzRkI4eUUtYUd6Z1l0bDQ3cw?oc=5",
+      "date": "2026-12-18T01:48:35Z",
+      "source": "Wytyczne kliniczne",
       "confirmed_by": 1,
-      "summary": "Cel szkolenia: NIL."
+      "summary": "CIRSE Consensus Sets Out Endovascular Care for Pelvic Venous Disorders Bioengineer.org."
     },
     {
-      "title": "Cel szkolenia: - NIL",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQakpmT05sdFgwcXNySVhlUUxnSVg4cFZvT0xULU9VWGtOZm1nTlBQbUNtVDBUQnBLS1c0ajI3blB2dTFSd3VwcW14VllZRElZQTFGTXQ1T3BaT1lqcmdEZ0ZxNm9SQ1lBa1VrT0p5cTlhOTE4ZU9TOE85N1JvVmlrYURpeGRVd3B6SUpLNUl2SmlHTzdqZnFkUjgwVHVrbFd6angzRzg1RGwzZFlpdUluRXRoWlQ0dl9wU3c?oc=5",
-      "date": "2026-12-18T15:04:45Z",
-      "source": "Naczelna Izba Lekarska",
+      "title": "Updated AHA guideline offers recommendations for treating adults with intracerebral hemorrhage - McKnight's Long-Term Care News",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQi1URXdTR2NVaU5wQjVTbmpmM1drQ0doTS1DUnRkRGozc29yYzhMb3QwWVgzWS14US1lZ2pGSWhxV0EzcmRaOHplSm9RMW5uNEh1Vkd5ZkFtNFdFbnNTLThHZGV3M3kyeVRfV2w4RnhwQWV1LTAwemhUYk9lVGF5SWdHaXd3OS1URlc3YnNEenFFWlRyNUY4ekkxSW5VNF9YNmEtLXBqOGFVWVlHLWMxbk13aGowUUpzbFdoTFFNZzVPVWF4?oc=5",
+      "date": "2026-12-17T23:09:46Z",
+      "source": "Wytyczne AHA/ACC",
       "confirmed_by": 1,
-      "summary": "Cel szkolenia: NIL."
+      "summary": "Updated AHA guideline offers recommendations for treating adults with intracerebral hemorrhage McKnight's Long-Term Care News."
     },
     {
-      "title": "Cel szkolenia: - NIL",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLTM0ZVBBVE1FRzFmdEI1c2dubWVYYzF2T19LTExFQkprMW44eTZhTlA2ZTJOdXd4WVZoNlJXdUhacl9UYXJpMVlxQUcxWGQ3RjhONW9qVkRXUmtuYnhVaGxYTzZveW56U0NNRTdCNnptdHFKUVZTRmNCZzd1MXQtZ0lUaGhvTmhDQ0ZDNmctRl9fSlIzX1ZxN1VJVTY?oc=5",
-      "date": "2026-12-18T15:04:44Z",
-      "source": "Naczelna Izba Lekarska",
+      "title": "An Adapted American College of Cardiology and American Heart Association Guideline for Preoperative Echocardiogram Identifies Trauma Patients at Highest Risk of Perioperative Cardiac Events After Urgent Orthopedic and Spine Surgery | Newswise - Newswise",
+      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPRVkza0djdVVLelJza0xJUS1KU2ZqeFZBbHNaNHJoWTBYRW1KOFR2SWJsbS14dGtWX2ZVYVJfbU5vMkZvSzM1ajVQNG5JLTc5SHRBNE9HclVlXzlxM1Zsa1RPSGNJazh3elh1TW5UOWVjWXlBMDM1VEFsXzU1ZngyWkpIUkR5ckxvd1F1ZnlhMmE1Q1BTM19Sd0ZMSGVwRlkxM2pDRGIyZWp3MEZyaWNoOEhqQzBkTTdYTTVNUHU0MWY3VVRhTnhQTHE3ZGRES3F4TXpQUldRVEhBRzBwUjBwN2tEaXcwRWN4YWJORHlLZHNtWXZRcEF5TjNhZ2UyeE5Eck9lLWdEQWRrM2tsTW1Wa3praDlFaVZmYVhhQ2h1MjdOcW9NaU5nd2wwOGtPZTROYUp0OG1xTEM1MHQzd3pWamlGd3M5ZjN2YVVpbmtIcmEtYl9obEJEaEp3VlhiRVVCYzQzamw1YkMyN1JRZGgtTndYT0tQNk03bnU5MGxB0gH-AkFVX3lxTE9FWTNrR2N1VUt6UnNrTElRLUpTZmp4VkFsc1o0cmhZMFhFbUo4VHZJYmxtLXh0a1ZfZlVhUl9tTm8yRm9LMzVqNVA0bkktNzlIdEE0T0dyVWVfOXEzVmxrVE9IY0lrOHd6WHVNblQ5ZWNZeUEwMzVUQWxfNTVmeDJaSkhSRHlyTG93UXVmeWEyYTVDUFMzX1J3RkxIZXBGWTEzakNEYjJlancwRnJpY2g4SGpDMGRNN1hNNU1QdTQxZjdVVGFOeFBMcTdkZERLcXhNelBSV1FUSEFHMHBSMHA3a0RpdzBFY3hhYk5EeUtkc21ZdlFwQXlOM2FnZTJ4TkRyT2UtZ0RBZGsza2xNbVZremtoOUVpVmZhWGFDaHUyN05xb01pTmd3bDA4a09lNE5hSnQ4bXFMQzUwdDN3elZqaUZ3czlmM3ZhVWlua0hyYS1iX2hsQkRoSndWWGJFVUJjNDNqbDViQzI3UlFkaC1Od1hPS1A2TTdudTkwbEE?oc=5",
+      "date": "2026-12-17T23:05:00Z",
+      "source": "Wytyczne AHA/ACC",
       "confirmed_by": 1,
-      "summary": "Cel szkolenia: NIL."
+      "summary": "An Adapted American College of Cardiology and American Heart Association Guideline for Preoperative Echocardiogram Identifies Trauma Patients at Highest Risk of Perioperative Cardiac Events After Urgent Orthopedic and Spine Surgery | Newswise Newswise."
     },
     {
-      "title": "Cel szkolenia: - NIL",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQmpZNXY4NFFBS3FpR0tRa1JKVW1hMXo2ejQ5UHBRWDBKTDI2aGgzRnRzTmdWU2RSelVhaV9qSnU2RUUxWnBxWlU1M2l3UjFyb3lwdHc4SXVlVC1nYTFBMV9udXdFR3RSMWZOQnRTcGVWQm1nUlRBYVBlN1RINDJBbWZsdGVnUU8wZ21UR2hIaU84ajZQejhTSDRUR0JEZ3pDaDZDa3JYQXhRRDZSWnQ5WUNCWGl3UVhnUFRz?oc=5",
-      "date": "2026-12-18T15:04:44Z",
-      "source": "Naczelna Izba Lekarska",
-      "confirmed_by": 1,
-      "summary": "Cel szkolenia: NIL."
+      "title": "Hepatitis C Outbreak Linked to Infected Health Care ... - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15UzV5U0lTT045d1NoMDd1MnRjR1FZaVMwVEQzUG5FdTJ3eU12TEtDeDJ0N1d5dy1PV0JNRnhzT2tud3Nvd0s0NW5wQk42MzQ0c3o0LXFGXzhVZ2dYMDhodA?oc=5",
+      "date": "2026-12-17T19:30:01Z",
+      "source": "CDC (rekomendacje)",
+      "confirmed_by": 4,
+      "summary": "Hepatitis C Outbreak Linked to Infected Health Care ... Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "Cel szkolenia: - NIL",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZkVnbktfNlpCVGhzc2dIWE1XRVR1Nzg1U1dGYnk5TEpKRlVPam1sTGtlTmVuemFyQ1NHbnNTeTF4LWpHd0c5eGxFVkttNXNNZHUzcmZ3ZjhaVkQ3cXNDNThSQy1na1JVTWVYbXljYzBQQUtIc3dqc2d1bk1RU3Z0RjY2eUVCekNxQU1RVzltTThsc25tN1dXUEhleENuREwyWlJZMVo2UnpGeE1zR0hDZzBQeFkwaGs1cjJleg?oc=5",
-      "date": "2026-12-18T15:04:44Z",
-      "source": "Naczelna Izba Lekarska",
+      "title": "ESMO announces first recipients of ESMO Clinical Trials Funding initiative - European Society For Medical Oncology | ESMO",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdVJ0NXpHVG4teXVtOVpWLUZ0MXlFbktkQXNkX0Ric1VPajFNOVNjREM3ZC1MZUtUQTdMZG10R2MzUms5cnl1ZlRpMWlqa3o3V2g0b1lGR1AwY05nT21qNDlLakF0T0M3WkRLUGZzdjFiTThyaFpBanAxU0tBRldad3UydF9NSlJJY3Nwd285TVA2SWlzQTNZY1dEYWNXeW9BQTJoNFNCbmY0c08yUXBSMkZkSlNXYXFxUmU2dlF3?oc=5",
+      "date": "2026-12-17T16:08:03Z",
+      "source": "ESMO (onkologia)",
       "confirmed_by": 1,
-      "summary": "Cel szkolenia: NIL."
+      "summary": "ESMO announces first recipients of ESMO Clinical Trials Funding initiative European Society For Medical Oncology | ESMO."
     },
     {
-      "title": "Cel szkolenia: - NIL",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZnB6TnItdXhjUU9vWnllVW1PU1pKQU1EbFkzOWcwNkZEMmlXMVNzTF9QY3ZydTJBaHFQd3dxQWJ0RjAxNG01Yks2RHc3dmcxampzaXQ3X01xWEViX0w3Q3o5TWNMbEdvSnB5TGlRRUh5QS1WM0xMUlJ1cExRQ3FiU0tsVzN1Ym12WjE5dmwwRDlzbkJza2NBU0tZeDhDSzRyUXdIRV9LN2c3TEx3ZWlPTGxYd1l3ZVk?oc=5",
-      "date": "2026-12-18T15:04:43Z",
-      "source": "Naczelna Izba Lekarska",
+      "title": "EMA recommends granting a conditional marketing authorisation for sonrotoclax - European Society For Medical Oncology | ESMO",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaFlZYTZlU0lzRUh1LXlNNTNiSlJOb3VkWW5nckw0LVlEMUNlZEhLTkszNkYzUENJM0c5X3BORllTckJGTk5ibmlPZEVIY2dEVTZFWUctaVcxQmV2THh3M1U3Qk9EazZvT0lOSlk1U0NReng0T0JOVUpqMmFBdnJTVFhnNEFaVU1kd1ljOUVXYUFVSEhKcTBaSGZWb0NJTmlPd3RLWFpFTnRpVWRrLUJacUVaSkc2Nk41d1AwanRUV2JBdw?oc=5",
+      "date": "2026-12-17T16:08:03Z",
+      "source": "ESMO (onkologia)",
       "confirmed_by": 1,
-      "summary": "Cel szkolenia: NIL."
+      "summary": "EMA recommends granting a conditional marketing authorisation for sonrotoclax European Society For Medical Oncology | ESMO."
+    },
+    {
+      "title": "Rekomendacja Prezesa – Raxone (idebenon) - Agencja Oceny Technologii Medycznych i Taryfikacji",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNWY5WFpZVVpQLWVjQUN2MFFVWnFjTE9XWFh5NzY0ZXRNNWV4YjV0eVpKdUhsMm9SQzNlUVBQN3c0bGdmaklfM1pxb3B0WEdsVEZnOVRaZm1VbmMxYVFBb2RiSGVRbV9vZlFTenFYVFpLdDVCdmtqaGw2VHNIaTBGeW9RY3czRnNwRXBVUHVB?oc=5",
+      "date": "2026-12-17T13:04:04Z",
+      "source": "AOTMiT",
+      "confirmed_by": 1,
+      "summary": "Rekomendacja Prezesa – Raxone (idebenon) Agencja Oceny Technologii Medycznych i Taryfikacji."
+    },
+    {
+      "title": "Fentanyl: Emergency Responders at Risk | Substance Use - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDJDTkNEWlR1N2lTYzgtdjM5TkRGX0MxdTJvMXpqTnJpbWlPYWxaSjhsNXlPSjd5VjZ4V25tM0ZKVTNmUTNYSlFBQmxyQW5nUjVpWHdrbkVudmNxc3lZNkluRURKb2Fma19HRXNVTnFZRXlEYlhGLVJ4X2JXdHFxN2tjczJpeTQ?oc=5",
+      "date": "2026-12-17T08:00:00Z",
+      "source": "CDC (rekomendacje)",
+      "confirmed_by": 3,
+      "summary": "Fentanyl: Emergency Responders at Risk | Substance Use Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "Rozporządzenie Ministra Zdrowia z dnia 10 grudnia 2026 r. zmieniające rozporządzenie w sprawie świadczeń gwarantowanych z z - Sejm Rzeczypospolitej",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXM3RUJ1aW9DSURtOU5Nd0Z6M1ctQVBSZWpreldXRmg2dDR6Qy1VRmI5enNvaXVaNUJ5dzlaME1TaHNTcGZFZ1pYcDBjZkhpU2xzYlNvSDBPbWhoN3FxQm1HdTN4UmRhQWJDWmY5QlFZcDN0ZU9fbHBoR3dUSmdkWlhQSQ?oc=5",
+      "date": "2026-12-17T08:00:00Z",
+      "source": "ISAP",
+      "confirmed_by": 4,
+      "summary": "Rozporządzenie Ministra Zdrowia z dnia 10 grudnia 2026 r. zmieniające rozporządzenie w sprawie świadczeń gwarantowanych z z Sejm Rzeczypospolitej."
+    },
+    {
+      "title": "Rozporządzenie Ministra Zdrowia z dnia 10 grudnia 2026 r. zmieniające rozporządzenie w sprawie wykazu substancji czynnych zaw - Sejm Rzeczypospolitej",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM3VUOWstb0dpdU1oalJMV05lWWZCb3NpYzhVTGNhTmsyX1UzYWxrcWNFRThTRzZXd2M4OUFTUEhPVGdrUWhncHA0bTNQNjRDTGwxdDNnWklqSW44QWlIQ0xZTUF6MjBIc0IzNUczQ1FpY2tIa0VsV0Qwb3VlNWZ2S3cxYw?oc=5",
+      "date": "2026-12-17T08:00:00Z",
+      "source": "ISAP",
+      "confirmed_by": 1,
+      "summary": "Rozporządzenie Ministra Zdrowia z dnia 10 grudnia 2026 r. zmieniające rozporządzenie w sprawie wykazu substancji czynnych zaw Sejm Rzeczypospolitej."
+    },
+    {
+      "title": "Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome - Banning Record Gazette",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNb2c3Um1mbm9hbFM4Xy1RMFJIaVgtQ2w3WUV6T3NoQkRPckdNZEo1UjVoQU1OUHJsOW5FNWU5YXd4c1VabVg3ZDN6a1Q3UXZaMjJEZWxlUXhVTUlRNFhuOHBUeWs4X3piandFUlJzQ0t4M1BnMjhnVTFBcDFQLXBPeTRBdERtcTdkMnpuYUxCN2JRUzNocW91RzQxaE5pNm1SU3dGcXpIdGY4SjloTHJlYUVIdmM4QmRfZEZmRHg3aXRRMDNZdDQzME1DUnZlRWJjV1FieFI3V2MzbU5KR0daWXlkZ1otZm5NVndfNkkyOVJQWENtOTV5akpZQmdNTDkxR1FjcUpFXzhNa2JXTUJkR21WRnQwQjhWazc1YmNxWWFuSVh4elJTMTNR?oc=5",
+      "date": "2026-12-16T00:15:00Z",
+      "source": "Wytyczne kliniczne",
+      "confirmed_by": 1,
+      "summary": "Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome Banning Record Gazette."
+    },
+    {
+      "title": "Cryptosporidiosis Outbreak Transmission Patterns — United States, 2018–2024 - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16OHZtRVJ1ZkZ4Z2xQS0M4dGpKTFZBYWg2SzVHcHNXeUtNY0MtenNjV0JiaVJHZ0otT0wzZXlPU2kyY28xX1VnOUhSS0ZPMG4taFluTjRmOGhCOHlqNVlSVg?oc=5",
+      "date": "2026-12-15T22:05:06Z",
+      "source": "CDC (rekomendacje)",
+      "confirmed_by": 1,
+      "summary": "Cryptosporidiosis Outbreak Transmission Patterns — United States, 2018–2024 Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "Clinical Care of Plague - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oeXc1eVdXSDhaVEZpSnAtN0hoUUZHelc0QmxZVk1tYjN3MXo3enZHZ29CZkJINVh6UTdvSzVpRUJpdkRJSTg1bE1aeElyZXRPanlabktLSnp0Vnh3Rk55QV9NQ1BOdw?oc=5",
+      "date": "2026-12-15T08:00:00Z",
+      "source": "CDC (rekomendacje)",
+      "confirmed_by": 1,
+      "summary": "Clinical Care of Plague Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "Healthy diet, even with certain ultra-processed foods, linked to lower heart disease - European Society of Cardiology",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX3lzRGRXMHp1ek9pYUxsUGlwRXRQdWhPREJnYm00WjU3UkhOV0wwLUxZbWtxQjA3QmQ5UUZpOUh2bkJfbUVTcU5hbktvUnpzYTNVOXI0bHFDdXdKWjd1NXI1ZUhlak1ET1M1N3IzTVVBWGlnYkJ1V1Y2TldRWGFSVnYzTFJfNkN4bEhMR2YxZFdLakh1dDNEcVdNMXZTSVpQT1FITDdhcHF1cHFFRFBNM1FrMTdXMzNJVXBpM1RVNmJrcElocUxtSVVUbHhsa1E?oc=5",
+      "date": "2026-12-14T09:30:30Z",
+      "source": "ESC (kardiologia)",
+      "confirmed_by": 1,
+      "summary": "Healthy diet, even with certain ultra-processed foods, linked to lower heart disease European Society of Cardiology."
+    },
+    {
+      "title": "ESC Cardio Genomics 2026 on ESC 365 - ESC 365",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xQ3lWd2xFZFBRZ0FsRW9XbnB3ZHJ6Qk5fUDZENkt4N0NtN3dqQ3hVbXRobFRBVEozMmtiX0JaS1RBT1BIbzBveHctaGlvbVE?oc=5",
+      "date": "2026-12-11T08:00:00Z",
+      "source": "ESC (kardiologia)",
+      "confirmed_by": 1,
+      "summary": "ESC Cardio Genomics 2026 on ESC 365 ESC 365."
     }
   ],
   "epidemiology": [
@@ -1496,12 +1568,44 @@
       "summary": "The sickest flu patients have long been given Tamiflu. Now a randomized trial shows no benefit. CIDRAP."
     },
     {
-      "title": "Weekly respiratory virus update, week 50, December 2026 - European Centre for Disease Prevention and Control (ECDC)",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLVc4ZjdlZkhlWGFSN1J2cnFLZGJuODE5MEowVm1lOFFzS0ZtVVllQ3BQTVVDYWNYNzhMVHlxWUVZSzVXN3AyZFcwdXJreEx3Q3g2Rk5hd3kyeE1iVlQwMkVkUVpST2c4YnN2X05fcUZ0QmpqcF9XZnY1dVlkb1VqNUIxblNqU0cxZW1OcS1WcEhXLWtaeTV3Ny1URFVadk1BXzVF?oc=5",
-      "date": "2026-12-18T15:03:52Z",
-      "source": "ECDC",
-      "confirmed_by": 2,
-      "summary": "Weekly respiratory virus update, week 50, December 2026 European Centre for Disease Prevention and Control (ECDC)."
+      "title": "Doxycycline use for acne tied to 30-fold increase in antibiotic resistance genes in throat - CIDRAP",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaDZSOTczajA3bENoYW1TYzZwSDFRaEJnZEFqVEwxcUFqQWxVYl9XZ0xseUtHZHVMYUJscnZ6S3lKcHAyRWI0ZWpTMGNTWGdqOF9wM0x5OUVmc3VZQWN4bzRHUUp0SnpjMGtqeTFoS25ORnRFS1gyX0FwVWtFbUtRTFltMnVlamVDQ29tdUFBNGtYeENpeXo4aEdRTzQxQU5IYUt3cmQxN25TXzE3N1p3ZWw2RGVzV3M4ZXZLSjlQSHU?oc=5",
+      "date": "2026-12-18T14:27:00Z",
+      "source": "CIDRAP",
+      "confirmed_by": 1,
+      "summary": "Doxycycline use for acne tied to 30-fold increase in antibiotic resistance genes in throat CIDRAP."
+    },
+    {
+      "title": "Measles: Climbing cases, the AAP’s vaccine rec, and updated death definition - CIDRAP",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY0htSUR1WVFEZ1ZnVDlHWWNrRWk3UFkyeWplMUpSNDJ3STc0dzc2SlVpYTZmQ0JRUnRqWnpzYnlPVEF3UXlBUEZtMUF4Z3lKZkZPZklYUFlNT0cwTm9zcldDbjRiV0JCS1ZQMGJLVDBuNVM5NFhqODJpb3M2TE1WZFpZYnlOTVg3Uzk4RGwwaW40dXY1Y3pPOFk2TXZHSGx3RGJtYVYyMA?oc=5",
+      "date": "2026-12-17T23:22:38Z",
+      "source": "CIDRAP",
+      "confirmed_by": 1,
+      "summary": "Measles: Climbing cases, the AAP’s vaccine rec, and updated death definition CIDRAP."
+    },
+    {
+      "title": "Vaccine committee remade by RFK Jr. elects leaders who have made false claims about immunizations - CIDRAP",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVVRkR2FUVEg5WGJWYzkwbEZjT0hPUTRsSG42eUg5QkFuYmxfQ3pERXVLb0NWUk1kdmZoSlJWV3N4RTNBenkyVV96M2luVy1qd25uWTlmVjZodmQwVkN0aWdFZEJMTk5ZX2VqV1BydEdsVkVibDVwSnZ3aUVOM2laUFQtQUJvSUFnQm1KUDhYSl9xaXVYZW1PWEZMdXRkZUVzWW1HbG9sOGhJUkJrN2tOelhDQWJYampWODZxTA?oc=5",
+      "date": "2026-12-17T21:46:00Z",
+      "source": "CIDRAP",
+      "confirmed_by": 1,
+      "summary": "Vaccine committee remade by RFK Jr. elects leaders who have made false claims about immunizations CIDRAP."
+    },
+    {
+      "title": "COVID vaccine mandates affected 10% of Americans’ careers, survey shows - CIDRAP",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUnZjUTVBNjRkc0pWVU5fTWt5Z2dXNWNfMFJBTDB0ZVhmSUlBeDZkR2VBaUtjZnhVUDJPS0tVTDNzcWhJcHVtV01YMjFFdzltRHNucmpsVFB5ZGR1YmNGM2J1S3FMdWRhTkRQSnlFME9SS3hLbGhGVC1LcEpSSk1MLWViOVBEalNVTnZrRVZpZnVZYmJOY2c4SVF5ajJJY1RNQlh3?oc=5",
+      "date": "2026-12-17T14:00:00Z",
+      "source": "CIDRAP",
+      "confirmed_by": 1,
+      "summary": "COVID vaccine mandates affected 10% of Americans’ careers, survey shows CIDRAP."
+    },
+    {
+      "title": "Cows, community pools are major sources of crypto transmission - CIDRAP",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWXg2RHZBMVdjTlU5WWJOTF91SWk5Rzl0Q2dYZjBLTDQtVlF4X0lfaGNkRlduMUh3WFVscDVScWZ6cjM5ZDdCLWZGOThaOWFaWFBpeE1rbEYzYS1VMUl0Y0VmMXdjdTk0RzZ5S1FFRjlHeE1XcFBERm14LXhmS08yakxUU0tFNGtQZkcwMW1YQUw5cmRYbFV3VkExS1VmcEdjWGZj?oc=5",
+      "date": "2026-12-17T01:44:11Z",
+      "source": "CIDRAP",
+      "confirmed_by": 1,
+      "summary": "Cows, community pools are major sources of crypto transmission CIDRAP."
     }
   ],
   "clinical_trials": [
