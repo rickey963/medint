@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T12:54:59Z",
+  "last_updated": "2026-12-21T12:58:53Z",
   "poland": [
     {
       "title": "Reklama, refundacja, bezpieczeństwo. Rok zmian w branży wyrobów medycznych - Puls Medycyny",
@@ -16,6 +16,14 @@
       "source": "Puls Medycyny",
       "confirmed_by": 1,
       "summary": "Reklama, refundacja, bezpieczeństwo. Rok zmian w branży wyrobów medycznych Puls Medycyny."
+    },
+    {
+      "title": "Wrocław – bezpieczniej zoperują guzy mózgu - Z kraju - Kurier - Medycyna Praktyczna",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pVDZRcW4wZWdqNnJGMnoyWVZ0NEwzRzVrTjVnYTJsWjRSR05fUDEtX0lhVUFXMVltTzBXY0ZQMEE4MzN1LTQ0cWwyR2RieU5uVi12NmFjaXd5YmY3akxMOFNWejdMTGR1ZkxZdGpnNG1RSWZiaXJ0OFNBWUg?oc=5",
+      "date": "2026-12-21T12:39:21Z",
+      "source": "Medycyna Praktyczna",
+      "confirmed_by": 1,
+      "summary": "Wrocław – bezpieczniej zoperują guzy mózgu - Z kraju - Kurier Medycyna Praktyczna."
     },
     {
       "title": "Profilaktyka – podaj dalej mojeIKP - pacjent.gov.pl",
@@ -392,14 +400,6 @@
       "source": "Medycyna po Dyplomie",
       "confirmed_by": 1,
       "summary": "Mekinist (Trametinib) — tabl. powl. — Baza leków Podyplomie.pl."
-    },
-    {
-      "title": "Nelarabina — substancja czynna — Baza leków - Podyplomie.pl",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uZ0ZSNmRQWEdxTjAxLUx0Ymp3aDFqMUoxR1d1cGgtelEtZ3VaZ3ZSM3F4d2V2Rl9sWFZNSXBtUWpuaVlmU2EwOWtVRVBrZlk1UmNBLXppOVFfQ0Jmd2NDYkRKVHpYaHFHdnNr?oc=5",
-      "date": "2026-12-21T07:40:59Z",
-      "source": "Medycyna po Dyplomie",
-      "confirmed_by": 1,
-      "summary": "Nelarabina — substancja czynna — Baza leków Podyplomie.pl."
     }
   ],
   "world": [
@@ -1166,6 +1166,14 @@
       "summary": "Video | Dr. Dan Jones on HYP26 - 89 HBP heightens other risks www.heart.org."
     },
     {
+      "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+      "date": "2026-12-18T08:00:00Z",
+      "source": "CDC (rekomendacje)",
+      "confirmed_by": 5,
+      "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
       "title": "Guideline Emphasizes Primary Prevention of CVD Across Life Course - Infectious Disease Advisor",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOVhwV3pnN1Awams2OU9uLXJoU0lWOTJhdVc1dHVTU3RDUGhxQlI1TzNjU0RMZkxfWjJub2tHS2NrRnNobmJsQ0kxalZ2MmZFekNDZFQ3SW1uRWFTbjZGTTJVbWdoMU9pb09LcWliQnEtSG15dFhpcWdSSmpwZGlMTEVMdlVUQ0hLclhVcEtHclRSQmNlQmxwN2owTGNUNzZtaUVDTmRiMm83VzItZkdEWTFn?oc=5",
       "date": "2026-12-18T05:00:00Z",
@@ -1196,14 +1204,6 @@
       "source": "Wytyczne AHA/ACC",
       "confirmed_by": 1,
       "summary": "An Adapted American College of Cardiology and American Heart Association Guideline for Preoperative Echocardiogram Identifies Trauma Patients at Highest Risk of Perioperative Cardiac Events After Urgent Orthopedic and Spine Surgery | Newswise Newswise."
-    },
-    {
-      "title": "Hepatitis C Outbreak Linked to Infected Health Care ... - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15UzV5U0lTT045d1NoMDd1MnRjR1FZaVMwVEQzUG5FdTJ3eU12TEtDeDJ0N1d5dy1PV0JNRnhzT2tud3Nvd0s0NW5wQk42MzQ0c3o0LXFGXzhVZ2dYMDhodA?oc=5",
-      "date": "2026-12-17T19:30:01Z",
-      "source": "CDC (rekomendacje)",
-      "confirmed_by": 4,
-      "summary": "Hepatitis C Outbreak Linked to Infected Health Care ... Centers for Disease Control and Prevention | CDC (.gov)."
     }
   ],
   "epidemiology": [
@@ -2444,6 +2444,14 @@
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo World Health Organization (WHO)."
+    },
+    {
+      "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
+      "date": "2026-12-18T08:00:00Z",
+      "source": "CDC (rekomendacje)",
+      "confirmed_by": 5,
+      "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
     }
   ],
   "daily_top5": [
