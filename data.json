@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T15:33:33Z",
+  "last_updated": "2026-12-22T15:37:55Z",
   "poland": [
     {
       "title": "Prezydent podpisał nowelizację ustawy refundacyjnej. \"Nasz kraj potrzebuje wsparcia produkcji polskich API\" - Puls Medycyny",
@@ -96,6 +96,14 @@
       "source": "Termedia",
       "confirmed_by": 1,
       "summary": "ODDZIAŁ ANESTEZJOLOGII I INTENSYWNEJ TERAPII - artykuły i informacje Termedia."
+    },
+    {
+      "title": "ODPOWIEDZIALNOŚĆ PODMIOTU LECZNICZEGO - artykuły i informacje - Termedia",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zYS05Z0xiUGpMS1hadzRRT1BRREc2U25ZY2ZtUERxaGE0a2FiZDFYZXU4OFpQU3E5aUo3UEF0eHYtUDNNaXdOempsa2hLeWNvUVliTXIxTkxpRHZjNHVqRVpaTUhaazhGRGNNZVZwbGtxSTlpOGJfc2dtTQ?oc=5",
+      "date": "2026-12-22T13:35:04Z",
+      "source": "Termedia",
+      "confirmed_by": 1,
+      "summary": "ODPOWIEDZIALNOŚĆ PODMIOTU LECZNICZEGO - artykuły i informacje Termedia."
     },
     {
       "title": "MAKSYMALNA DAWKA LEKU - artykuły i informacje - Termedia",
@@ -392,14 +400,6 @@
       "source": "Puls Medycyny",
       "confirmed_by": 1,
       "summary": "Większa skuteczność, mniejsza toksyczność terapii. Przełomy w hematologii w 2026 roku Puls Medycyny."
-    },
-    {
-      "title": "Główny Inspektor Sanitarny o aktualnej sytuacji epidemiologicznej w kraju - Gov.pl",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTThWeTBlcU5hMnNaQXAxQVlDRk90R1B3OGxGLVotVTQ5YmtXN2hTRHNENzUtdmN5TGtjdERLMk9MQ1JtNk9VWmFGZEZyUmlvQ2VMT3BoQ1dQTWZGTWZ5RGtDbEZiTnZjUTFmREdOY3doQ2pjc25xaVI1TllvQVROdFVlTHlQaTVXX3VYa212UHY0U082UmJWWklOR1hvUTBOS3c?oc=5",
-      "date": "2026-12-22T11:03:39Z",
-      "source": "Ministerstwo Zdrowia RP",
-      "confirmed_by": 1,
-      "summary": "Główny Inspektor Sanitarny o aktualnej sytuacji epidemiologicznej w kraju Gov.pl."
     }
   ],
   "world": [
@@ -1778,20 +1778,20 @@
       "summary": "Study Details | NCT08004308 | Multi-center Clinical Efficacy Study of Hematoma Evacuation Surgery With Selective Preservation of Bone Flap for Acute Massive Cerebral Hemorrhage in Cerebral Herniation Patients. ClinicalTrials.gov."
     },
     {
-      "title": "Study Details | NCT08005179 | Smoking and Nicotine Use After Discharge From a Mental Health Hospital - ClinicalTrials.gov",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zSHFRMjhJQXVMLUZoREpJSmwxTmd2Y0VSeTNTdVFKbEZQX2xEbkJYWWVMSUxWcHlMMzV5SG56S0VwbVNSdW1SeFN2N2hxanFZUy1ubjV6MA?oc=5",
-      "date": "2026-12-22T05:55:22Z",
-      "source": "ClinicalTrials.gov",
-      "confirmed_by": 1,
-      "summary": "Study Details | NCT08005179 | Smoking and Nicotine Use After Discharge From a Mental Health Hospital ClinicalTrials.gov."
-    },
-    {
       "title": "Study Details | NCT08004542 | Experiences and Feelings of Family Members Facing Infective Endocarditis (IE) - ClinicalTrials.gov",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSTm11OEI2WW5id1hqUTlJbXQ1N1UwcEVhdjdfcUJLbk0wXzNyYWJBM29Rcm9TVFVuc1hUZjFoeGtCVWJmdGdLMUMtZE1yZG95cG9Xd0xFZw?oc=5",
       "date": "2026-12-22T05:55:22Z",
       "source": "ClinicalTrials.gov",
       "confirmed_by": 1,
       "summary": "Study Details | NCT08004542 | Experiences and Feelings of Family Members Facing Infective Endocarditis (IE) ClinicalTrials.gov."
+    },
+    {
+      "title": "Study Details | NCT08005179 | Smoking and Nicotine Use After Discharge From a Mental Health Hospital - ClinicalTrials.gov",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zSHFRMjhJQXVMLUZoREpJSmwxTmd2Y0VSeTNTdVFKbEZQX2xEbkJYWWVMSUxWcHlMMzV5SG56S0VwbVNSdW1SeFN2N2hxanFZUy1ubjV6MA?oc=5",
+      "date": "2026-12-22T05:55:22Z",
+      "source": "ClinicalTrials.gov",
+      "confirmed_by": 1,
+      "summary": "Study Details | NCT08005179 | Smoking and Nicotine Use After Discharge From a Mental Health Hospital ClinicalTrials.gov."
     },
     {
       "title": "Study Details | NCT08004737 | Injectable Gel for Moderate to Severe Horizontal Neck Lines in Adults - ClinicalTrials.gov",
@@ -1890,6 +1890,14 @@
       "summary": "Study Details | NCT08006037 | Neuromodulatory Effects of Transcutaneous Spinal Cord Stimulation on Neuropathic Pain After Spinal Cord Injury: Identification of Brain-Pain Modulation Biomarkers Using Explainable AI ClinicalTrials.gov."
     },
     {
+      "title": "Ketamine Versus Dexmedetomidine to Tolerate Noninvasive Ventilation in COPD Patients (KIND-COP) - ClinicalTrials.gov",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsaTlFcU1TN2tXczhZVkhSRk9CSlR4d0NJdHRIZUl1enhHYU4xTHBKb0kxcEVyRkJULUFjRkxCazVkcWZHSzJSUllyU1ZMODcxcWZLNjRGdw?oc=5",
+      "date": "2026-12-22T05:54:08Z",
+      "source": "ClinicalTrials.gov",
+      "confirmed_by": 1,
+      "summary": "Ketamine Versus Dexmedetomidine to Tolerate Noninvasive Ventilation in COPD Patients (KIND-COP) ClinicalTrials.gov."
+    },
+    {
       "title": "Study Details | NCT08004711 | CV-SQuISH-IP: Solving the Question of Inflammation or Sepsis Hastily - In Patient - ClinicalTrials.gov",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Ob2xLRE5LY1hsdnlvTGQ4V1plYkpvTllERDZGdGpBQkNxb2huTS16X1ZhbjVhclAzOEtoZ0VDSFRtamZUVWFCaTdhMlYteDFqckdtQ3BXWQ?oc=5",
       "date": "2026-12-22T05:54:08Z",
@@ -1898,20 +1906,28 @@
       "summary": "Study Details | NCT08004711 | CV-SQuISH-IP: Solving the Question of Inflammation or Sepsis Hastily - In Patient ClinicalTrials.gov."
     },
     {
-      "title": "Effects of Tissue Flossing on Hamstring Strength After Repeated Sprints in Young Soccer Players (FLOSS-NB) - ClinicalTrials.gov",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5U0N5eWJ0VUR4dkUxU05vYkZWY2ZnVEVHUTFGU1lrZTBWdGJqUWR1SDZVcF9pbjZ3d0lTdjV3QWMzeFdpX3lzRklFTjVMSkVGQkRHVlZyYw?oc=5",
-      "date": "2026-12-22T05:53:47Z",
-      "source": "ClinicalTrials.gov",
-      "confirmed_by": 1,
-      "summary": "Effects of Tissue Flossing on Hamstring Strength After Repeated Sprints in Young Soccer Players (FLOSS-NB) ClinicalTrials.gov."
-    },
-    {
       "title": "Acute Effects of Warm-Up Protocols on Temperature, Joint Flexibility and Performance in Gymnastics - ClinicalTrials.gov",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDS3RXWHN2YnZDbk5lcjNOaVN6YU9yeE9fWGt5X2VsODItbjE4OHJqYkl4dkRtVWhEajZjZnlsRkhkaDh6Q0tFSlZRZzgxbGFKUDFZbndybw?oc=5",
       "date": "2026-12-22T05:53:47Z",
       "source": "ClinicalTrials.gov",
       "confirmed_by": 1,
       "summary": "Acute Effects of Warm-Up Protocols on Temperature, Joint Flexibility and Performance in Gymnastics ClinicalTrials.gov."
+    },
+    {
+      "title": "Prediction Model for Futile Recanalization After Mechanical Thrombectomy in Acute Ischemic Stroke - ClinicalTrials.gov",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSX3d4SjFoXzRlQmhyNTlvUk0wc21taWVNVDJ3UFhURlhIeF9aNk5EWi01M1VhOGNvRmZMRkV5NnV2djBfc3dyOFA4bEFuRVh0bHpNRXFVcw?oc=5",
+      "date": "2026-12-22T05:53:47Z",
+      "source": "ClinicalTrials.gov",
+      "confirmed_by": 1,
+      "summary": "Prediction Model for Futile Recanalization After Mechanical Thrombectomy in Acute Ischemic Stroke ClinicalTrials.gov."
+    },
+    {
+      "title": "Effects of Tissue Flossing on Hamstring Strength After Repeated Sprints in Young Soccer Players (FLOSS-NB) - ClinicalTrials.gov",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5U0N5eWJ0VUR4dkUxU05vYkZWY2ZnVEVHUTFGU1lrZTBWdGJqUWR1SDZVcF9pbjZ3d0lTdjV3QWMzeFdpX3lzRklFTjVMSkVGQkRHVlZyYw?oc=5",
+      "date": "2026-12-22T05:53:47Z",
+      "source": "ClinicalTrials.gov",
+      "confirmed_by": 1,
+      "summary": "Effects of Tissue Flossing on Hamstring Strength After Repeated Sprints in Young Soccer Players (FLOSS-NB) ClinicalTrials.gov."
     },
     {
       "title": "Study Details | NCT08005270 | Correct Placement Evaluation of 3 Types SGA - ClinicalTrials.gov",
@@ -1984,22 +2000,6 @@
       "source": "ClinicalTrials.gov",
       "confirmed_by": 1,
       "summary": "Study Details | NCT08005335 | Intraperitoneal Bupivacaine for Shoulder-Tip Pain After Laparoscopic Cholecystectomy ClinicalTrials.gov."
-    },
-    {
-      "title": "Study Details | NCT08005062 | Long-term Outcomes of the CH-VAD in Advanced Heart Failure. - ClinicalTrials.gov",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pT1IwRkVCUm01ZzJxRHlZNUt6Q3phazFDM3lKUlZwcFFjRDBudWJKVGxTMjdSa1FrQnZubFQxZm9XTE41T2paRzVZdElmUWpoVlM3X1R1cw?oc=5",
-      "date": "2026-12-22T05:53:33Z",
-      "source": "ClinicalTrials.gov",
-      "confirmed_by": 1,
-      "summary": "Study Details | NCT08005062 | Long-term Outcomes of the CH-VAD in Advanced Heart Failure. ClinicalTrials.gov."
-    },
-    {
-      "title": "Study Details | NCT08005153 | ILM Peeling Versus No Peeling in Macula-On Diabetic Tractional Retinal Detachment - ClinicalTrials.gov",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zSGQ3aUJzeG1vMzlUMGd5WGZCVmhkY3VNYVBOclBELUZpYm4weW1FTWJ2ZWd5UjRLQjN3TXdDYWxzdm5rV2ZjRVBXMTdRWl85TkVHc2N0RQ?oc=5",
-      "date": "2026-12-22T05:53:28Z",
-      "source": "ClinicalTrials.gov",
-      "confirmed_by": 1,
-      "summary": "Study Details | NCT08005153 | ILM Peeling Versus No Peeling in Macula-On Diabetic Tractional Retinal Detachment ClinicalTrials.gov."
     }
   ],
   "pharma_market": [
@@ -2042,6 +2042,22 @@
       "source": "Endpoints News",
       "confirmed_by": 1,
       "summary": "Merck, Moderna could get first mRNA cancer vaccine approval next summer Endpoints News."
+    },
+    {
+      "title": "Premarket Approval - PMA - U.S. Food and Drug Administration (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSGJUUUdWbUl6aGdwM3p1MGVnd21fbWt4R1RmSWdLWjVJbjBaakFiMWotQUZKd1FKME9JQU9NUXA0UFp1M3JuMTVOdzB6ajE1Z28zcHRvR1VBUGtUVDk3cnBoQnRLVEF4Vm9hTW9VWEQxc3ozcGRyUHN0UjRjRzZiSVBMek1DUjlCdEJOZFN5MXEtYlBEdjVWdGpNa1dET3JZc1Rxa2tGcl91UkhiU3hGWVZFcjUtR0NNd0tVb3loRm4?oc=5",
+      "date": "2026-12-22T11:07:44Z",
+      "source": "FDA Drug News",
+      "confirmed_by": 1,
+      "summary": "Premarket Approval - PMA U.S. Food and Drug Administration (.gov)."
+    },
+    {
+      "title": "Premarket Approval - PMA - U.S. Food and Drug Administration (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdFBhbGdpM0o3MHFDMUFaandfYWhZVnJxU2I5RFc2N1BsWWNyRTU2c3R4ajlMcWJTTU9JRHRxSkxOTGg1X1p3MUpkb0NUY1pLVGI2MEQxLUtmV2ktOGgxVmZkczkzd3kyNl8wdFAyMzEyNlkyR19SenlBaG9ZV2ttVHpLakVqemtqa3pJaEhOMkhkTmpTY0N6TUFZS1hhMFAzNm9HUElBVkxweThrR2EzUloyM3AxU01XeUo3Rk05UUM?oc=5",
+      "date": "2026-12-22T10:59:13Z",
+      "source": "FDA Drug News",
+      "confirmed_by": 1,
+      "summary": "Premarket Approval - PMA U.S. Food and Drug Administration (.gov)."
     },
     {
       "title": "Regulatory Impact Analysis - U.S. Food and Drug Administration (.gov)",
@@ -2386,22 +2402,6 @@
       "source": "Drugs.com",
       "confirmed_by": 1,
       "summary": "\"150 g220\" Pill Images Drugs.com."
-    },
-    {
-      "title": "\"97 h\" Pill Images - Drugs.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUM2taeThGbGJ5RGVJMWxWdWFLc2N4M1F5Szc0X0ZCdzg0V21JOUgtbzlXRXNCSHJqNVFpeEJhd3lDR21QbGJudU1rUHhDM3pvUWJjYm5pTVI3MTA?oc=5",
-      "date": "2026-12-22T01:37:25Z",
-      "source": "Drugs.com",
-      "confirmed_by": 1,
-      "summary": "\"97 h\" Pill Images Drugs.com."
-    },
-    {
-      "title": "\"150 G220\" Pill Images - Drugs.com",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XRVk2Y1FPNVFleFcxLVQxRVF3RG5hdTY5VHVZZ0NHMlI3TWRwcUx5dHdyUllETkFKV0xmUDJDSk5iS0lQU3N3UkUtZG5qY0ZqRlZrY1dGNWo1VW1CMGp6bkp0MA?oc=5",
-      "date": "2026-12-22T01:29:30Z",
-      "source": "Drugs.com",
-      "confirmed_by": 1,
-      "summary": "\"150 G220\" Pill Images Drugs.com."
     }
   ],
   "critical_alerts": [
