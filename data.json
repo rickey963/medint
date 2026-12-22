@@ -1,6 +1,14 @@
 {
-  "last_updated": "2026-12-22T08:20:48Z",
+  "last_updated": "2026-12-22T08:24:55Z",
   "poland": [
+    {
+      "title": "Sezon infekcyjny nabiera tempa. GIS informuje o wzroście zachorowań na COVID-19 i grypę - Alert Medyczny",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOajBtZ0R5cDljMWx5VXpTdkN6QWJIU29GS0xDeVg2OFd2SkZ4dmxlLXNKdFlUbkpZVmRhZURYa3dXanAyVjM0NURSTmVVV0s4bDVoY2V2cUt5SW0yRXoyQ2stekE4Wnd2X3d3Z3RPakp0Y2ZoZUY0cFF0ZEdXbU0yZmx2aGNpcEV5WTFKZnJYQkNiRlZHTnRLSUM0aVZkZXlJTUFkQ3hoem5rLW5qZzAtM2l3?oc=5",
+      "date": "2026-12-22T08:18:00Z",
+      "source": "alertmedyczny.pl",
+      "confirmed_by": 1,
+      "summary": "Sezon infekcyjny nabiera tempa. GIS informuje o wzroście zachorowań na COVID-19 i grypę Alert Medyczny."
+    },
     {
       "title": "Medycyna tabelkowa zamiast sztuki - Z kraju - Kurier - Medycyna Praktyczna",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pcF9McnNaWmk0SUpBWlR4NW5yaWdRNkNzYjlYS0lmQWN6WnpDYUZCQWJWamx2ZjRwczlJdm1yZXBKUHktUmt5THZLUDhieUxkQzEwd0g5QjZORUczdkhIUldJcWRIUGpBRElBUWN0bUlXc0k?oc=5",
@@ -392,14 +400,6 @@
       "source": "Termedia",
       "confirmed_by": 1,
       "summary": "SZCZEP GRYPY YAMAGATA - artykuły i informacje Termedia."
-    },
-    {
-      "title": "COVID-19 w natarciu. GIS: mamy falę zachorowań, na którą nakłada się początek fali grypy - Puls Medycyny",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSWpMNDRINVlneHVzd0FXdjNVaUxnTWVHYmZvblY1OHJDVXk3aUZKODlZODJFQ3lGU3hMZ3psY0ZHcVBIb2VKYkpseE5mUGxQNWNCbFRBaXk5SDZoWWtwMVRvSTJqT1dQN0FnUm5hS0dtVmlMaURJMFAwSGl1ZDRBX3R3dGxyUVZhTnk3eUI5Mktrbkw1S2hyMmZhRVYtM3hydnB5Qm5qcDBHaC01TGphZm1RMTFnc2lXNm41dWU2b1NiVjItUXQzNmloZ2doZXhk?oc=5",
-      "date": "2026-12-21T17:09:00Z",
-      "source": "Puls Medycyny",
-      "confirmed_by": 1,
-      "summary": "COVID-19 w natarciu. GIS: mamy falę zachorowań, na którą nakłada się początek fali grypy Puls Medycyny."
     }
   ],
   "world": [
@@ -810,7 +810,7 @@
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTOF9yVFdhVFJIRWhSalF6dm44WmFrWW1RVF9UNkdmekEzbHFVbnJTUVlQRnhzRjAyRy1jX2ZUNnlFd2VXQXZzbVVDcUlZcmw2b055S1FqQ21saGZxdEE?oc=5",
       "date": "2026-12-22T03:27:05Z",
       "source": "CDC (rekomendacje)",
-      "confirmed_by": 5,
+      "confirmed_by": 4,
       "summary": "Increasing Domestic Transmission of Clade Ib Monkeypox Virus in the United States Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
@@ -1224,6 +1224,14 @@
       "summary": "Increasing Domestic Transmission of Clade Ib Monkeypox Virus in the United States Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
+      "title": "WHO Regional Office for Europe Antimicrobial Medicines Consumption (AMC) Network - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82MS1EeXBBaXl1VGR0VGgwdXdRTGxqT0NzNldsVjc5VU9Yai1qNmdSMDBDZWEwUjNuSU5vMVJNZG1mS3o5a3ZFYzBQR1ZZMVlzX1E?oc=5",
+      "date": "2026-12-22T01:39:16Z",
+      "source": "WHO Disease Outbreak News",
+      "confirmed_by": 1,
+      "summary": "WHO Regional Office for Europe Antimicrobial Medicines Consumption (AMC) Network World Health Organization (WHO)."
+    },
+    {
       "title": "Increasing Domestic Transmission of Clade Ib Monkeypox Virus in the United States - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQYXZrZEVDa3k1M1FYSVl4cENnZ1dIU1RnbmtwRkh2VnZLajdvNk50andOdHcwYmJXdDgtVTJyM1BqV3ZBeW9IOGFvbnJ6djBRaFpPc1BGdkRpNnFpZjBaMFpydENNZ1FDSnNwTndqbGk0WkhVZEhGeUg2Z3NUZllheTBEejIxZ2xhbkNoNklUNzdISFdfM1c3d2pHejFvNGZaYXFWREhoUVlJa0loY2d4Zms2RE9DcmkzR1BnaEU0VkZPRF9YUDhOeElQR1ZUWTNrNUpJMU9aYWFqZ1lNcXJ5aHZweWRDaXdRZU9HRHlpTkVlRTdVODhyV1NR?oc=5",
       "date": "2026-12-22T00:01:51Z",
@@ -1238,6 +1246,14 @@
       "source": "ECDC",
       "confirmed_by": 3,
       "summary": "Overview of respiratory virus epidemiology in the EU/EEA, week 50, 2026 European Centre for Disease Prevention and Control (ECDC)."
+    },
+    {
+      "title": "2026 WHO Global Vaccine Market Report - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaE5SUTBPa1piaFhQME5aejNNOHF6SlRxM0hLMnhzUGNFazNVekNkVUJJMFA5ZjU5djc5WGxkbDNjTFR1VzA4eE5pQ1EwdG1uamdjNzZxZTBMOW9lczRTMmowWGZ0YmtxWnFnQTc0YTRKeXhScmdneWk1TnE2YnpvS1F6bw?oc=5",
+      "date": "2026-12-21T22:07:45Z",
+      "source": "WHO Disease Outbreak News",
+      "confirmed_by": 1,
+      "summary": "2026 WHO Global Vaccine Market Report World Health Organization (WHO)."
     },
     {
       "title": "Reorienting maternal and newborn health services around continuity, quality and collaboration: transitioning to midwifery models of care: policy brief - World Health Organization (WHO)",
@@ -1590,25 +1606,17 @@
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "Nipah virus infection World Health Organization (WHO)."
-    },
-    {
-      "title": "Implementing fiscal and pricing policies to promote healthy diets - World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6a3VJREFjM0hJZ3RzbHBqc3d2cm9WdHFxZTlfSTczN0ZEblg1Z01DWnNmTFZFYWdjUU0yaUhweTZXZ2lyeXZ2Y1Fob0pwM0pvVVE?oc=5",
-      "date": "2026-12-19T13:27:10Z",
-      "source": "WHO Disease Outbreak News",
-      "confirmed_by": 1,
-      "summary": "Implementing fiscal and pricing policies to promote healthy diets World Health Organization (WHO)."
-    },
-    {
-      "title": "Nipah virus infection - India - World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaNENlSUhMdGs1MlFRWkx3V29hZllMbk9keEQwTEtwX05MbVpFd1Z1bWhObmNGaHlLLUxJakp2VGNvNUdjZFNfVDBoUkNEanBGVkd3QjJrSEJBZXgwZExjWnZTS2poT3VRUzdxc2QwSnhXSjNveWNLUWxR?oc=5",
-      "date": "2026-12-19T12:59:40Z",
-      "source": "WHO Disease Outbreak News",
-      "confirmed_by": 1,
-      "summary": "Nipah virus infection - India World Health Organization (WHO)."
     }
   ],
   "clinical_trials": [
+    {
+      "title": "Hiperosmolality Following Cardiopulmonary Bypass - Pathogenesis and Affecting Factors. - ClinicalTrials.gov",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Mb2l0STVIa1pYTW10aEdVcG5KaVJkVmhuaE5CNHhadTFLS3V2NjVfOVlCMlktNGZxTUlzaXlKYV9WV1VOWXU4M1hOMU85YW1wWmlDb2tDTQ?oc=5",
+      "date": "2026-12-22T05:57:21Z",
+      "source": "ClinicalTrials.gov",
+      "confirmed_by": 1,
+      "summary": "Hiperosmolality Following Cardiopulmonary Bypass - Pathogenesis and Affecting Factors. ClinicalTrials.gov."
+    },
     {
       "title": "Study Details | NCT08004360 | A Study of Balance During Turns for Adults With Parkinson's Disease - ClinicalTrials.gov",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80d2pBMkNtU191RVk3dndqMm1HQXduaG9GakpYSFdXMjlVRHBnYjV3RTR6S2xPOXZvUldjUEpIUE9OTEd1cm95OTA4SW5jZG9qenN5clR0bw?oc=5",
@@ -1640,6 +1648,14 @@
       "source": "ClinicalTrials.gov",
       "confirmed_by": 1,
       "summary": "Clinical Outcomes of Crosslinked Hyaluronate Canalicular Gel Occlusive Device for Dry Eye Disease ClinicalTrials.gov."
+    },
+    {
+      "title": "Study Details | NCT08005270 | Correct Placement Evaluation of 3 Types SGA - ClinicalTrials.gov",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FUTBkUTlBUW5jaDg3R2p4Ynd2blkyS0Z5SDg2QThMazVZNFFLRTFuMFpXdmd2cUFWN3owTHVWNDZXV2pUQ3JwbFN0Yy1vVFd1ejF6ZFN0OA?oc=5",
+      "date": "2026-12-22T05:53:46Z",
+      "source": "ClinicalTrials.gov",
+      "confirmed_by": 1,
+      "summary": "Study Details | NCT08005270 | Correct Placement Evaluation of 3 Types SGA ClinicalTrials.gov."
     },
     {
       "title": "Study Details | NCT08005062 | Long-term Outcomes of the CH-VAD in Advanced Heart Failure. - ClinicalTrials.gov",
@@ -2272,12 +2288,12 @@
       "summary": "Middle East respiratory syndrome (MERS) World Health Organization (WHO)."
     },
     {
-      "title": "Increasing Domestic Transmission of Clade Ib Monkeypox Virus in the United States - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTOF9yVFdhVFJIRWhSalF6dm44WmFrWW1RVF9UNkdmekEzbHFVbnJTUVlQRnhzRjAyRy1jX2ZUNnlFd2VXQXZzbVVDcUlZcmw2b055S1FqQ21saGZxdEE?oc=5",
-      "date": "2026-12-22T03:27:05Z",
-      "source": "CDC (rekomendacje)",
-      "confirmed_by": 5,
-      "summary": "Increasing Domestic Transmission of Clade Ib Monkeypox Virus in the United States Centers for Disease Control and Prevention | CDC (.gov)."
+      "title": "WHO Regional Office for Europe Antimicrobial Medicines Consumption (AMC) Network - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82MS1EeXBBaXl1VGR0VGgwdXdRTGxqT0NzNldsVjc5VU9Yai1qNmdSMDBDZWEwUjNuSU5vMVJNZG1mS3o5a3ZFYzBQR1ZZMVlzX1E?oc=5",
+      "date": "2026-12-22T01:39:16Z",
+      "source": "WHO Disease Outbreak News",
+      "confirmed_by": 1,
+      "summary": "WHO Regional Office for Europe Antimicrobial Medicines Consumption (AMC) Network World Health Organization (WHO)."
     },
     {
       "title": "Middle East respiratory syndrome (MERS) - World Health Organization (WHO)",
