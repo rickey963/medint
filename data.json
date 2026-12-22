@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T10:14:33Z",
+  "last_updated": "2026-12-22T10:18:49Z",
   "poland": [
     {
       "title": "Białystok – „Śniadecja” doposaża poradnie - Z kraju - Kurier - Medycyna Praktyczna",
@@ -404,6 +404,14 @@
   ],
   "world": [
     {
+      "title": "American Cancer Society recommends prostate cancer screening - Substack",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sXzRoUW5UUHdPOW9VOWxQU2dFUm5yVkltdWx6VUVIMS04YkxPRVN6NGxZTE9QdVFTSXJUdGlVbjF5bjhHYm9mNHh3anIxTWxNVks4VWdDUnFwQUFCUVFXNVZlQnFHY1lPall3WTR0Mk0td21vOG9KbWk2cml5Zms?oc=5",
+      "date": "2026-12-22T10:04:58Z",
+      "source": "Cochrane Library",
+      "confirmed_by": 1,
+      "summary": "American Cancer Society recommends prostate cancer screening Substack."
+    },
+    {
       "title": "Diabetes & Endocrinology - Medscape",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1nX1NITXNTYVB0UTU3QW5aQkxEWU8zby16MGdCMkIxeXdUNDVGZlhRV19CM0k4SF9aZ1hFUm1yNkcyWGVvREVLUjRDUUdxRnVLRHpxeUNGRVlFUlE?oc=5",
       "date": "2026-12-22T09:53:10Z",
@@ -794,14 +802,6 @@
       "source": "The BMJ",
       "confirmed_by": 1,
       "summary": "Ophthalmology in a multi-omics era BMJ Open Ophthalmology."
-    },
-    {
-      "title": "NIH launches first long Covid drug trial for young people - STAT",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdFhNci12RzNYa1pKZHVIaU9SUl9RV2tUUFJPNWdWRHBzaU9jYTMyUTIzSElvYTF3U0tMS2VNdVFmbDdqQlllNWh2THpzTm92NUlCTzhVWlVSbjBVM1lwaG95dVFJUTZBYVB2VGJELVduQ3ltb1hlU1dwTjRNY2t2RlZRLUhCSVRzR0xVUFYxS2NEMklKSmc?oc=5",
-      "date": "2026-12-21T18:39:38Z",
-      "source": "STAT News",
-      "confirmed_by": 1,
-      "summary": "NIH launches first long Covid drug trial for young people STAT."
     }
   ],
   "guidelines": [
@@ -1020,14 +1020,6 @@
       "source": "ESC (kardiologia)",
       "confirmed_by": 1,
       "summary": "How does the ESC manage Conflicts of Interest (COI)? European Society of Cardiology."
-    },
-    {
-      "title": "5 Recommendations for research | Guidance assessment consultation document for Artificial intelligence (AI) technologies to assist histopathology review of biopsies for suspected prostate cancer | Artificial intelligence (AI) technologies to assist histopathology - NICE website",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE45aUREcmlESDlFdFE3SDExSzR2aXZsNUhRSHB6MEthdE5aVkVDeGp5RW5kUUJONVJrZGUxM2I1YVNQbFBxaWZqbXJJamI1bmRMT2RUak9TeEE3YTljZUl5SVNEY0YybEJqZHgzcVpiTjdQbU9lTmtjWTFraDZfUQ?oc=5",
-      "date": "2026-12-19T03:27:30Z",
-      "source": "NICE",
-      "confirmed_by": 1,
-      "summary": "5 Recommendations for research | Guidance assessment consultation document for Artificial intelligence (AI) technologies to assist histopathology review of biopsies for suspected prostate cancer | Artificial intelligence (AI) technologies to assist histopathology NICE website."
     },
     {
       "title": "FAQ: How should pediatricians manage UTIs under new AAP guidance? - Contemporary Pediatrics",
@@ -1682,6 +1674,14 @@
       "summary": "Study Details | NCT08004308 | Multi-center Clinical Efficacy Study of Hematoma Evacuation Surgery With Selective Preservation of Bone Flap for Acute Massive Cerebral Hemorrhage in Cerebral Herniation Patients. ClinicalTrials.gov."
     },
     {
+      "title": "Study Details | NCT08004542 | Experiences and Feelings of Family Members Facing Infective Endocarditis (IE) - ClinicalTrials.gov",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSTm11OEI2WW5id1hqUTlJbXQ1N1UwcEVhdjdfcUJLbk0wXzNyYWJBM29Rcm9TVFVuc1hUZjFoeGtCVWJmdGdLMUMtZE1yZG95cG9Xd0xFZw?oc=5",
+      "date": "2026-12-22T05:55:22Z",
+      "source": "ClinicalTrials.gov",
+      "confirmed_by": 1,
+      "summary": "Study Details | NCT08004542 | Experiences and Feelings of Family Members Facing Infective Endocarditis (IE) ClinicalTrials.gov."
+    },
+    {
       "title": "Study Details | NCT08006349 | Inspiratory Muscle Weakness in Parkinson's Disease - ClinicalTrials.gov",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4NU9VQnZxR0UtV2lua09qNl9xNWFQNnB4bk1qRm8ybXZmalFpVUdJOG5BYkJ3Sm0yN1JBdGx1ZlMwUHlVRV92QkFxcmctVnRkbjAycGtDNA?oc=5",
       "date": "2026-12-22T05:54:42Z",
@@ -1690,20 +1690,20 @@
       "summary": "Study Details | NCT08006349 | Inspiratory Muscle Weakness in Parkinson's Disease ClinicalTrials.gov."
     },
     {
-      "title": "Study Details | NCT08006258 | Pharmacokinetics of Sulforaphane After a Single Dose of a Sulforaphane Precursor Nutritional Supplement in Healthy Adults - ClinicalTrials.gov",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SbTdGV3NiOUU3eThxbGJpUjB4N0hGTGpDQm41UVNoVjZwQ0JQZUNaemx1UGZDTktQa2trVk9ycnE3STRMOGhXOWVibXJPZWdsd0Y1dVBmdw?oc=5",
-      "date": "2026-12-22T05:54:35Z",
-      "source": "ClinicalTrials.gov",
-      "confirmed_by": 1,
-      "summary": "Study Details | NCT08006258 | Pharmacokinetics of Sulforaphane After a Single Dose of a Sulforaphane Precursor Nutritional Supplement in Healthy Adults ClinicalTrials.gov."
-    },
-    {
       "title": "Study Details | NCT08005348 | The Role of Psychobiotics in Chronic Pain Management - ClinicalTrials.gov",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmVElCM2ZZX0ZoVlNmQ2JDd2hlZFFMQkZqX0kwYXk3bE91aWN1ODNZLWg4QUtyQV9zUUxkSU5RWVlzZ0ZQWDhPbWJFdXMwaVNEVWxmNXNvWQ?oc=5",
       "date": "2026-12-22T05:54:35Z",
       "source": "ClinicalTrials.gov",
       "confirmed_by": 1,
       "summary": "Study Details | NCT08005348 | The Role of Psychobiotics in Chronic Pain Management ClinicalTrials.gov."
+    },
+    {
+      "title": "Study Details | NCT08006258 | Pharmacokinetics of Sulforaphane After a Single Dose of a Sulforaphane Precursor Nutritional Supplement in Healthy Adults - ClinicalTrials.gov",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SbTdGV3NiOUU3eThxbGJpUjB4N0hGTGpDQm41UVNoVjZwQ0JQZUNaemx1UGZDTktQa2trVk9ycnE3STRMOGhXOWVibXJPZWdsd0Y1dVBmdw?oc=5",
+      "date": "2026-12-22T05:54:35Z",
+      "source": "ClinicalTrials.gov",
+      "confirmed_by": 1,
+      "summary": "Study Details | NCT08006258 | Pharmacokinetics of Sulforaphane After a Single Dose of a Sulforaphane Precursor Nutritional Supplement in Healthy Adults ClinicalTrials.gov."
     },
     {
       "title": "EEG Microstates and 7T MRI Brain Function Patterns in Migraine and Individualized rTMS Treatment Response - ClinicalTrials.gov",
@@ -1984,14 +1984,6 @@
       "source": "Applied Clinical Trials",
       "confirmed_by": 1,
       "summary": "From Human in the Loop to Human in Control Applied Clinical Trials Online."
-    },
-    {
-      "title": "Novartis’ ianalumab fails to meet primary endpoint in autoimmune trial - Clinical Trials Arena",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTlZjLXRIUW1jdnN5QjkyZXl6Zzhzb1p4NmJEMjZ3SUtSWk5BWXd0LTlGcVdUTmw3QzhMVmhkRnRFV1BXelJzOVdsYXdHcl9aN1RiR1BTTUtOUXRnaGdTbTJFY2xEN3hQX1Ewa3JBZ0hxWTNmaDJnRjk0RkRQVXJvcTJ3T0szTXVn?oc=5",
-      "date": "2026-12-21T11:03:51Z",
-      "source": "Clinical Trials Arena",
-      "confirmed_by": 1,
-      "summary": "Novartis’ ianalumab fails to meet primary endpoint in autoimmune trial Clinical Trials Arena."
     }
   ],
   "pharma_market": [
@@ -2055,6 +2047,14 @@
       "title": "Premarket Approval - PMA - U.S. Food and Drug Administration (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWUQ2LXZPTXdDV3B4UmZhTkpyR2N1TDVzSUN1Nnl2blJLeXFsWjEzbkE3NzNzeEMzXzB5Q3UwX1I5Q3JBZjBhRWMxZ3VRTGFrNmMwYlUtRXMtRHp0YU1EaU00d1dWMGkybHpOY1o0eHgwM1dib2hsZTJ0MEZ1VW9pclpuZnQyTlVtX2JRcWZ5QzNuNWVjanZJRDhoNlZSMklxOG5IazhYOHhlQ1RaZVhLVUZpc2JHdFlRTnFpYTE5Zmc?oc=5",
       "date": "2026-12-22T04:56:56Z",
+      "source": "FDA Drug News",
+      "confirmed_by": 1,
+      "summary": "Premarket Approval - PMA U.S. Food and Drug Administration (.gov)."
+    },
+    {
+      "title": "Premarket Approval - PMA - U.S. Food and Drug Administration (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRlcyNzY5RHpPYWY4THZIV3JFcTZoci1SWVZvQ0tWMTRuNFBwRXpOZEFKbWdrd3VCREVOU2EyQjZCTTctbG5GaWR2bTdIYXV3bkhuVTlaaHNpQjBGY2Z6b0lfMlRqcHZJQ0xhSjRjQ3EzdEZ0dXFXTWNXbHpOQjRvVFA1b0FXU3pWcEdwOXQ4SHFPUXpQeXRwcktSQUgwQkF0YzF4ZlFpQnlfZnV6QVRSYV9RMk9HMEc3Wl83SnpNdl8?oc=5",
+      "date": "2026-12-22T04:56:47Z",
       "source": "FDA Drug News",
       "confirmed_by": 1,
       "summary": "Premarket Approval - PMA U.S. Food and Drug Administration (.gov)."
@@ -2386,14 +2386,6 @@
       "source": "Drugs.com",
       "confirmed_by": 1,
       "summary": "\"674 o\" Pill Images Drugs.com."
-    },
-    {
-      "title": "FDA lays out Bayesian roadmap for using adult trial data to speed pediatric drug work - Endpoints News",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUVVhbjVjM0ZhYXJnTHVxdnVOYngyUHNNbUtUcDFQb21jRFRQVnBkX1d5NTlQMWdUWE93eElhVm9qTEZ4eEF6WnpaRFBRRHhUTG0yUlVFSUo4TDg1WUkxN1RVZVVqM21ILWdybmdPQXVwbXUybUhCSG9vSE1sdGpEUGtULVBqVkd3MGFnQklqcER5aEhV?oc=5",
-      "date": "2026-12-21T19:34:00Z",
-      "source": "Endpoints News",
-      "confirmed_by": 1,
-      "summary": "FDA lays out Bayesian roadmap for using adult trial data to speed pediatric drug work Endpoints News."
     }
   ],
   "critical_alerts": [
