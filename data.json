@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T09:29:52Z",
+  "last_updated": "2026-12-22T09:33:43Z",
   "poland": [
     {
       "title": "Prof. Sergiusz Jóźwiak we władzach PAN. Opracował strategię wczesnego leczenia padaczki u dzieci - PolitykaZdrowotna.com",
@@ -160,6 +160,14 @@
       "source": "alertmedyczny.pl",
       "confirmed_by": 1,
       "summary": "Leki GLP-1 a ryzyko uszkodzenia nerwu wzrokowego. Badanie ponad 900 tys. pacjentów Alert Medyczny."
+    },
+    {
+      "title": "Ewakuacja medyczna pacjentów z Ukrainy do Polski. Pierwszy raz zastosowano nową procedurę - Rynek Zdrowia",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRXVyRjZvTWZ5a19sQ051Qm5WYUU0UFJwV2V0NVNvZmFQYmZQT3pRUEhuTGRQRFhNLWVsVEZVY0ZKaHlUTjFGSFAwbm92Zm01V3VOWjlSaER5YkZNTThVNW1NcENucS1kRlktMDVJV1Fic2pXTUFsaWFyM0xUYTBPelBfRjNNc1VsRXpFdVdKOEZiMFM4YVlCX0YyWjNVWnh6T3lYYkpmZldNUjA4UWxzcktReERQS1FGUzk1TFh3YzlIVjNBanFjQjJNUFI0alNfb2lmNUpCSEx2eFcwZXhV?oc=5",
+      "date": "2026-12-22T06:02:00Z",
+      "source": "Rynek Zdrowia",
+      "confirmed_by": 1,
+      "summary": "Ewakuacja medyczna pacjentów z Ukrainy do Polski. Pierwszy raz zastosowano nową procedurę Rynek Zdrowia."
     },
     {
       "title": "Tyle stopni powinno być w sypialni. Wielu ustawia za wysoką temperaturę - Medonet",
@@ -392,14 +400,6 @@
       "source": "Medonet",
       "confirmed_by": 1,
       "summary": "Boże Narodzenie nie zawsze jest radosne. \"Presja świąt idealnych\" Medonet."
-    },
-    {
-      "title": "DMD: nowe leczenie w programie B.180. Co pacjenci i rodzice powinni wiedzieć? Zobacz webinar z ekspertami - PolitykaZdrowotna.com",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uQVBIUWppRzFXRk1RM09WNUtRR2VJaW5JMUc2Qmk3eVU1LXhiQ0V5ZURVYno2NmJvNkFmc3dyUWhyaFQzMUZObDJDaVIyMVl2Q2xMSnNteWMyQm9EV19yWjhpN3ZmMUdfLVVGSUMyTlVTblkt?oc=5",
-      "date": "2026-12-21T17:30:00Z",
-      "source": "Polityka Zdrowotna",
-      "confirmed_by": 1,
-      "summary": "DMD: nowe leczenie w programie B.180. Co pacjenci i rodzice powinni wiedzieć? Zobacz webinar z ekspertami PolitykaZdrowotna.com."
     }
   ],
   "world": [
@@ -1172,14 +1172,6 @@
       "source": "ESC (kardiologia)",
       "confirmed_by": 1,
       "summary": "Healthy diet, even with certain ultra-processed foods, linked to lower heart disease European Society of Cardiology."
-    },
-    {
-      "title": "Obwieszczenie Marszałka Sejmu Rzeczypospolitej Polskiej z dnia 1 września 2026 r. w sprawie ogłoszenia jednolitego tekstu ustawy o ochronie zdrowia przed następstwami używania tytoniu i wyrobów tytoniowych",
-      "url": "https://dziennikustaw.gov.pl/DU/2026/1214",
-      "date": "2026-12-14T08:00:00Z",
-      "source": "Dziennik Ustaw RP",
-      "confirmed_by": 1,
-      "summary": "Opublikowano w Dziennik Ustaw 2026, poz. 1214, z dniem ogłoszenia 2026-09-16."
     },
     {
       "title": "Guideline Weighs Evidence for Treating High-Risk Multiple Myeloma - Bioengineer.org",
@@ -1996,6 +1988,14 @@
       "summary": "Premarket Approval (PMA) U.S. Food and Drug Administration (.gov)."
     },
     {
+      "title": "Premarket Approval (PMA) - U.S. Food and Drug Administration (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNWkwRE9LeHk4d3ZnT3JxcTlKcXdPT2tlcEQ0OS1ueEQxSFZlUUJGakFteGpmNzQ0emlHNDQwbVY3M3lTTWNpU2lpdlJvSXJmWXVkQ2FpZ04tbTdMaFhmVVdTbV9QTGhMWWc4OGZsVi1RUW95V0xMTUdGYkM4dG9Pa1NjbGxOUQ?oc=5",
+      "date": "2026-12-22T04:57:32Z",
+      "source": "FDA Drug News",
+      "confirmed_by": 1,
+      "summary": "Premarket Approval (PMA) U.S. Food and Drug Administration (.gov)."
+    },
+    {
       "title": "Premarket Approval - PMA - U.S. Food and Drug Administration (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWUQ2LXZPTXdDV3B4UmZhTkpyR2N1TDVzSUN1Nnl2blJLeXFsWjEzbkE3NzNzeEMzXzB5Q3UwX1I5Q3JBZjBhRWMxZ3VRTGFrNmMwYlUtRXMtRHp0YU1EaU00d1dWMGkybHpOY1o0eHgwM1dib2hsZTJ0MEZ1VW9pclpuZnQyTlVtX2JRcWZ5QzNuNWVjanZJRDhoNlZSMklxOG5IazhYOHhlQ1RaZVhLVUZpc2JHdFlRTnFpYTE5Zmc?oc=5",
       "date": "2026-12-22T04:56:56Z",
@@ -2343,14 +2343,6 @@
       "title": "TPLC - Total Product Life Cycle - U.S. Food and Drug Administration (.gov)",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZVUxdm9HcWw2RHVfalNpR1E1aGdSU1RnNlFZbnh6Yzh3MkE2SXVXV19WWjNXVEptTGRDVTVDWmN4ZTEtRWpOdFE0ZjZzVmdMTXhTU1lOVWJaSjNTdzNDRXJ6am9kV3JfTnNWMWJXbFBJUkdnd3hlVmNuTy1kRWN4dzBTX0h6WlNfazVWdmVYdG1xMEFrV2xMNDN1d1Z3OVdEVmMwWXhqV0RYQkNVRlRwOFJKZTFzYzZiLW1uVGdyRzZYbnhzMU5fWVFGZGtxU1hwUXlGLWRWTnNHNFdFbVd6TA?oc=5",
       "date": "2026-12-21T18:12:43Z",
-      "source": "FDA Drug News",
-      "confirmed_by": 1,
-      "summary": "TPLC - Total Product Life Cycle U.S. Food and Drug Administration (.gov)."
-    },
-    {
-      "title": "TPLC - Total Product Life Cycle - U.S. Food and Drug Administration (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZTE0QjhsY0JOb282VGUwRlNfbVhlaVFIb3NfbWFuanV1UFE3WEwwaHBpbEpROE5TZF9BVGdvbmZiMEpIVlBfTkg3RG1fbndFSDVwaVlteXBwVmlycUpKb0ZXYnREeVZPYl9TS1F1cVQ1UWZpRzFvSWhlQ1JMR29xWXNqS2pVRXBHcUdiOVlvbEtNQ3QzaTN5VXlNZW1UVGNjYWpaX2g0Nzd1clJ0bXhjeGlWd2pHbXE4c21ZRU5tTHpkTkRkZ1pydXQtTURvbHpiTlJwY1M4RFZYUGl5a3hUTjV4Z1o2RUpiTDZOaGlyZEZYdl8tbVVFOElweHM?oc=5",
-      "date": "2026-12-21T18:00:57Z",
       "source": "FDA Drug News",
       "confirmed_by": 1,
       "summary": "TPLC - Total Product Life Cycle U.S. Food and Drug Administration (.gov)."
