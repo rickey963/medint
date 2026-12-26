@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T11:30:39Z",
+  "last_updated": "2026-12-26T11:34:02Z",
   "poland": [
     {
       "title": "Jak przechowywać żywność w domu? - Termedia",
@@ -94,7 +94,7 @@
       "url": "https://ezwm.nfz.gov.pl/",
       "date": "2026-12-26T06:24:58Z",
       "source": "Narodowy Fundusz Zdrowia",
-      "confirmed_by": 3,
+      "confirmed_by": 1,
       "summary": "System eZWM Narodowy Fundusz Zdrowia (NFZ)."
     },
     {
@@ -410,6 +410,14 @@
       "source": "The BMJ",
       "confirmed_by": 2,
       "summary": "Band 5 Speech and Language Therapist The BMJ."
+    },
+    {
+      "title": "Specialist Speech and Language Therapist - The BMJ",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTWROZ1d6RnozNEE0Q1REODJCejZQYmt1MnFkS3NRdzVWRVVObGdRbUNpcTM2aVY0dXJvV3psNDI1ZmZuZDJhbDhZeXpjOFpRd1Rkek1aMDcyNG1lZkFkdTFyQXAxeHkwQ1B0aDk5UTNGaUt6Q1BsdllOZXRPWTA0NVdYS19QVDEwclJzNkdwamQyS01HSnlaY1dYdERTZVo4elZZTkg2VHc0b0lNUkJMWlhEVHVRUQ?oc=5",
+      "date": "2026-12-26T07:59:57Z",
+      "source": "The BMJ",
+      "confirmed_by": 1,
+      "summary": "Specialist Speech and Language Therapist The BMJ."
     },
     {
       "title": "Associate Director of Nursing for Education, Leadership and Management - The BMJ",
@@ -794,14 +802,6 @@
       "source": "The BMJ",
       "confirmed_by": 1,
       "summary": "Band 7 Clinical Specialist Occupational Therapist - Hereford job with Wye Valley NHS Trust (Health Careers) | 877107 The BMJ."
-    },
-    {
-      "title": "Transitional Care Nurse job with Royal Cornwall Hospitals NHS Trust (Health Careers) | 876093 - The BMJ",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVGQzQ3RCWVNORUlVSWZTMFRUVk9xSTl6VzlPYXRrRTBmOE5jT3lNU3BFTXNkN08tSFVrdS1sNE5FamwweGREd3Z1SFJWMEljS2xybWkySFBtd2xLMkd4X3hwRUlldThEMHJpcUxpRGV1TldVY0pSX3ptbHphWWEwUVZZcUhzSC1Cc18tNV9YcGJscHVsdU9NTHhyT2VwZHc?oc=5",
-      "date": "2026-12-24T20:03:07Z",
-      "source": "The BMJ",
-      "confirmed_by": 1,
-      "summary": "Transitional Care Nurse job with Royal Cornwall Hospitals NHS Trust (Health Careers) | 876093 The BMJ."
     }
   ],
   "guidelines": [
@@ -1326,46 +1326,6 @@
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "Notes for Media World Health Organization (WHO)."
-    },
-    {
-      "title": "CDC announces strategy to regain measles elimination status, but some say it doesn’t address the root cause - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWDE2UVRrYnJTMktjRmp0cTNRMXVXMDBIX1VZWF9CdlR1cHgyeFBnYldNNS0xajlJLVhMNF9nYXZpZ29mOHpsZGVma0JHWGl4dnlLSktFTk1MbnZWX000RTJkR2lCMlR1MzBjLUtaa05qWXgtYml0MUJsS2RhMkw2VW9UT21FZm9sVEl4TzEyM0N2NWg4dFJmNW5BT2RxMjFnZzVIWmVfSGRqbFN5MDFkRGlSY1Fpb0xxS0JMQkpfc01Gdw?oc=5",
-      "date": "2026-12-22T21:34:00Z",
-      "source": "CIDRAP",
-      "confirmed_by": 1,
-      "summary": "CDC announces strategy to regain measles elimination status, but some say it doesn’t address the root cause CIDRAP."
-    },
-    {
-      "title": "CDC warns mpox clade 1b is becoming predominant in US - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVDlwTVVmUDJuZjJBWWJZaTVCM0FXSE1rbG5DMFJvQ0IxSVMwTFNqNEZPQkRLanNYMDFXQ2ZiRVB3UFVQU1VMS21XNzkwQVJvMDRzdzRjcFNFcWlTTGJISkYwVlRtVDVjQzU3U3p3VHBScmlFWXZmOTJxWkN6S3VTX0JjYWdyQQ?oc=5",
-      "date": "2026-12-22T20:48:00Z",
-      "source": "CIDRAP",
-      "confirmed_by": 1,
-      "summary": "CDC warns mpox clade 1b is becoming predominant in US CIDRAP."
-    },
-    {
-      "title": "Large study links nearly 1,400 underlying diseases to higher risk of COVID death - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVdkV2ZOYWJSSm5KdWZwZTd3QmoyNWRCSjZQSG9uM0MzaS1CX1gyRXVPLS1wMHVnSkZ5Wm9ZVGExaUlXX0Q0aDRBWWNuZVQyMm9QSXBscldlOW4yTmdkX1p4Q2dYcU11MDJCQjlVOVNrZFlXZ3ZhQ3pCY1dtTnR2RXFoZW9wZWFPZWZyY01kNVVWclJYbWQ0dDl6Uk1kTGJLZVhGbG9JdmNmZmI3U2c?oc=5",
-      "date": "2026-12-22T17:28:00Z",
-      "source": "CIDRAP",
-      "confirmed_by": 1,
-      "summary": "Large study links nearly 1,400 underlying diseases to higher risk of COVID death CIDRAP."
-    },
-    {
-      "title": "Losing Max: A family shares how measles took their son's life, years after his infection - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVHl3WnBoQWVxX3BXYWlEemliWVZsS0ItMGluTnN6aGRndHRWczAxVlRpQ1plZWR6SHJhVXJzVXktYjhwcDlYNzZTd1N1aHl6Wmp0Z3RyNnhTR3RxcnRaM3NzZ0ZsaTU0X1FzTlNTRlJvYnhBNGU0RGt5R1UtOTVpTlM0V2VEQnRETWZqd2Rva09CSFZKQ3lVaFVJM3FFVVJ5ZFFZWUdsRVhIaHhueW9GWUVIWUZ3Zk9yVVE?oc=5",
-      "date": "2026-12-22T15:45:00Z",
-      "source": "CIDRAP",
-      "confirmed_by": 1,
-      "summary": "Losing Max: A family shares how measles took their son's life, years after his infection CIDRAP."
-    },
-    {
-      "title": "Almost half of UTIs in elderly are caused by superbugs, study suggests - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdml2SXVlZWJ3dEFkR3ZXU1h3aE1DVXd5b1RFQVZVSW84amZfQ3hldkdSQ2k2Uk4zODMyRkd1eVo0b3pXQVNPU2RRM29leHJ3bzBNWVNXeGVTdXRyYUhHYXFsb3RIVnNURDg2VUVsdDZHUFc5MFgzOTByR29keFZWbGYwMWlhT3l6Tm9QY1BRU05UZG05UjVFSmxwdmZrRUM2MHFrNm1mYTBQQXVIb3NxVUowRQ?oc=5",
-      "date": "2026-12-22T15:07:00Z",
-      "source": "CIDRAP",
-      "confirmed_by": 1,
-      "summary": "Almost half of UTIs in elderly are caused by superbugs, study suggests CIDRAP."
     }
   ],
   "clinical_trials": [
@@ -1892,14 +1852,6 @@
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "WHO Health Emergencies EPI-WIN webinar: Ebola virus disease preparedness and clinical management in the WHO European Region World Health Organization (WHO)."
-    },
-    {
-      "title": "CDC warns mpox clade 1b is becoming predominant in US - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVDlwTVVmUDJuZjJBWWJZaTVCM0FXSE1rbG5DMFJvQ0IxSVMwTFNqNEZPQkRLanNYMDFXQ2ZiRVB3UFVQU1VMS21XNzkwQVJvMDRzdzRjcFNFcWlTTGJISkYwVlRtVDVjQzU3U3p3VHBScmlFWXZmOTJxWkN6S3VTX0JjYWdyQQ?oc=5",
-      "date": "2026-12-22T20:48:00Z",
-      "source": "CIDRAP",
-      "confirmed_by": 1,
-      "summary": "CDC warns mpox clade 1b is becoming predominant in US CIDRAP."
     }
   ],
   "daily_top5": [
