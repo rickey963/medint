@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T17:16:46Z",
+  "last_updated": "2026-12-28T17:20:17Z",
   "poland": [
     {
       "title": "Ponad 4 mln zł dla jednego lekarza. Szpital w Kaliszu z najwyższą wypłatą w kraju - Alert Medyczny",
@@ -38,7 +38,7 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbndxc1BhSHBEdHl4cGV5eExLMW1XNFllRnd3ZGJSM01hcVNISW1WSFNMUThzWEhPVlpLZmM2dVZyUHlTQmdhNktjVkFqSXpoNmctU2g1VlE3ZkxKTTdyeFlGYVJRUTVVZm9TZkFjZGkybUNhWDB3QXlweDc2VTJBYWNqMHY3d1BBWWNEaU5SNjdCdw?oc=5",
       "date": "2026-12-28T15:33:31Z",
       "source": "Narodowy Fundusz Zdrowia",
-      "confirmed_by": 3,
+      "confirmed_by": 4,
       "summary": "Uchwała Nr 42/2026/V Narodowy Fundusz Zdrowia (NFZ)."
     },
     {
@@ -168,6 +168,14 @@
       "source": "Medycyna Praktyczna",
       "confirmed_by": 1,
       "summary": "Jakie są najczęstsze przyczyny nieszczelności układu i jak je minimalizować? Medycyna Praktyczna."
+    },
+    {
+      "title": "Pomorskie: Od 1 stycznia Szpital Pucki bez finansowania z NFZ na wybrane zabiegi ortopedyczne - Rynek Zdrowia",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPalAwR3dpNWtRTWhWMGJfOGtTVE0wa3VOVVNKOXVGeGZtRWxLenhSVkF1dXRMQ0hBRUlSbm4zZy1yMFVXNlFrVXlYNDg5TnFUdmRGa09MaHd0MG9uNUJYVTNHdEpUOUFudXFzOW1Qd2dKNnFhZEVkMkYxVkV5UDhfYlUxbUhVVFF1NzZhbjhRS0NXeURPMEZwOUc0aDlrb1BEa284eHljejkyNjZNVkFhQm5FVzZuYVpMQVNMdVlSWGx3R2NJNnM2dHdtT0E5cWx6ZnA1WndhS2wxbThYcFl0bDJzenl5Tlg3Qmc?oc=5",
+      "date": "2026-12-28T13:33:00Z",
+      "source": "Rynek Zdrowia",
+      "confirmed_by": 1,
+      "summary": "Pomorskie: Od 1 stycznia Szpital Pucki bez finansowania z NFZ na wybrane zabiegi ortopedyczne Rynek Zdrowia."
     },
     {
       "title": "Blisko 28 mln zł na wideokonsultacje. Będą zmiany w nocnej i świątecznej opiece zdrowotnej - Alert Medyczny",
@@ -392,14 +400,6 @@
       "source": "Medycyna po Dyplomie",
       "confirmed_by": 1,
       "summary": "Anestezjologia i intensywna terapia: nowe terminy dostosowania do standardów Podyplomie.pl."
-    },
-    {
-      "title": "Pozwała państwo za powikłania po szczepieniu. Sąd przyznał jej rację - Rynek Zdrowia",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeEdVRzUyVk9iVlVrdXR1RlRvejBJbFBrLTloakhsSUFrZHhqSExwbkRIRzVSRVI3d0xXSlUyM2ROenlMTnBDaEZzbDFQM1F0d3NMU1pvRVhaalhVazhyNkE1X2RWTXZrY1NoX1RNVmc5LWRyd21wVUpjY2Z2UkY1M3BselI5eFEtZmNFbGdIUkFubDhZRFhXMzE2QnRSTHhaaDkycWZUazMwMmlvQUZndGZYb1h3UQ?oc=5",
-      "date": "2026-12-28T10:55:00Z",
-      "source": "Rynek Zdrowia",
-      "confirmed_by": 1,
-      "summary": "Pozwała państwo za powikłania po szczepieniu. Sąd przyznał jej rację Rynek Zdrowia."
     }
   ],
   "world": [
@@ -1572,6 +1572,22 @@
       "summary": "Exporting data... U.S. Food and Drug Administration (.gov)."
     },
     {
+      "title": "Early Alert: Galt Medical Corporation Removes VTI Valved Tearaway Introducer - U.S. Food and Drug Administration (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZmlXN0Q3LVVsaml4N2ZCMHRHQWlFeG5vNXVPRnBldExZNVlaYTNzd3hEU2RSeXdjN2wzZnlTM0R6dW9lSFM3N0RBN0Z6UVFaa2dNTmYySVd2cGhXMGxrVU55MzZPWktaQWV6ZFhHdWhneXZYSGY2M0xqdW9RNkItSG5XNnhuMTdEZkFoVlk5N1NrNmhsTHF4NmZORWhtVm4tY21IZFE5TGpPQXNOZWtlREF4YTdEbTFudGFaVHNKR3FFTGt0dHpVdnR2THVfRDYwNXdKR1NPUVVjOFVpd3JacnlYVk9aZw?oc=5",
+      "date": "2026-12-28T00:00:00Z",
+      "source": "FDA Drug News",
+      "confirmed_by": 1,
+      "summary": "Early Alert: Galt Medical Corporation Removes VTI Valved Tearaway Introducer U.S. Food and Drug Administration (.gov)."
+    },
+    {
+      "title": "Early Alert: ICU Medical Updates Use Instructions for Plum Duo and Solo Precision IV Pumps - U.S. Food and Drug Administration (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNLTNaWDhpMmgwdUM2WFRPV1k1ZXp1emxnUWx1U3JNOTFMeGFMbTVWekFfM3p5VlBZQTc0dmp6RlVHUmtEX3kxcWtqUG9vLXh5TXNjZHI5cDFGdmwyVFJKVndvRkN5a1B5M3hhNllfTlp2emRXXzZfbnNaQWk4bXplS25vU2RtMzg2U0tJdC1SWXhGa1Vnc2JWbEF1UE5Oa0tjZ0pTektNcXd6V3lqSHpXQlVUd0NFNDRoVG9mN183cjhQWGpvN21ybVJ4c2xqMjZOM3BXSjlFVU01aFVQWERVanpKTXVoSWdOZnRlZUNfVE83OW8?oc=5",
+      "date": "2026-12-28T00:00:00Z",
+      "source": "FDA Drug News",
+      "confirmed_by": 1,
+      "summary": "Early Alert: ICU Medical Updates Use Instructions for Plum Duo and Solo Precision IV Pumps U.S. Food and Drug Administration (.gov)."
+    },
+    {
       "title": "\"726 50 WATSON\" Pill Images - Drugs.com",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xYWJWNDFDXzFPYnRSRkVsdUZBallTMHY5N09lUkx6YnpXWUp0QjVBRWpjLTRkbnhUOEVveFRwUFo2Tl9GbTJDd0FZeU5Lazc4a0FFN3oxZGJqNzJYUWgzX1hYa3hDT3F4Z1JwaA?oc=5",
       "date": "2026-12-27T22:23:03Z",
@@ -1727,22 +1743,6 @@
       "title": "Device Classification Under Section 513(f)(2)(De Novo) - U.S. Food and Drug Administration (.gov)",
       "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQYWFMZlZLd3dtMW11SHYyUVpSVi1PRmNqUWg2UTZJWW1DbkRhbmFnV1NCUWd6dXBWX045TXYwM2daZU5XUDNWY0JodHcyWFRKNEVIT1RwWUx0dXhwZ0Z4Ni16QlRoR1E5SDMwRG5ZNndlX0hsNFNwekFzRTZmTEhDNkxvcll6d3N3TkttX2V1ZFhVYjcxeHRxSk41M0NqSDF2S0RxUWk0eEZSVy1tLVBQUWFaZWxheHFkTGxCQnN5VVNyYThROURvcktqZlQycDJxT0VveU1CMi1NTm5rZzdlV3pwOGxxSkNYM2R1bWR6ajFuVlRBRjZaYXZRangzVjFoX2trSUZGRl9XLTFCaGY1VE50YmZDd3ZlWHN1QXdabkRoMzFCbkxtdS1sQ0gyakxWV2FDeHdfM1lyWE5ScVVSdEVmekpVN2swajJCcmNBOW4yMndzR0RUVFljdnpGaEtiLXEwMDhtZWlfMHdibWRVcVNyVWM3Yy1qZVppSHZ2OS1kRmk1Y0lWVEp5RHVVTTJhemRIY3Jsb25CODVEY21UTmp6VlFsSzRTZ3djaVg1QTBsa2c0N2VCYV9DSkY5M1E?oc=5",
       "date": "2026-12-27T10:12:03Z",
-      "source": "FDA Drug News",
-      "confirmed_by": 1,
-      "summary": "Device Classification Under Section 513(f)(2)(De Novo) U.S. Food and Drug Administration (.gov)."
-    },
-    {
-      "title": "Approval [Rx ONLY] - U.S. Food and Drug Administration (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRDF5cHljQmdPU2ozdWlSclE3QkxPTFdqazFUZnVFNThSZHYtbTJMSjdFN0FZX2VkanRtQU5STDFqMHdSdmJPQmgtb2ppLXVpU0lSNGtYc2ZZLXBCSldPTGFRQkVYcXNiVFpld2U4Z1VFaG1vbVhGNFJJTHNQbFoxcQ?oc=5",
-      "date": "2026-12-27T10:07:35Z",
-      "source": "FDA Drug News",
-      "confirmed_by": 1,
-      "summary": "Approval [Rx ONLY] U.S. Food and Drug Administration (.gov)."
-    },
-    {
-      "title": "Device Classification Under Section 513(f)(2)(De Novo) - U.S. Food and Drug Administration (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxQOWVzYUFyazFzN0x0WDdyM0JRalE0bmJScWhOTmZvTHE1TTE3UzA0bVVQa3VHMkxITW5mSFZZRmpyWXJKeHhmaFlVYzJuRVFPOGtzRWF6djVlaUhHYXR3dlpfLTV2ZjkxM3lSV3lVZ2J3Mm5qNF9QRUdKaG9xNEJtd1luTThFeEhSZWNQOW9SZzRmVHNJcmJzU3hHTUVDQlU3Y2g3NmdqWUtCT0J2X2FrYUdZcEVib3BkelJyUVZKQWlhYW4xamQ4N283SE9wWUhnMC10WnY5LXFCcFdOVEVMbUNadEItT1JIM3VCTjVSZlNfRFI1THlXaFNUcHlPYnVrWGc5X1lKLVdtS29lekV0c2xMbDBTYXRlV2tkUUk1WHllZlRqZzcxY0tDbVVNWE92N0F3Q3pWVnRxY3M2TGhOQ29yNExHTzhxTVVVdWtXbmN6UzVHY1pQeEYxN055eFM4dUszWE15eHdfUk5yMW8xQzVDQ3A4bWZTbzlFQXN2WFFXWmpQZUF5WGhCX1NaN3A4bjBFV3B0MkJLZlYzVU81b1k5cWRHZy04TEN3YW90Mkd6TjJXZW5hQlhnODlnOTFPZmVOY0hudlFQRTQ?oc=5",
-      "date": "2026-12-27T09:49:26Z",
       "source": "FDA Drug News",
       "confirmed_by": 1,
       "summary": "Device Classification Under Section 513(f)(2)(De Novo) U.S. Food and Drug Administration (.gov)."
