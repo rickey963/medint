@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T18:48:23Z",
+  "last_updated": "2026-12-29T18:52:02Z",
   "poland": [
     {
       "title": "Mamy największą od dwóch lat falę zachorowań na COVID-19 - Puls Medycyny",
@@ -48,14 +48,6 @@
       "source": "alertmedyczny.pl",
       "confirmed_by": 1,
       "summary": "Diagnostyka raka prostaty może być szybsza. Czas oczekiwania na biopsję krótszy o 63% Alert Medyczny."
-    },
-    {
-      "title": "System eZWM - Narodowy Fundusz Zdrowia (NFZ)",
-      "url": "https://ezwm.nfz.gov.pl/",
-      "date": "2026-12-29T16:49:20Z",
-      "source": "Narodowy Fundusz Zdrowia",
-      "confirmed_by": 4,
-      "summary": "System eZWM Narodowy Fundusz Zdrowia (NFZ)."
     },
     {
       "title": "CENA WIZYTY - artykuły i informacje - Termedia",
@@ -144,6 +136,14 @@
       "source": "Polityka Zdrowotna",
       "confirmed_by": 1,
       "summary": "Badania kliniczne. Co zmieni się w USA i Europie od stycznia 2027 r. i jak odpowie Polska?"
+    },
+    {
+      "title": "Czy jedzenie z air fryera jest zdrowe? O tej wadzie mało kto mówi - Żywienie Medonet",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTDBseUlfYUs4R3VDdDFKRXYtWDlKOGpUMWlaMGRiMUh0MGRWdUoxZU1TbEMzMXE2bXB5WldoZFlRVGhneWtmTGdyV3pRb1FwV0hXR2kxdW5BcW9EZDdaWDhMZU1QVjE4cTZqanZyXzFHRzdsT2JLaEx3TVIyRURRTHF5OERldUpQbDIxWlotZ0s4RTd0VEtrekUzal81Q1VQR0tSQVdNNWR3azUwYl9xN2s0cEFTOTVtRDVCdlctbDdPTGRQc2Z4NU9tM01XSDNydmFz?oc=5",
+      "date": "2026-12-29T15:04:00Z",
+      "source": "Medonet",
+      "confirmed_by": 1,
+      "summary": "Czy jedzenie z air fryera jest zdrowe? O tej wadzie mało kto mówi Żywienie Medonet."
     },
     {
       "title": "COVID-19 znów przyspiesza. Ekspertka ostrzega przed kumulacją - Medonet",
@@ -500,20 +500,20 @@
       "summary": "First-Trimester Scan Tied to Fewer Terminations at 20+ Weeks Medscape."
     },
     {
-      "title": "PPI Use After PCI Extends Beyond Dual Antiplatelet Therapy - Medscape",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNVpMUFl6Y2t0azl0WDBNSGVIbXFjNnY0UnlOTVZJNDdURTktby1zX3c2QWVhRGRmY3JmVE5rbUNOcG50V3k3bmVlaGl6aFBLWFZXSlBLUXY0TTR1R0d6dFBvaHdUOERjNU9ZVEQtN1E3RmFTaS1Uekg3MEd2YzE3SUI0WXdIaVhmaFlWR1ZFcjJkVGJQMWtrRkl5ajdqLXNJZkY3OXF0Slk5YXM?oc=5",
-      "date": "2026-12-29T12:07:40Z",
-      "source": "Medscape",
-      "confirmed_by": 1,
-      "summary": "PPI Use After PCI Extends Beyond Dual Antiplatelet Therapy Medscape."
-    },
-    {
       "title": "Pituitary Hormone Deficiency Common in Primary Empty Sella - Medscape",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOVhENFZqTHRialRjLTlsYmcxTmZkUXpiM1B3MFlrV2tlWEN6bVVhZkxrSXNzYXo1N2d1Y2kzWTZkX1gwc1FsbXFnVDJZNzVkTlJ0Q2dneUJCSmxJaHRhaFdEZmVYZjZrZ2VZUE85RDRqNlY4V0J3OWluaUVTcWlIT0FQNTZ5dzRUVGJyR3A3cVI3YjJGR1I0dDVCdTMxRFJjbm5KbGVfNllEaWxGQXc?oc=5",
       "date": "2026-12-29T12:07:40Z",
       "source": "Medscape",
       "confirmed_by": 1,
       "summary": "Pituitary Hormone Deficiency Common in Primary Empty Sella Medscape."
+    },
+    {
+      "title": "PPI Use After PCI Extends Beyond Dual Antiplatelet Therapy - Medscape",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNVpMUFl6Y2t0azl0WDBNSGVIbXFjNnY0UnlOTVZJNDdURTktby1zX3c2QWVhRGRmY3JmVE5rbUNOcG50V3k3bmVlaGl6aFBLWFZXSlBLUXY0TTR1R0d6dFBvaHdUOERjNU9ZVEQtN1E3RmFTaS1Uekg3MEd2YzE3SUI0WXdIaVhmaFlWR1ZFcjJkVGJQMWtrRkl5ajdqLXNJZkY3OXF0Slk5YXM?oc=5",
+      "date": "2026-12-29T12:07:40Z",
+      "source": "Medscape",
+      "confirmed_by": 1,
+      "summary": "PPI Use After PCI Extends Beyond Dual Antiplatelet Therapy Medscape."
     },
     {
       "title": "PPI Use After PCI Extends Beyond Dual Antiplatelet Therapy - Medscape",
@@ -1014,6 +1014,14 @@
       "summary": "Kiedy AI się myli, a lekarz tego nie zauważa. Pułapki sztucznej inteligencji w praktyce klinicznej NIL."
     },
     {
+      "title": "Medycyna długowieczności w praktyce: jak mierzyć starzenie i oceniać interwencje - NIL",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5MSXppV2JzLWI4a1d0alV2NmJLUm5tLTlLNlRkalBBVTZsOFhqclZqdlVuNFNNN19DNFR4OVVXcDVjZUVHWmJJbEVvWUJaVWc?oc=5",
+      "date": "2026-12-24T03:46:27Z",
+      "source": "Naczelna Izba Lekarska",
+      "confirmed_by": 1,
+      "summary": "Medycyna długowieczności w praktyce: jak mierzyć starzenie i oceniać interwencje NIL."
+    },
+    {
       "title": "Posiedzenie Rady do spraw Taryfikacji 1/2027 w dniu 05.01.2027 r. - Agencja Oceny Technologii Medycznych i Taryfikacji",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaUxlaFA1UGVUYXUyVHJxY1U2d1gwQi1DSzNCcFpyRFlEQUcxSGlrMHVFejNnQldscTN5ZEM5LVpNN1VBYXNVTkU4bUFoR21OTmRVdFRqY3ZsUGFUdmZLZ2VkM0RfanpHeWI4NFBUZGRYdDczN2tpQTNTWU9aSWVaUGRxOWl3Nmh6UUl5bHdlQi1nLWFzLXBMbzNDamJ6OWk2cnBNTEdlTW9QM1pNRDJrdg?oc=5",
       "date": "2026-12-23T12:52:52Z",
@@ -1042,7 +1050,7 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EbmtfRjk1WkhpRkN6MUlLNzhPLVJDbFIybkltVWVCLWMwMzZyNVlmc2dzRk5MR1NsSG9MLVZaMmdXLWIxVGxxSXhCRHQ4SEFacTIwc2lxaHFFUm5PNHNn?oc=5",
       "date": "2026-12-22T19:42:50Z",
       "source": "CDC (rekomendacje)",
-      "confirmed_by": 2,
+      "confirmed_by": 7,
       "summary": "U.S. Measles Elimination Plan Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
@@ -1668,6 +1676,14 @@
       "summary": "AstraZeneca pays $374M as Ionis parts ways on Wainua after cardiomyopathy stumble Fierce Pharma."
     },
     {
+      "title": "Blood Test Accurately Detects Alzheimer's Disease, Study Finds - Drugs.com",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbFFkNjJySTRkcFBseHA3UHJwSGg5R0Z5Z1N2T1hQSERFdkVCT2lQS29BcDY3eU9XLW5oNFhlQzM0V0hXY1pQUFJUZnBGMlNSblFCV1FDTm1xRS1ZX0RGenZrT1loMmdJamdlTTRoeHd2ZXdpRG9wNWpiNGRWcmx3UTZTTlZDQUp2SGZwRWowQUhKNzBkdllZ?oc=5",
+      "date": "2026-12-29T14:45:42Z",
+      "source": "Drugs.com",
+      "confirmed_by": 1,
+      "summary": "Blood Test Accurately Detects Alzheimer's Disease, Study Finds Drugs.com."
+    },
+    {
       "title": "Heavy Exercise Isn't Linked To Dangerous Heart Rhythm Disorder, Study Says - Drugs.com",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeHJkcFlTUmtHUjJ2bWh1TFpCekRXOG5VNVo3WFJFWmM3and4a1B0RzZpYkhhc28zczZGQ0s2MXdMYWtZRmU0U1ZSdkRqMmtCcTNlYmZqWE83V0x6RDd4LXJfMzFoTFF5VG4teEVJMXlBUnZTMU9SdHkwT01EaVNuQzdsX2J5TjA4Q095OFJKVXFkQUNVdFh6eHJzV2dFTWJQV2JuTEJQekszNUdhTkE?oc=5",
       "date": "2026-12-29T14:45:42Z",
@@ -2018,14 +2034,6 @@
       "source": "FDA Drug News",
       "confirmed_by": 1,
       "summary": "Premarket Approval - PMA U.S. Food and Drug Administration (.gov)."
-    },
-    {
-      "title": "Dermarest Psoriasis Medicated Moisturizer + Finacea: Can You Take Them Together? - Drugs.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVWZTLXBRU0dGRHZkckpiYllGMkRoeVVRZUFIY1BFTWxMSmRsQjdWVWlmYkttSzFRbHBORzhQbXI3NkFGR0dkcWl5c3VCNWluOWppTXZ0RkktVFZQZXZEZS0xczJQNURWZ05OM1Bub0VTakhLRFpxbGFCY245ajg2d2oxVmtOVzRfLUFkODRYOU1pT0c2NUlSNTMxOW9hbzlvOFpFMGY3RzFxcS11RWNLcFU0OEEzbE5V?oc=5",
-      "date": "2026-12-29T08:43:49Z",
-      "source": "Drugs.com",
-      "confirmed_by": 1,
-      "summary": "Dermarest Psoriasis Medicated Moisturizer + Finacea: Can You Take Them Together? Drugs.com."
     }
   ],
   "critical_alerts": [
