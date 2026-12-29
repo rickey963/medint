@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T18:40:49Z",
+  "last_updated": "2026-12-29T18:44:44Z",
   "poland": [
     {
       "title": "Mamy największą od dwóch lat falę zachorowań na COVID-19 - Puls Medycyny",
@@ -48,6 +48,14 @@
       "source": "alertmedyczny.pl",
       "confirmed_by": 1,
       "summary": "Diagnostyka raka prostaty może być szybsza. Czas oczekiwania na biopsję krótszy o 63% Alert Medyczny."
+    },
+    {
+      "title": "System eZWM - Narodowy Fundusz Zdrowia (NFZ)",
+      "url": "https://ezwm.nfz.gov.pl/",
+      "date": "2026-12-29T16:49:20Z",
+      "source": "Narodowy Fundusz Zdrowia",
+      "confirmed_by": 4,
+      "summary": "System eZWM Narodowy Fundusz Zdrowia (NFZ)."
     },
     {
       "title": "CENA WIZYTY - artykuły i informacje - Termedia",
@@ -392,14 +400,6 @@
       "source": "Remedium.md",
       "confirmed_by": 1,
       "summary": "Zamienniki dla \" Paracetamol Farmina 125 mg remedium.md."
-    },
-    {
-      "title": "Szpital w Częstochowie: Dawidowi K. wypłaciliśmy pensję, ale nie przepracował u nas ani dnia - Puls Medycyny",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWU82Tm9EaWk3cUFqUXIyWnBRdjdZOEFZT3V1OTV3Q0lXVDJVM3Z0VVp0RTRWclZEVkRXZzEzVlZwWU9aUFNTdHFqdkVPWS1KZWxfVDFMWVhac3ZqVXRaZzJwV3pqeDAzMkY3MHRhQi1WQkNzbTExVmstdGtYcFU2Y2JVU2ZDR2RHaVdqMTRjYjctVWlyZnpEUTdQdTFzQjdKMnJHaGxjMWhkTDYyRW5ReGpKOTlyc01hQnVxdGx0bkZCUW9wc1dETkkxeXFsS1hWdnRteXppZFhLalZmRlNB?oc=5",
-      "date": "2026-12-29T12:38:00Z",
-      "source": "Puls Medycyny",
-      "confirmed_by": 1,
-      "summary": "Szpital w Częstochowie: Dawidowi K. wypłaciliśmy pensję, ale nie przepracował u nas ani dnia Puls Medycyny."
     }
   ],
   "world": [
@@ -1006,6 +1006,14 @@
       "summary": "GL - Stomatologia: Zęby poza systemem NIL."
     },
     {
+      "title": "ESMO-MCBS Tutorials: Quality of Life Checklist - European Society For Medical Oncology | ESMO",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQVF4MkVIeFlPVHVTT3RuMkxidXkyRkN4Q0QwVU95bWxxLUdlVjZFYkFTVlF1S1hhcjlJVWxQTVBnNjJQMzU3TFU2aUpQdXVxS1BUWERYcVJFVXNhejV1eUQtRTM0ektlWVEtU3JZSE12WW5LZG54YzIwNHdqUDJOMjhsa2NMVDhjYmpzOEc3cU15RVBOREZWbUR1bEx0SlFjRzF2MU81cm50NHhMUkMtWE53?oc=5",
+      "date": "2026-12-24T07:12:43Z",
+      "source": "ESMO (onkologia)",
+      "confirmed_by": 1,
+      "summary": "ESMO-MCBS Tutorials: Quality of Life Checklist European Society For Medical Oncology | ESMO."
+    },
+    {
       "title": "Kiedy AI się myli, a lekarz tego nie zauważa. Pułapki sztucznej inteligencji w praktyce klinicznej - NIL",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBacHh4ZlVtZVVuQ2NUbUkyVE53U2R0NjFvLXhRRjZCY0dvQWIzeFBhbGVlYmVUckUzLUdFa3kxRlVTdXVzWmFOZmYtNVZ1MEU?oc=5",
       "date": "2026-12-24T03:52:24Z",
@@ -1050,7 +1058,7 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EbmtfRjk1WkhpRkN6MUlLNzhPLVJDbFIybkltVWVCLWMwMzZyNVlmc2dzRk5MR1NsSG9MLVZaMmdXLWIxVGxxSXhCRHQ4SEFacTIwc2lxaHFFUm5PNHNn?oc=5",
       "date": "2026-12-22T19:42:50Z",
       "source": "CDC (rekomendacje)",
-      "confirmed_by": 7,
+      "confirmed_by": 2,
       "summary": "U.S. Measles Elimination Plan Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
@@ -1084,6 +1092,14 @@
       "source": "CDC (rekomendacje)",
       "confirmed_by": 1,
       "summary": "Increasing Domestic Transmission of Clade Ib Monkeypox Virus in the United States | HAN Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "U.S. Measles Elimination Plan - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU0RBOEtlOU1OS0FfZlZQNHV6OWg3LVYtejRTV0hGRGEzMTZEZENrbVhWSUFJTEZUdW9ZYy1SZlBsb3gzQzBWTDBrWkpNTDNhYjR4NVBDeDI4LTFEMlhVbWs2V3RCYm5tYXRCb3ZfaG9xUlI4ZnpER3pCRTBjOVp0MFVEVWkxajh3NVE?oc=5",
+      "date": "2026-12-21T08:00:00Z",
+      "source": "CDC (rekomendacje)",
+      "confirmed_by": 1,
+      "summary": "U.S. Measles Elimination Plan Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "January 2027: Resolving to embrace healthy living in the New Year! - www.heart.org",
