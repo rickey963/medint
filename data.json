@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T09:58:33Z",
+  "last_updated": "2026-12-31T10:02:28Z",
   "poland": [
     {
       "title": "Koniec komisji lekarskich ZUS. Od 1 stycznia 2027 będą wystawiać orzeczenia zdalnie - Rynek Zdrowia",
@@ -8,6 +8,14 @@
       "source": "Rynek Zdrowia",
       "confirmed_by": 1,
       "summary": "Koniec komisji lekarskich ZUS. Od 1 stycznia 2027 będą wystawiać orzeczenia zdalnie Rynek Zdrowia."
+    },
+    {
+      "title": "Od 1 stycznia 2027 r. kod ICD-10 będzie obowiązkowy przy każdej e-recepcie. - Podyplomie.pl",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWkpoTFJGNXVVd0NGRkhBZWEtQzJKaElrU29NUzMwVzNvR3M3NUlmVUNfUGZfQThUVGJxMGRVT3Y0aTQyZHJvTFV6UHpkQWtqNm5MX1F0c21CWU9OUmJPU2pHQ01DRGQyaF9pdlU5eEtqYzJiY3E0M21HRWx6bjJqOUt6R0Rhdw?oc=5",
+      "date": "2026-12-31T09:48:00Z",
+      "source": "Medycyna po Dyplomie",
+      "confirmed_by": 1,
+      "summary": "Od 1 stycznia 2027 r. kod ICD-10 będzie obowiązkowy przy każdej e-recepcie. Podyplomie.pl."
     },
     {
       "title": "Jastrzębie-Zdrój stawia na medycynę. Na początek chce kształcić pielęgniarki - Alert Medyczny",
@@ -392,14 +400,6 @@
       "source": "Remedium.md",
       "confirmed_by": 1,
       "summary": "Syrop prawoślazowy Althan remedium.md."
-    },
-    {
-      "title": "Zaltrap (Aflibercept) — koncentrat do sporz. roztw. do inf. iv. — Baza leków - Podyplomie.pl",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiUE9JaWNRME1KSnc1YmI1bDNzRUhTSXdZVHhlc2VXX0VCY2RhSHdXd3JjUFNSbEswMS0xN2tnZ2dXYjVNZGdFcXhMZFBnajcyTWRZbGNTd2JZWWVWdENz?oc=5",
-      "date": "2026-12-30T19:17:10Z",
-      "source": "Medycyna po Dyplomie",
-      "confirmed_by": 1,
-      "summary": "Zaltrap (Aflibercept) — koncentrat do sporz. roztw. do inf."
     }
   ],
   "world": [
@@ -1248,20 +1248,20 @@
       "summary": "Measles Cases and Outbreaks Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "Weekly US Influenza Surveillance Report: Key Updates for Week 50, ending December 19, 2026 | FluView - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBudklXbjFMTlozaGxjWlQ4dEJZN1F1RHM0eExDd0Y2ZDlMd3kzOXVDaFhNaVlyVEVvSUhxeVN1aFVOQS0tVWdwZS0wU29XNFNCREU0VkdlaEFHYzhIbjBkc0NFeXFETU5zMkE?oc=5",
-      "date": "2026-12-29T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "Weekly US Influenza Surveillance Report: Key Updates for Week 50, ending December 19, 2026 | FluView Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
       "title": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak - WHO IRIS Repository",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN1BlS0loR09oUGVxVkxlRXNxVFRKbFJUYlY0dEgzaVZFVVZfM3dtdHlxYXFiRjlHVnNHR282czhyWTNwNGRHcl9DN21WX3RBbDlHa01SWVpFZkxfSVFJZXY4Zmx2dDZIMjBlZjEtWVBQdTllSEZJTmhUaURmOW5Pa0Y2RQ?oc=5",
       "date": "2026-12-29T08:00:00Z",
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak WHO IRIS Repository."
+    },
+    {
+      "title": "Weekly US Influenza Surveillance Report: Key Updates for Week 50, ending December 19, 2026 | FluView - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBudklXbjFMTlozaGxjWlQ4dEJZN1F1RHM0eExDd0Y2ZDlMd3kzOXVDaFhNaVlyVEVvSUhxeVN1aFVOQS0tVWdwZS0wU29XNFNCREU0VkdlaEFHYzhIbjBkc0NFeXFETU5zMkE?oc=5",
+      "date": "2026-12-29T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "Weekly US Influenza Surveillance Report: Key Updates for Week 50, ending December 19, 2026 | FluView Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Respiratory Illnesses Data Channel - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1280,20 +1280,20 @@
       "summary": "Forecasts of Flu Emergency Department Visit Percentages | FluSight Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "Vaccination Trends | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/respiratory-viruses/data/vaccination-trends.html",
-      "date": "2026-12-29T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "Vaccination Trends | Respiratory Illnesses Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
       "title": "Forecasts of Flu Hospital Admissions | FluSight - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aYUZ0cERyS3ZQZ3ExVzlDWjFBV2ljZGlCZTliSUtnTXBXZmFjekZSOHJxZ3VteWdCSnNZWGR6WFQwYjJ2dERLQnVGVzBlSmFpeHF1U3FEUU1yZlgwNjJ5VWRiOVNUaF9NMkU1ZFZYZw?oc=5",
       "date": "2026-12-29T08:00:00Z",
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "Forecasts of Flu Hospital Admissions | FluSight Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "Vaccination Trends | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/respiratory-viruses/data/vaccination-trends.html",
+      "date": "2026-12-29T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "Vaccination Trends | Respiratory Illnesses Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Public Health Image Library (PHIL) - Centers for Disease Control and Prevention | CDC (.gov)",
