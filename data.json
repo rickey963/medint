@@ -1,6 +1,14 @@
 {
-  "last_updated": "2027-01-01T21:02:42Z",
+  "last_updated": "2027-01-01T21:06:25Z",
   "poland": [
+    {
+      "title": "System eZWM - Narodowy Fundusz Zdrowia (NFZ)",
+      "url": "https://ezwm.nfz.gov.pl/",
+      "date": "2027-01-01T20:11:30Z",
+      "source": "Narodowy Fundusz Zdrowia",
+      "confirmed_by": 8,
+      "summary": "System eZWM Narodowy Fundusz Zdrowia (NFZ)."
+    },
     {
       "title": "PROGRAM FENG - artykuły i informacje - Termedia",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UR0JaTlczME1LLWU2M0c0TjkxcXB2TnpoMFpzYzR3MVdSR3VyYWI5c3VKa1E0YkF3YkpEbTJ2WVRtVmpWcU53eU1DNWhkZW5TNlRzN3V5dzIwdw?oc=5",
@@ -304,14 +312,6 @@
       "source": "alertmedyczny.pl",
       "confirmed_by": 1,
       "summary": "Trening o wysokiej intensywności poprawia nastrój i pomaga łagodzić objawy depresji Alert Medyczny."
-    },
-    {
-      "title": "Medycyna i Zdrowie wiadomości, Portal dla systemu ochrony zdrowia - PolitykaZdrowotna.com - PolitykaZdrowotna.com",
-      "url": "https://politykazdrowotna.com/",
-      "date": "2027-01-01T11:06:53Z",
-      "source": "Polityka Zdrowotna",
-      "confirmed_by": 1,
-      "summary": "Medycyna i Zdrowie wiadomości, Portal dla systemu ochrony zdrowia - PolitykaZdrowotna.com PolitykaZdrowotna.com."
     },
     {
       "title": "Jak wyglądają paznokcie, gdy w ciele brakuje żelaza? Dietetyk wyjaśnia - Uroda Medonet",
@@ -2072,6 +2072,14 @@
   ],
   "daily_top5": [
     {
+      "title": "System eZWM - Narodowy Fundusz Zdrowia (NFZ)",
+      "url": "https://ezwm.nfz.gov.pl/",
+      "date": "2027-01-01T20:11:30Z",
+      "source": "Narodowy Fundusz Zdrowia",
+      "confirmed_by": 8,
+      "summary": "System eZWM Narodowy Fundusz Zdrowia (NFZ)."
+    },
+    {
       "title": "CT-based objective response for predicting pathological response after neoadjuvant immuno(chemo)therapy in surgically treated NS - The Lancet",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaHJUM3ZUNTg0YkZNdFNrY2xZU2ZRZDFfUGZ3QWktdjA2eVdmNTRaSVZqVE0yRnlvaGlqVnlSUW8xVEZ1VFc0SV9hWDU5WjlIMndzSmN1NjhEaEFjMVd3TDlsZDZNblluRGRnWDB2NVRHelpxTU9kZkxrZG1hWjhrWg?oc=5",
       "date": "2027-01-01T19:06:22Z",
@@ -2102,14 +2110,6 @@
       "source": "WHO",
       "confirmed_by": 1,
       "summary": "Virtual Health Sciences Library World Health Organization (WHO)."
-    },
-    {
-      "title": "Cybersecurity: a dimension of patient safety - The Lancet",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeEVqYURGRDRaUWpYVXhYMVRCRFVCX1pPRGZNU2dwaHY3MWdwVmxQZF9kRURMVURfeks2aU84V3FIcG1LQUl2YmJpZlpVM0E1NDZ1S0VCeDkwY1hfRHhLSDBjNDBGNnRjQUI4Q05CYU1OWTIxRjVrY2V3NGd2ZDlNMEY4VllSVUNWY01B?oc=5",
-      "date": "2027-01-01T15:54:26Z",
-      "source": "The Lancet",
-      "confirmed_by": 1,
-      "summary": "Cybersecurity: a dimension of patient safety The Lancet."
     }
   ]
 }
