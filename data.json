@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T04:06:06Z",
+  "last_updated": "2027-01-01T04:10:08Z",
   "poland": [
     {
       "title": "Biperyden — substancja czynna — Baza leków - Podyplomie.pl",
@@ -404,6 +404,14 @@
   ],
   "world": [
     {
+      "title": "Middle East respiratory syndrome (MERS) - China - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJdWVvTWRaNmZrejR5TFdRVjZzT0JRRE1ZeW0zMTFfYy1oZTZGVUFhNjJSVEt4YWUxQUN6d3BHMGhqTzVJS2kta05aXzBvT3ZIbWNWdnVpSTFHVlVHSFliVk9STkN0Rml2OFVjTzhXekV6VGNaTnhZYzl3?oc=5",
+      "date": "2027-01-01T03:56:15Z",
+      "source": "WHO",
+      "confirmed_by": 1,
+      "summary": "Middle East respiratory syndrome (MERS) - China World Health Organization (WHO)."
+    },
+    {
       "title": "Virtual Health Sciences Library - World Health Organization (WHO)",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rYVEybndvaXBGdzFPOWZfRUN0bFl6MlRweTFsMHJGYi1CX09WMDZOT1ZhLXh6Y3BmN1B6VXFoYzRnN2t6SjhjbUtUSmMxcGhyc1NpSmhHbDVISmJiVlY3aHppWQ?oc=5",
       "date": "2027-01-01T00:34:41Z",
@@ -794,14 +802,6 @@
       "source": "The Lancet",
       "confirmed_by": 1,
       "summary": "Follow-up of term and post-term newborns with nutritional challenges: a scoping review The Lancet."
-    },
-    {
-      "title": "Timor-Leste is leading the way on multidisease elimination - The BMJ",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RY1FoOXl1TW45bnlwekRZQUFHU1NHdjh4WlE5azE5SHN5M3FNOHYzVFJ4ZUlsUWUxNGctT3cxUTF2VWxsSmZsOHF0alJjM0JNbVJzM2NxVkRxY2M?oc=5",
-      "date": "2026-12-31T08:22:45Z",
-      "source": "The BMJ",
-      "confirmed_by": 1,
-      "summary": "Timor-Leste is leading the way on multidisease elimination The BMJ."
     }
   ],
   "guidelines": [
@@ -1110,20 +1110,20 @@
       "summary": "Rozporządzenie Ministra Zdrowia z dnia 22 grudnia 2026 r. w sprawie karty pacjenta Sejm Rzeczypospolitej."
     },
     {
-      "title": "Rozporządzenie Ministra Zdrowia z dnia 23 grudnia 2026 r. zmieniające rozporządzenie w sprawie świadczeń gwarantowanych z z - Sejm Rzeczypospolitej",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTFZwcXVva21ydXFJV0ZITzJ3Zjk5WDFONHhFRG5oUXBiYVZ4TFJpUm9vY2Z4Z1VXRkU0eHBJVUI4bFNmb1NRVGNrVXp2b1k3cFJJWG1aR0ZSZ0FWNmJ0anhoamdwbFotQ3IzYXFsTFlyUGhmcHpLWlEtT29UYWtjS2tBYw?oc=5",
-      "date": "2026-12-29T08:00:00Z",
-      "source": "ISAP",
-      "confirmed_by": 1,
-      "summary": "Rozporządzenie Ministra Zdrowia z dnia 23 grudnia 2026 r. zmieniające rozporządzenie w sprawie świadczeń gwarantowanych z z Sejm Rzeczypospolitej."
-    },
-    {
       "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://www.cdc.gov/measles/data-research/index.html",
       "date": "2026-12-29T08:00:00Z",
       "source": "CDC (rekomendacje)",
       "confirmed_by": 3,
       "summary": "Measles Cases and Outbreaks Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "Rozporządzenie Ministra Zdrowia z dnia 23 grudnia 2026 r. zmieniające rozporządzenie w sprawie świadczeń gwarantowanych z z - Sejm Rzeczypospolitej",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTFZwcXVva21ydXFJV0ZITzJ3Zjk5WDFONHhFRG5oUXBiYVZ4TFJpUm9vY2Z4Z1VXRkU0eHBJVUI4bFNmb1NRVGNrVXp2b1k3cFJJWG1aR0ZSZ0FWNmJ0anhoamdwbFotQ3IzYXFsTFlyUGhmcHpLWlEtT29UYWtjS2tBYw?oc=5",
+      "date": "2026-12-29T08:00:00Z",
+      "source": "ISAP",
+      "confirmed_by": 1,
+      "summary": "Rozporządzenie Ministra Zdrowia z dnia 23 grudnia 2026 r. zmieniające rozporządzenie w sprawie świadczeń gwarantowanych z z Sejm Rzeczypospolitej."
     },
     {
       "title": "Weekly US Influenza Surveillance Report: Key Updates for Week 50, ending December 19, 2026 | FluView - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1182,12 +1182,12 @@
       "summary": "Gene tests should be routine for the most common fatty sarcoma, new guideline says EurekAlert!"
     },
     {
-      "title": "EHRA Journal Club - AF ablation versus sham: interpreting the evidence, debating the implications - ESC 365",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xcUk4R0IzaWx1REY3cUZvdGZxYnVfWUp2MUJRUnRTTGVPWU53UTlocjN0eXNoQk0wTlhIZUhHZlJIZm9BRGJZMFJaVEhfS2s?oc=5",
-      "date": "2026-12-23T11:13:10Z",
+      "title": "Seasons Greetings 2026 - European Society of Cardiology",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MdUhTZk1WLWxkOHdNeWxzaWs1NDljTm54T3M0TVZHX1JCSktOQk9EZHVXUW5tcXFSSThsNkY3d21uOEMtaU1uWk0tTmJZVmpQTDIzSmNicmF0ejJ4d00zeXJONHVmXzdMRHNuSkxud24?oc=5",
+      "date": "2026-12-23T08:00:00Z",
       "source": "ESC (kardiologia)",
       "confirmed_by": 1,
-      "summary": "EHRA Journal Club - AF ablation versus sham: interpreting the evidence, debating the implications ESC 365."
+      "summary": "Seasons Greetings 2026 European Society of Cardiology."
     },
     {
       "title": "2026 ACC/AHA heart-health guideline updates: What's new? - Medical News Today",
@@ -1198,15 +1198,23 @@
       "summary": "2026 ACC/AHA heart-health guideline updates: What's new? Medical News Today."
     },
     {
-      "title": "U.S. Measles Elimination Plan - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EbmtfRjk1WkhpRkN6MUlLNzhPLVJDbFIybkltVWVCLWMwMzZyNVlmc2dzRk5MR1NsSG9MLVZaMmdXLWIxVGxxSXhCRHQ4SEFacTIwc2lxaHFFUm5PNHNn?oc=5",
-      "date": "2026-12-22T08:00:00Z",
-      "source": "CDC (rekomendacje)",
-      "confirmed_by": 3,
-      "summary": "U.S. Measles Elimination Plan Centers for Disease Control and Prevention | CDC (.gov)."
+      "title": "January 2027: Resolving to embrace healthy living in the New Year! - www.heart.org",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWTJybUVPaFBNRW1DTXRuNzc5YXJSbFRVUW1JanJqS1V5NFM3OHlzblhsXy1JRk1ibUlDWEFqNGltVTd2WkI3MzRmNmxIand4dHMteDJxSGhEcEp6VS0zRFM4WXNvbkkxZHRSbzJfZmpUaUJRS1NpQ2lUdFhEVVg1c1VCYXpDMnNjNy0wVTl1cGEyLVB6dVhLaXp1b3hyRnc?oc=5",
+      "date": "2026-12-18T21:33:13Z",
+      "source": "Wytyczne AHA/ACC",
+      "confirmed_by": 1,
+      "summary": "January 2027: Resolving to embrace healthy living in the New Year! www.heart.org."
     }
   ],
   "epidemiology": [
+    {
+      "title": "Middle East respiratory syndrome (MERS) - China - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJdWVvTWRaNmZrejR5TFdRVjZzT0JRRE1ZeW0zMTFfYy1oZTZGVUFhNjJSVEt4YWUxQUN6d3BHMGhqTzVJS2kta05aXzBvT3ZIbWNWdnVpSTFHVlVHSFliVk9STkN0Rml2OFVjTzhXekV6VGNaTnhZYzl3?oc=5",
+      "date": "2027-01-01T03:56:15Z",
+      "source": "WHO Disease Outbreak News",
+      "confirmed_by": 1,
+      "summary": "Middle East respiratory syndrome (MERS) - China World Health Organization (WHO)."
+    },
     {
       "title": "Agricultural Medicine: Occupational and Environmental Safety and Health for Agricultural and Rural Populations: Third Edition - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13TWZaTkJ4RWR6d3dDaXN1aGRBaGZpN25vQ2M3RTdlRHVUZkpyeS1xRC1mb3VaaWtnNDg0eWM5LUs2Tkt1RVkwZUhRdHN1cDVtdDlPa1RYTkVJYTNfazNUSFQxR2Rxdm1K?oc=5",
@@ -1214,14 +1222,6 @@
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "Agricultural Medicine: Occupational and Environmental Safety and Health for Agricultural and Rural Populations: Third Edition Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
-      "title": "Middle East respiratory syndrome (MERS) - China - World Health Organization (WHO)",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJdWVvTWRaNmZrejR5TFdRVjZzT0JRRE1ZeW0zMTFfYy1oZTZGVUFhNjJSVEt4YWUxQUN6d3BHMGhqTzVJS2kta05aXzBvT3ZIbWNWdnVpSTFHVlVHSFliVk9STkN0Rml2OFVjTzhXekV6VGNaTnhZYzl3?oc=5",
-      "date": "2026-12-31T05:29:09Z",
-      "source": "WHO Disease Outbreak News",
-      "confirmed_by": 1,
-      "summary": "Middle East respiratory syndrome (MERS) - China World Health Organization (WHO)."
     },
     {
       "title": "Listeria Outbreak Linked to Soft Cheese - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1336,20 +1336,20 @@
       "summary": "NCHS: Data Query System Application Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak - WHO IRIS Repository",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN1BlS0loR09oUGVxVkxlRXNxVFRKbFJUYlY0dEgzaVZFVVZfM3dtdHlxYXFiRjlHVnNHR282czhyWTNwNGRHcl9DN21WX3RBbDlHa01SWVpFZkxfSVFJZXY4Zmx2dDZIMjBlZjEtWVBQdTllSEZJTmhUaURmOW5Pa0Y2RQ?oc=5",
-      "date": "2026-12-29T08:00:00Z",
-      "source": "WHO Disease Outbreak News",
-      "confirmed_by": 1,
-      "summary": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak WHO IRIS Repository."
-    },
-    {
       "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
       "date": "2026-12-29T08:00:00Z",
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak - WHO IRIS Repository",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN1BlS0loR09oUGVxVkxlRXNxVFRKbFJUYlY0dEgzaVZFVVZfM3dtdHlxYXFiRjlHVnNHR282czhyWTNwNGRHcl9DN21WX3RBbDlHa01SWVpFZkxfSVFJZXY4Zmx2dDZIMjBlZjEtWVBQdTllSEZJTmhUaURmOW5Pa0Y2RQ?oc=5",
+      "date": "2026-12-29T08:00:00Z",
+      "source": "WHO Disease Outbreak News",
+      "confirmed_by": 1,
+      "summary": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak WHO IRIS Repository."
     },
     {
       "title": "Current Epidemic Trends (Based on Rt) | CFA: Modeling and Forecasting - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1390,14 +1390,6 @@
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "State/Territory Wastewater Data for Respiratory Viruses Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
-      "title": "U.S. Case Data: Monkeypox - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/monkeypox/data-research/cases/index.html",
-      "date": "2026-12-29T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "U.S. Case Data: Monkeypox Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Norovirus Reporting and Surveillance - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1446,6 +1438,14 @@
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "Wastewater Data for Measles Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "U.S. Case Data: Monkeypox - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/monkeypox/data-research/cases/index.html",
+      "date": "2026-12-29T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "U.S. Case Data: Monkeypox Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Respiratory Illnesses Data Channel - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -2328,6 +2328,22 @@
   ],
   "daily_top5": [
     {
+      "title": "Middle East respiratory syndrome (MERS) - China - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJdWVvTWRaNmZrejR5TFdRVjZzT0JRRE1ZeW0zMTFfYy1oZTZGVUFhNjJSVEt4YWUxQUN6d3BHMGhqTzVJS2kta05aXzBvT3ZIbWNWdnVpSTFHVlVHSFliVk9STkN0Rml2OFVjTzhXekV6VGNaTnhZYzl3?oc=5",
+      "date": "2027-01-01T03:56:15Z",
+      "source": "WHO",
+      "confirmed_by": 1,
+      "summary": "Middle East respiratory syndrome (MERS) - China World Health Organization (WHO)."
+    },
+    {
+      "title": "Middle East respiratory syndrome (MERS) - China - World Health Organization (WHO)",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJdWVvTWRaNmZrejR5TFdRVjZzT0JRRE1ZeW0zMTFfYy1oZTZGVUFhNjJSVEt4YWUxQUN6d3BHMGhqTzVJS2kta05aXzBvT3ZIbWNWdnVpSTFHVlVHSFliVk9STkN0Rml2OFVjTzhXekV6VGNaTnhZYzl3?oc=5",
+      "date": "2027-01-01T03:56:15Z",
+      "source": "WHO Disease Outbreak News",
+      "confirmed_by": 1,
+      "summary": "Middle East respiratory syndrome (MERS) - China World Health Organization (WHO)."
+    },
+    {
       "title": "Virtual Health Sciences Library - World Health Organization (WHO)",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rYVEybndvaXBGdzFPOWZfRUN0bFl6MlRweTFsMHJGYi1CX09WMDZOT1ZhLXh6Y3BmN1B6VXFoYzRnN2t6SjhjbUtUSmMxcGhyc1NpSmhHbDVISmJiVlY3aHppWQ?oc=5",
       "date": "2027-01-01T00:34:41Z",
@@ -2350,22 +2366,6 @@
       "source": "The Lancet",
       "confirmed_by": 1,
       "summary": "Uncertainties in global anal cancer burden The Lancet."
-    },
-    {
-      "title": "From prototype to prevention: lessons from the capsule sponge for oesophageal cancer control - The Lancet",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMEVnN1NBamowcHpfY0QtZ2J6V2liR3k1cllQcHFFN3VuOEhvUm5hc2Y5dzVDMlNBTlgtbDRiNndpQy1UbUFYVDVEY2w5Yy1MNkh1NUpDZXRnVk9wdTFQc1pIUmNpeXRhNGwwN3VUbk5lRTEyMnVaZGV1S2gxQjZoUQ?oc=5",
-      "date": "2026-12-31T22:07:32Z",
-      "source": "The Lancet",
-      "confirmed_by": 1,
-      "summary": "From prototype to prevention: lessons from the capsule sponge for oesophageal cancer control The Lancet."
-    },
-    {
-      "title": "Early Catheterization After Cardiac Arrest in Patients Without STEMI or Shockable Rhythms - NEJM Clinician",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeWs5cEZPZTRPWm9iTkNKQWp4Z1dFWHZZUTktMnBObGtJZ1E2R0N3cWtnRVc4U21vZGk4cVJISGpiMUVCN3oyVnFsZVljQmpyYXlPRmFFSHBkSjc1bjFZX3hyMXZNMG5mVG0wVDEwM09yeDhKMjQyVW1fZXdEemlwSmFB?oc=5",
-      "date": "2026-12-31T20:50:07Z",
-      "source": "NEJM",
-      "confirmed_by": 1,
-      "summary": "Early Catheterization After Cardiac Arrest in Patients Without STEMI or Shockable Rhythms NEJM Clinician."
     }
   ]
 }
