@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T04:36:23Z",
+  "last_updated": "2027-01-01T04:40:16Z",
   "poland": [
     {
       "title": "Gliklazyd — substancja czynna — Baza leków - Podyplomie.pl",
@@ -1344,14 +1344,6 @@
       "summary": "NCHS: Data Query System Application Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak - WHO IRIS Repository",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN1BlS0loR09oUGVxVkxlRXNxVFRKbFJUYlY0dEgzaVZFVVZfM3dtdHlxYXFiRjlHVnNHR282czhyWTNwNGRHcl9DN21WX3RBbDlHa01SWVpFZkxfSVFJZXY4Zmx2dDZIMjBlZjEtWVBQdTllSEZJTmhUaURmOW5Pa0Y2RQ?oc=5",
-      "date": "2026-12-29T08:00:00Z",
-      "source": "WHO Disease Outbreak News",
-      "confirmed_by": 1,
-      "summary": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak WHO IRIS Repository."
-    },
-    {
       "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
       "date": "2026-12-29T08:00:00Z",
@@ -1374,6 +1366,14 @@
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "Illness Levels Over Time | Respiratory Illnesses Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak - WHO IRIS Repository",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN1BlS0loR09oUGVxVkxlRXNxVFRKbFJUYlY0dEgzaVZFVVZfM3dtdHlxYXFiRjlHVnNHR282czhyWTNwNGRHcl9DN21WX3RBbDlHa01SWVpFZkxfSVFJZXY4Zmx2dDZIMjBlZjEtWVBQdTllSEZJTmhUaURmOW5Pa0Y2RQ?oc=5",
+      "date": "2026-12-29T08:00:00Z",
+      "source": "WHO Disease Outbreak News",
+      "confirmed_by": 1,
+      "summary": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak WHO IRIS Repository."
     },
     {
       "title": "Measles Cases and Outbreaks - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1448,20 +1448,20 @@
       "summary": "Wastewater Data for Measles Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "U.S. Case Data: Monkeypox - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/monkeypox/data-research/cases/index.html",
-      "date": "2026-12-29T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "U.S. Case Data: Monkeypox Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
       "title": "Respiratory Illnesses Data Channel - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://www.cdc.gov/respiratory-viruses/data/index.html",
       "date": "2026-12-29T08:00:00Z",
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "Respiratory Illnesses Data Channel Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "U.S. Case Data: Monkeypox - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/monkeypox/data-research/cases/index.html",
+      "date": "2026-12-29T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "U.S. Case Data: Monkeypox Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Forecasts of Flu Emergency Department Visit Percentages | FluSight - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1858,20 +1858,20 @@
       "summary": "Study Details | NCT07981077 | A Study to Assess the Effectiveness and Safety of RO7871996 in Participants With Active Systemic Lupus Erythematosus. ClinicalTrials.gov."
     },
     {
-      "title": "Study Details | NCT06484062 | Testing the Anti-cancer Drug, Cirtuvivint, and Its Combination With ASTX727 and Venetoclax to Improve Outcomes in Patients With Acute Myeloid Leukemia and Myelodysplastic Syndromes - ClinicalTrials.gov",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1McU1yUHVRWmVMVjVKOUVfNTB1ZTl0Rzl3SUY5aUtiazVDV3RBcUU4Y3ZoT2M1X2Jfd0daYVBkZllQaXJJRVdlLTZLcWMzU0xaS3ZPSi14SQ?oc=5",
-      "date": "2026-12-29T08:00:00Z",
-      "source": "ClinicalTrials.gov",
-      "confirmed_by": 1,
-      "summary": "Study Details | NCT06484062 | Testing the Anti-cancer Drug, Cirtuvivint, and Its Combination With ASTX727 and Venetoclax to Improve Outcomes in Patients With Acute Myeloid Leukemia and Myelodysplastic Syndromes ClinicalTrials.gov."
-    },
-    {
       "title": "Study Details | NCT06544499 | A Study to Assess the Efficacy and Safety of Efgartigimod IV in Adult Participants With Primary Immune Thrombocytopenia - ClinicalTrials.gov",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jOS10cGgwRS03Y1lfN2gtWkwtZk9QMWpHM3I0empZMnBQWjlIYWlqWWpJaTNpNzJUMzRqcUFwY0ppYjJJQlpGMk5NaS1PcWVldEk1dEJidw?oc=5",
       "date": "2026-12-29T08:00:00Z",
       "source": "ClinicalTrials.gov",
       "confirmed_by": 1,
       "summary": "Study Details | NCT06544499 | A Study to Assess the Efficacy and Safety of Efgartigimod IV in Adult Participants With Primary Immune Thrombocytopenia ClinicalTrials.gov."
+    },
+    {
+      "title": "Study Details | NCT06484062 | Testing the Anti-cancer Drug, Cirtuvivint, and Its Combination With ASTX727 and Venetoclax to Improve Outcomes in Patients With Acute Myeloid Leukemia and Myelodysplastic Syndromes - ClinicalTrials.gov",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1McU1yUHVRWmVMVjVKOUVfNTB1ZTl0Rzl3SUY5aUtiazVDV3RBcUU4Y3ZoT2M1X2Jfd0daYVBkZllQaXJJRVdlLTZLcWMzU0xaS3ZPSi14SQ?oc=5",
+      "date": "2026-12-29T08:00:00Z",
+      "source": "ClinicalTrials.gov",
+      "confirmed_by": 1,
+      "summary": "Study Details | NCT06484062 | Testing the Anti-cancer Drug, Cirtuvivint, and Its Combination With ASTX727 and Venetoclax to Improve Outcomes in Patients With Acute Myeloid Leukemia and Myelodysplastic Syndromes ClinicalTrials.gov."
     },
     {
       "title": "Study Details | NCT07794774 | A Study to Learn About Safety and Effects of Once-monthly Treatment With Berobenatide in Adults With Obesity Disease in Japan (VESPER-JM) - ClinicalTrials.gov",
@@ -1970,6 +1970,14 @@
       "source": "Drugs.com",
       "confirmed_by": 1,
       "summary": "Aklief + Yes To Tomatoes Daily Repair Treatment: Can You Take Them Together? Drugs.com."
+    },
+    {
+      "title": "Akurza + Valchlor: Can You Take Them Together? - Drugs.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeEM5bTVNVVJweDdGMEp3ZVE2cVExekJ4R2JucjRGcy14SWhkZ1J2ci1HR0l3RVZSV1ZYSnFmeEVpTDZSLUdlQlREVUQtRVhUVG02YnJnUUlJZFFjd3ZodE5iWjNGamdnS2gzZTAxcHNWNDc2UlVEVllpWGZOWjBMaVl6TElTRzdiVDdPRi1tbw?oc=5",
+      "date": "2026-12-31T20:52:46Z",
+      "source": "Drugs.com",
+      "confirmed_by": 1,
+      "summary": "Akurza + Valchlor: Can You Take Them Together? Drugs.com."
     },
     {
       "title": "\"How Brands Can Speak 29 Languages Instantly with ElevenLabs AI Dubbing ($21 Value) FREE For a Limited Time\" - Fierce Pharma",
@@ -2282,14 +2290,6 @@
       "source": "Drugs.com",
       "confirmed_by": 1,
       "summary": "Neutrogena T/Sal + Vagisil Anti-Itch Medicated Wipes: Can You Take Them Together? Drugs.com."
-    },
-    {
-      "title": "Absorbine Jr. Plus Pain Relieving Liquid + Joenja: Can You Take Them Together? - Drugs.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWVhlZXdlbWRBSWR3dVdwVTgtQVJSdVdBU2hod3I3LU5TUnIwYVZQTS1UMGh3bEVMbEtRc2FDOHBYT05BaFVBMGlkSjd0ZGs2MXVkbjFGVmd2MG1zRFlUMVJSVUhQd3NwRjVtUGk2ZXYtUElkUXYzZlMwS2FiMkZaUU1yNUVBZ1NZVExJR0NqczJjbzRUS0NyTHhIVUd3Q0d5RFMzN29Dd2NZMnJTN1lUX2QzSFM4QlVIT1E?oc=5",
-      "date": "2026-12-30T00:02:48Z",
-      "source": "Drugs.com",
-      "confirmed_by": 1,
-      "summary": "Absorbine Jr. Plus Pain Relieving Liquid + Joenja: Can You Take Them Together? Drugs.com."
     }
   ],
   "critical_alerts": [
