@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T03:09:36Z",
+  "last_updated": "2027-01-01T03:13:25Z",
   "poland": [
     {
       "title": "Wrocławskie Zakłady Zielarskie \"Herbapol\" — podmiot odpowiedzialny — Baza leków - Podyplomie.pl",
@@ -1328,20 +1328,20 @@
       "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "Current Epidemic Trends (Based on Rt) | CFA: Modeling and Forecasting - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/cfa-modeling-and-forecasting/rt-estimates/index.html",
-      "date": "2026-12-29T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "Current Epidemic Trends (Based on Rt) | CFA: Modeling and Forecasting Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
       "title": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak - WHO IRIS Repository",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN1BlS0loR09oUGVxVkxlRXNxVFRKbFJUYlY0dEgzaVZFVVZfM3dtdHlxYXFiRjlHVnNHR282czhyWTNwNGRHcl9DN21WX3RBbDlHa01SWVpFZkxfSVFJZXY4Zmx2dDZIMjBlZjEtWVBQdTllSEZJTmhUaURmOW5Pa0Y2RQ?oc=5",
       "date": "2026-12-29T08:00:00Z",
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak WHO IRIS Repository."
+    },
+    {
+      "title": "Current Epidemic Trends (Based on Rt) | CFA: Modeling and Forecasting - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/cfa-modeling-and-forecasting/rt-estimates/index.html",
+      "date": "2026-12-29T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "Current Epidemic Trends (Based on Rt) | CFA: Modeling and Forecasting Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Illness Levels Over Time | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1374,6 +1374,14 @@
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "State/Territory Wastewater Data for Respiratory Viruses Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "U.S. Case Data: Monkeypox - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/monkeypox/data-research/cases/index.html",
+      "date": "2026-12-29T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "U.S. Case Data: Monkeypox Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Norovirus Reporting and Surveillance - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1430,14 +1438,6 @@
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "Respiratory Illnesses Data Channel Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
-      "title": "U.S. Case Data: Monkeypox - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/monkeypox/data-research/cases/index.html",
-      "date": "2026-12-29T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "U.S. Case Data: Monkeypox Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Forecasts of Flu Emergency Department Visit Percentages | FluSight - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1550,14 +1550,6 @@
       "source": "CIDRAP",
       "confirmed_by": 1,
       "summary": "A US plan to again eliminate measles, a new surgeon general, and vaccine injury proposals: The State of US Vaccine Policy CIDRAP."
-    },
-    {
-      "title": "2 seasons of RSV vaccine data estimate 60% to 70% protection against poor outcomes in older adults - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdGs2WFBPR3BlODd6aktYeEtBemNROGdpWFJNVWNXVXNpT1hiRC1pc3hGTjVNNEdVNHAyRDVtNVVMUEVCMXp4dFUyTGdpcGlpcmlmWS15enk4Y0p2OUViU3l0YUhSOTl2alRnUEwwaUpFSjZqblhkaHN1b21xZ2xrZnFjUE1tTk54S3lubHFHQjhCZ3dXS05VLXBtamltRDF0aUluX3lUSW9GOEZZbUNTY3hKakxlajBzTXJnN1NUazluQQ?oc=5",
-      "date": "2026-12-23T16:00:00Z",
-      "source": "CIDRAP",
-      "confirmed_by": 1,
-      "summary": "2 seasons of RSV vaccine data estimate 60% to 70% protection against poor outcomes in older adults CIDRAP."
     }
   ],
   "clinical_trials": [
