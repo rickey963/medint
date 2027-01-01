@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T04:25:11Z",
+  "last_updated": "2027-01-01T04:28:57Z",
   "poland": [
     {
       "title": "Gliklazyd — substancja czynna — Baza leków - Podyplomie.pl",
@@ -238,7 +238,7 @@
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORG15SldLaURhNm5DYW9tX3ctbENqVTY3S2ZQODZIUlRieU9MY214TF81am9ablJoOVlMejh6MnRYQWoxZ2NYaU9BLVpEWXhIenRUbkZaWWZ0TkxxQUstdHdEVVdoTXVlc0VCaTlPMUdLbTJUVzZkaS1YRkp4RkljT2FreU5SMmQzcEY0TGFnWXRYRXZkSTNqYkFRWlRqTGpNb2NKSzREVlNlNEVqY2JaLWFHVG1naUJfM2FWUzFQNjJDcF9sQWRiRTFoWGpsQjBUa2c5VDNpaTVFdF9XTnVzTWln?oc=5",
       "date": "2026-12-31T19:09:44Z",
       "source": "Narodowy Fundusz Zdrowia",
-      "confirmed_by": 8,
+      "confirmed_by": 6,
       "summary": "Postępowanie nr Narodowy Fundusz Zdrowia (NFZ)."
     },
     {
@@ -410,6 +410,14 @@
       "source": "WHO",
       "confirmed_by": 1,
       "summary": "Middle East respiratory syndrome (MERS) - China World Health Organization (WHO)."
+    },
+    {
+      "title": "Dtsch Arztebl Int - Publication Information - Medscape",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1yVGMxSUN1eUJubGduZlAyOUtSbmkwMTZDT29zTTE5NEY3MUhZV0w5LWZrVlZic084ZHBzQVNfWDNjSWhFM21UQXJMeXlDWmZlODhIUXZvZi1LSHVreVNB?oc=5",
+      "date": "2027-01-01T02:03:20Z",
+      "source": "Medscape",
+      "confirmed_by": 1,
+      "summary": "Dtsch Arztebl Int - Publication Information Medscape."
     },
     {
       "title": "Virtual Health Sciences Library - World Health Organization (WHO)",
@@ -794,14 +802,6 @@
       "source": "The BMJ",
       "confirmed_by": 1,
       "summary": "Some 999 calls take almost 18 hours to resolve, analysis finds The BMJ."
-    },
-    {
-      "title": "Follow-up of term and post-term newborns with nutritional challenges: a scoping review - The Lancet",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnUjJldG95VlMzeWk2N2VjTGxRQ1FyYVoxSi1CN1dscjdkYWZ0dXZPZXZHZ05seWtXakx4Rnk3STI4NW1sZzYtUG9UQm5kVHV2QkdCOUN1QVIzZjVGTFFDTGRzS2RJS1ltMlNmeURJeUx0MDNQWmg1WnptaEthaUU?oc=5",
-      "date": "2026-12-31T08:24:26Z",
-      "source": "The Lancet",
-      "confirmed_by": 1,
-      "summary": "Follow-up of term and post-term newborns with nutritional challenges: a scoping review The Lancet."
     }
   ],
   "guidelines": [
@@ -1352,20 +1352,20 @@
       "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak - WHO IRIS Repository",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN1BlS0loR09oUGVxVkxlRXNxVFRKbFJUYlY0dEgzaVZFVVZfM3dtdHlxYXFiRjlHVnNHR282czhyWTNwNGRHcl9DN21WX3RBbDlHa01SWVpFZkxfSVFJZXY4Zmx2dDZIMjBlZjEtWVBQdTllSEZJTmhUaURmOW5Pa0Y2RQ?oc=5",
-      "date": "2026-12-29T08:00:00Z",
-      "source": "WHO Disease Outbreak News",
-      "confirmed_by": 1,
-      "summary": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak WHO IRIS Repository."
-    },
-    {
       "title": "Current Epidemic Trends (Based on Rt) | CFA: Modeling and Forecasting - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://www.cdc.gov/cfa-modeling-and-forecasting/rt-estimates/index.html",
       "date": "2026-12-29T08:00:00Z",
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "Current Epidemic Trends (Based on Rt) | CFA: Modeling and Forecasting Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak - WHO IRIS Repository",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN1BlS0loR09oUGVxVkxlRXNxVFRKbFJUYlY0dEgzaVZFVVZfM3dtdHlxYXFiRjlHVnNHR282czhyWTNwNGRHcl9DN21WX3RBbDlHa01SWVpFZkxfSVFJZXY4Zmx2dDZIMjBlZjEtWVBQdTllSEZJTmhUaURmOW5Pa0Y2RQ?oc=5",
+      "date": "2026-12-29T08:00:00Z",
+      "source": "WHO Disease Outbreak News",
+      "confirmed_by": 1,
+      "summary": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak WHO IRIS Repository."
     },
     {
       "title": "Illness Levels Over Time | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1440,20 +1440,20 @@
       "summary": "Responding to Norovirus Outbreaks Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "U.S. Case Data: Monkeypox - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/monkeypox/data-research/cases/index.html",
-      "date": "2026-12-29T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "U.S. Case Data: Monkeypox Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
       "title": "Wastewater Data for Measles - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aVEdMVUZYNDM1b09vUHZmZktrLXoweWRLVTVSN0NyYlEtN0dwaXRkQ3h5Z3Q0SWx1T3dUUGZSd3pRNjc4R3NGRDd1azV3cWFfUGhhbk8zaFR1dTRkZTJfN0xUQWlqSTBYbTBMWA?oc=5",
       "date": "2026-12-29T08:00:00Z",
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "Wastewater Data for Measles Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "U.S. Case Data: Monkeypox - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/monkeypox/data-research/cases/index.html",
+      "date": "2026-12-29T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "U.S. Case Data: Monkeypox Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Respiratory Illnesses Data Channel - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1566,14 +1566,6 @@
       "source": "CIDRAP",
       "confirmed_by": 1,
       "summary": "Eliminating religious vaccine exemptions can boost kindergarten immunization rates, analysis finds CIDRAP."
-    },
-    {
-      "title": "A US plan to again eliminate measles, a new surgeon general, and vaccine injury proposals: The State of US Vaccine Policy - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa0tPWFA1Zkl0eVFNcDg2OEppWkpqZDhoMXZteDdvQnlFWHRBaE1lTWllbFctR3ktR3RDMjFRYzdrcWcyM0J4bE44ZFZIQzQ0czJTMUtFcTIydi12S3FXRmNhQ0ZJcXk2bm9WbWxsb2d2M3k2dFV0bkdqNURhRXdGdEhpRVAySjZLVWtJdW1PZDByS0VuQkY5eHBrdjNYaTBpMkI0T19fYnpvc2lqZWlPOVNpbFFwTzBCVlA5SA?oc=5",
-      "date": "2026-12-23T16:10:00Z",
-      "source": "CIDRAP",
-      "confirmed_by": 1,
-      "summary": "A US plan to again eliminate measles, a new surgeon general, and vaccine injury proposals: The State of US Vaccine Policy CIDRAP."
     }
   ],
   "clinical_trials": [
