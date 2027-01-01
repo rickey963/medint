@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T11:32:52Z",
+  "last_updated": "2027-01-01T11:36:23Z",
   "poland": [
     {
       "title": "Trening o wysokiej intensywności poprawia nastrój i pomaga łagodzić objawy depresji - Alert Medyczny",
@@ -8,6 +8,14 @@
       "source": "alertmedyczny.pl",
       "confirmed_by": 1,
       "summary": "Trening o wysokiej intensywności poprawia nastrój i pomaga łagodzić objawy depresji Alert Medyczny."
+    },
+    {
+      "title": "Zachodniopomorskie: petardy wybuchały w dłoniach, nastolatkowie trafiali na SOR - Medonet",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd3Atd2o4TWNkckp2SVBOZzRnVUR5TDlQQ1lMbXJHZVNwdFRWSTVVX01pNHRmRVdkUDlyaHppeU92eWZaQ2ZIbXhzS3JXTHJYbGhXdEZ6Q0ZYU1gtRnBCMm1VWHE3VDJXbnltRS1FUjl6MFlFVk5CeWhBWFRqZDFMWm5QYnRYVGdfdWY0czBEaURIUTVoSGd3NVZKVkxHcXlUZW1sZ1R3N3N0T2l6cUJ0dklyYnczZWFibEFVb3JPNkhTREpEdGJRc1NTNGxnTzZMY3lGZQ?oc=5",
+      "date": "2027-01-01T10:40:57Z",
+      "source": "Medonet",
+      "confirmed_by": 1,
+      "summary": "Zachodniopomorskie: petardy wybuchały w dłoniach, nastolatkowie trafiali na SOR Medonet."
     },
     {
       "title": "Bierzesz te suplementy. Sześć z nich może niszczyć wątrobę - Medonet",
@@ -392,14 +400,6 @@
       "source": "Medycyna po Dyplomie",
       "confirmed_by": 1,
       "summary": "Mabxience Research — podmiot odpowiedzialny — Baza leków Podyplomie.pl."
-    },
-    {
-      "title": "Zelefion (Terbinafine) — tabl. — Baza leków - Podyplomie.pl",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YWjJhQzctU001NHZicUtZbDNmQzlyT1pudWozSVVDMVpGc0swNG9jN2VBeXkyYllxT0JGWGpjOFEtUi01bkRlMUhPZHBzWTBqbDZ2cEFKbFZhYmJadWFVcQ?oc=5",
-      "date": "2027-01-01T01:15:58Z",
-      "source": "Medycyna po Dyplomie",
-      "confirmed_by": 1,
-      "summary": "Zelefion (Terbinafine) — tabl. — Baza leków Podyplomie.pl."
     }
   ],
   "world": [
@@ -1376,14 +1376,6 @@
       "summary": "Survey: Antimicrobial stewardship programs in US, Canada may be understaffed CIDRAP."
     },
     {
-      "title": "Quick takes: Fighting in DR Congo complicates Ebola containment, Wisconsin reports RSV death, 50 new NWS cases - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNzNwU1JTLWpUa1pfeDBDRUFiLTBGcXNmTWtqa2FuamhVamxFMXloM2RuRy04LTVPMlZ5X3drZE1QM1BPaXpFNTRZOFBVWDF3WGJEb21FUUZfaDhoV3VKd09mZGJVeHg4cng0MElVZFhqM3BaaTBFaWpBczRsNWtQWE93blFTZEtRcnJZTUZ1OXNMb0RLZUFUbS1iQUdvN213NW45dnZTU3ZRalgycXRGcHl1N29nLXM2T0d6bDZDVHo?oc=5",
-      "date": "2026-12-24T16:57:00Z",
-      "source": "CIDRAP",
-      "confirmed_by": 1,
-      "summary": "Quick takes: Fighting in DR Congo complicates Ebola containment, Wisconsin reports RSV death, 50 new NWS cases CIDRAP."
-    },
-    {
       "title": "More live-market avian flu detections in Los Angeles; cases mount in Florida, South Dakota, Utah - CIDRAP",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQS3FzSngxUFZwN2V3dFRrSE5WSzE0VXVyX2xaejVHZDZDck5QRm1WQURDMzk5VFVqcE54ZU5nQVNZOTFnb1Z6dEtaTHc3b2RuZ3FSNGp4bnZ6SzNMcGNlOTFaOWMzQk5sMzRvVWwyZUUtWHhvZkdQcGhST2pYSFpXSmluMl9fUlRqRFZPTzZLczhQajE0eW5Bc0pPYlpMd3ZkZVBNcGZGTEdueVBPSzNURWRFUG8xS0hralpPeTZR?oc=5",
       "date": "2026-12-24T14:47:00Z",
@@ -1414,6 +1406,14 @@
       "source": "CIDRAP",
       "confirmed_by": 1,
       "summary": "The CDC's measles plan is a start. Now it needs funding and teeth. CIDRAP."
+    },
+    {
+      "title": "While rare, the tick-borne Bourbon virus may be more common in US than thought - CIDRAP",
+      "url": "https://www.cidrap.umn.edu/tick-borne-disease/while-rare-tick-borne-bourbon-virus-may-be-more-common-us-thought",
+      "date": "2026-12-24T13:31:56Z",
+      "source": "CIDRAP",
+      "confirmed_by": 1,
+      "summary": "While rare, the tick-borne Bourbon virus may be more common in US than thought CIDRAP."
     },
     {
       "title": "Chronic Wasting Disease - CIDRAP",
@@ -2164,14 +2164,6 @@
       "source": "CDC (rekomendacje)",
       "confirmed_by": 2,
       "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
-      "title": "Quick takes: Fighting in DR Congo complicates Ebola containment, Wisconsin reports RSV death, 50 new NWS cases - CIDRAP",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNzNwU1JTLWpUa1pfeDBDRUFiLTBGcXNmTWtqa2FuamhVamxFMXloM2RuRy04LTVPMlZ5X3drZE1QM1BPaXpFNTRZOFBVWDF3WGJEb21FUUZfaDhoV3VKd09mZGJVeHg4cng0MElVZFhqM3BaaTBFaWpBczRsNWtQWE93blFTZEtRcnJZTUZ1OXNMb0RLZUFUbS1iQUdvN213NW45dnZTU3ZRalgycXRGcHl1N29nLXM2T0d6bDZDVHo?oc=5",
-      "date": "2026-12-24T16:57:00Z",
-      "source": "CIDRAP",
-      "confirmed_by": 1,
-      "summary": "Quick takes: Fighting in DR Congo complicates Ebola containment, Wisconsin reports RSV death, 50 new NWS cases CIDRAP."
     },
     {
       "title": "Patients vaccinated against mpox experience milder illness - CIDRAP",
