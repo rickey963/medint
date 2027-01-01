@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T03:55:05Z",
+  "last_updated": "2027-01-01T03:58:58Z",
   "poland": [
     {
       "title": "Biperyden — substancja czynna — Baza leków - Podyplomie.pl",
@@ -48,6 +48,14 @@
       "source": "Remedium.md",
       "confirmed_by": 1,
       "summary": "Zamienniki dla \" Lotensin 20 mg remedium.md."
+    },
+    {
+      "title": "Octanine F (Factor IX) — proszek do sporz. roztw. do wstrzyk. iv. — Baza leków - Podyplomie.pl",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4c0NBeXN1VDFSTG15RGRhcFZhaXR0bUNjMkp3dXFNYnRybkM4UkVKYThaQkhWZ2RfdFc3T09HOGRQUHdkNEFJTGFTR09wTk12R2x5aDIxM2YxblBqeHU0LUlUVQ?oc=5",
+      "date": "2026-12-31T22:48:19Z",
+      "source": "Medycyna po Dyplomie",
+      "confirmed_by": 1,
+      "summary": "Octanine F (Factor IX) — proszek do sporz. roztw. do wstrzyk."
     },
     {
       "title": "Leki od A do Z — Baza leków — strona 63 - Podyplomie.pl",
@@ -392,14 +400,6 @@
       "source": "Ministerstwo Zdrowia RP",
       "confirmed_by": 1,
       "summary": "Od 1 stycznia 2027 r. kod ICD-10 obowiązkowy na receptach elektronicznych eZdrowie."
-    },
-    {
-      "title": "Odewiksybat — substancja czynna — Baza leków - Podyplomie.pl",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CdzA5RmtDNEp5YzJ1cGJmSTRMQWhRQ1VQT1VNQzVneEswaWMtN3VIQXBmRUxna0R2YkFpM1VYMy10aEcydFF6VmlucmZPQmJmOFdDTV9iWDlheXlZSHBtRlItSWpCLWtqSm1icmNzOA?oc=5",
-      "date": "2026-12-31T16:16:04Z",
-      "source": "Medycyna po Dyplomie",
-      "confirmed_by": 1,
-      "summary": "Odewiksybat — substancja czynna — Baza leków Podyplomie.pl."
     }
   ],
   "world": [
@@ -1336,20 +1336,20 @@
       "summary": "NCHS: Data Query System Application Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak - WHO IRIS Repository",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN1BlS0loR09oUGVxVkxlRXNxVFRKbFJUYlY0dEgzaVZFVVZfM3dtdHlxYXFiRjlHVnNHR282czhyWTNwNGRHcl9DN21WX3RBbDlHa01SWVpFZkxfSVFJZXY4Zmx2dDZIMjBlZjEtWVBQdTllSEZJTmhUaURmOW5Pa0Y2RQ?oc=5",
-      "date": "2026-12-29T08:00:00Z",
-      "source": "WHO Disease Outbreak News",
-      "confirmed_by": 1,
-      "summary": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak WHO IRIS Repository."
-    },
-    {
       "title": "Ebola Outbreak: Current Situation - Centers for Disease Control and Prevention | CDC (.gov)",
       "url": "https://www.cdc.gov/ebola/situation-summary/index.html",
       "date": "2026-12-29T08:00:00Z",
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak - WHO IRIS Repository",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN1BlS0loR09oUGVxVkxlRXNxVFRKbFJUYlY0dEgzaVZFVVZfM3dtdHlxYXFiRjlHVnNHR282czhyWTNwNGRHcl9DN21WX3RBbDlHa01SWVpFZkxfSVFJZXY4Zmx2dDZIMjBlZjEtWVBQdTllSEZJTmhUaURmOW5Pa0Y2RQ?oc=5",
+      "date": "2026-12-29T08:00:00Z",
+      "source": "WHO Disease Outbreak News",
+      "confirmed_by": 1,
+      "summary": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak WHO IRIS Repository."
     },
     {
       "title": "Current Epidemic Trends (Based on Rt) | CFA: Modeling and Forecasting - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1390,14 +1390,6 @@
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "State/Territory Wastewater Data for Respiratory Viruses Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
-      "title": "U.S. Case Data: Monkeypox - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/monkeypox/data-research/cases/index.html",
-      "date": "2026-12-29T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "U.S. Case Data: Monkeypox Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Norovirus Reporting and Surveillance - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1446,6 +1438,14 @@
       "source": "CDC Outbreaks",
       "confirmed_by": 1,
       "summary": "Wastewater Data for Measles Centers for Disease Control and Prevention | CDC (.gov)."
+    },
+    {
+      "title": "U.S. Case Data: Monkeypox - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/monkeypox/data-research/cases/index.html",
+      "date": "2026-12-29T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "U.S. Case Data: Monkeypox Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Respiratory Illnesses Data Channel - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -1996,6 +1996,14 @@
       "summary": "The FDA’s next user-fee deal is a miss for one of medicine’s fastest-moving fields Fierce Pharma."
     },
     {
+      "title": "\"cc 04 150\" Pill Images - Drugs.com",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWamVFb19waXFRbFBicGo1NE54ZThhbjlLSG9uemN5ZWtrcTV3Y2VpSFZFTjQ1OVNoZGFWbjFvUzBRNmR0STR2cV8xc1R4VkRlZDBacEwtTDlvYzRkSDVhV0FR?oc=5",
+      "date": "2026-12-31T16:20:05Z",
+      "source": "Drugs.com",
+      "confirmed_by": 1,
+      "summary": "\"cc 04 150\" Pill Images Drugs.com."
+    },
+    {
       "title": "Sociologists - Occupational Outlook, Free Hub.Careers eBook - Fierce Pharma",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZnZ5MFlhMFJ1VDVIZ0l3OVRod0hSMi0tMTNYMGZhNXB4eVhxWWhVNjBrbVhYY3dHaElxbk9kWEJXSjItSmpoem5HZ095aW1zYXd6RjQ4cDY3T2Z1aVNHckk5ZGM0Mnl6ZXpIclE0Y2NzV2NiekFGNVdYY3lIMmJrZThYcFVTQ2UyWXRZRkc0THhZYkpzY1dRM1oxeWRvMlpzN0dieThwbzhMUzI0WmdUOTRFZEpSQQ?oc=5",
       "date": "2026-12-31T16:16:25Z",
@@ -2266,14 +2274,6 @@
       "source": "Drugs.com",
       "confirmed_by": 1,
       "summary": "H2O Acne Spot Treatment + Riax: Can You Take Them Together? Drugs.com."
-    },
-    {
-      "title": "Clear Away Wart Removal System + Pain Doctor: Can You Take Them Together? - Drugs.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYXF6NHFBaFNJQnV0Wk5PY3dOdUdXN1ZiUVBRQ3ZKS0R2SDAtc3lRUHVvR2RPSnFjOENJQVVXY2hub000QzNjMW9uNnptN24teDZYZG9jLVowNEV2a1REdllNQXJzZVFSVnpyUmNWajl4ckROVVJpZ3Z1UVRmNDBYZ3hUb1ItZ1Q0Zjhpa1VkMURVUmp3MlZRb2pEeGtVdjJ3WGZGMFBYQzg0M1BqdVZmeTV1MA?oc=5",
-      "date": "2026-12-29T22:31:10Z",
-      "source": "Drugs.com",
-      "confirmed_by": 1,
-      "summary": "Clear Away Wart Removal System + Pain Doctor: Can You Take Them Together? Drugs.com."
     }
   ],
   "critical_alerts": [
