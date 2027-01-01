@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T06:51:55Z",
+  "last_updated": "2027-01-01T06:55:39Z",
   "poland": [
     {
       "title": "Nowe wsparcie dla osób z niepełnosprawnościami. Zmiany także na studiach podyplomowych - Medonet",
@@ -350,7 +350,7 @@
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORG15SldLaURhNm5DYW9tX3ctbENqVTY3S2ZQODZIUlRieU9MY214TF81am9ablJoOVlMejh6MnRYQWoxZ2NYaU9BLVpEWXhIenRUbkZaWWZ0TkxxQUstdHdEVVdoTXVlc0VCaTlPMUdLbTJUVzZkaS1YRkp4RkljT2FreU5SMmQzcEY0TGFnWXRYRXZkSTNqYkFRWlRqTGpNb2NKSzREVlNlNEVqY2JaLWFHVG1naUJfM2FWUzFQNjJDcF9sQWRiRTFoWGpsQjBUa2c5VDNpaTVFdF9XTnVzTWln?oc=5",
       "date": "2026-12-31T19:09:44Z",
       "source": "Narodowy Fundusz Zdrowia",
-      "confirmed_by": 6,
+      "confirmed_by": 8,
       "summary": "Postępowanie nr Narodowy Fundusz Zdrowia (NFZ)."
     },
     {
@@ -458,6 +458,14 @@
       "source": "Medscape",
       "confirmed_by": 1,
       "summary": "Dtsch Arztebl Int - Publication Information Medscape."
+    },
+    {
+      "title": "Patient Preferences in Telemedicine: Video Visits vs. Phone Visits - NEJM Clinician",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWW0zdncyQml0ZEJ5UDVya0pBWnc2c0s0Wmdqck52a1RZd0lJdENPRHBNenZXeEFob2FSTGRzMjd1cVBYY3JPN2k0M3Rud0JnVC1zOTcwZ2QybWh4UDhYTDdnTHhWQjgzVm43ZnJQbHhOVG9kTXVUT3VoNkV2ZUNCUExR?oc=5",
+      "date": "2027-01-01T01:12:53Z",
+      "source": "NEJM",
+      "confirmed_by": 1,
+      "summary": "Patient Preferences in Telemedicine: Video Visits vs. Phone Visits NEJM Clinician."
     },
     {
       "title": "Virtual Health Sciences Library - World Health Organization (WHO)",
@@ -794,14 +802,6 @@
       "source": "The BMJ",
       "confirmed_by": 1,
       "summary": "Severe fetal abdominal distension in antenatally diagnosed prune belly syndrome managed with massive intrapartum decompression to facilitate vaginal delivery BMJ Case Reports."
-    },
-    {
-      "title": "Another Wrist-Worn Device Can Diagnose Atrial Fibrillation - NEJM Clinician",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVHlhaU9VTlo4UEw5N1k1RVZ1YVJ5NGpnMlpSOFI4elYydTQ1RDlMaDRXZGlpOXpjcUhjZlpPcHMzLXdwb3pSMUNhRUZUelNPRE1jaktyRnBpSjhRWllrbVJac1VxSVMwYnZ0SXJBV1N5QWg0UnpoVzE0OHZWWlNJYUR3?oc=5",
-      "date": "2026-12-31T10:01:50Z",
-      "source": "NEJM",
-      "confirmed_by": 1,
-      "summary": "Another Wrist-Worn Device Can Diagnose Atrial Fibrillation NEJM Clinician."
     }
   ],
   "guidelines": [
@@ -1360,20 +1360,20 @@
       "summary": "Ebola Outbreak: Current Situation Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
-      "title": "Current Epidemic Trends (Based on Rt) | CFA: Modeling and Forecasting - Centers for Disease Control and Prevention | CDC (.gov)",
-      "url": "https://www.cdc.gov/cfa-modeling-and-forecasting/rt-estimates/index.html",
-      "date": "2026-12-29T08:00:00Z",
-      "source": "CDC Outbreaks",
-      "confirmed_by": 1,
-      "summary": "Current Epidemic Trends (Based on Rt) | CFA: Modeling and Forecasting Centers for Disease Control and Prevention | CDC (.gov)."
-    },
-    {
       "title": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak - WHO IRIS Repository",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN1BlS0loR09oUGVxVkxlRXNxVFRKbFJUYlY0dEgzaVZFVVZfM3dtdHlxYXFiRjlHVnNHR282czhyWTNwNGRHcl9DN21WX3RBbDlHa01SWVpFZkxfSVFJZXY4Zmx2dDZIMjBlZjEtWVBQdTllSEZJTmhUaURmOW5Pa0Y2RQ?oc=5",
       "date": "2026-12-29T08:00:00Z",
       "source": "WHO Disease Outbreak News",
       "confirmed_by": 1,
       "summary": "WHO emergency guidance on the use of licensed Ebola vaccine during Bundibugyo virus disease outbreak WHO IRIS Repository."
+    },
+    {
+      "title": "Current Epidemic Trends (Based on Rt) | CFA: Modeling and Forecasting - Centers for Disease Control and Prevention | CDC (.gov)",
+      "url": "https://www.cdc.gov/cfa-modeling-and-forecasting/rt-estimates/index.html",
+      "date": "2026-12-29T08:00:00Z",
+      "source": "CDC Outbreaks",
+      "confirmed_by": 1,
+      "summary": "Current Epidemic Trends (Based on Rt) | CFA: Modeling and Forecasting Centers for Disease Control and Prevention | CDC (.gov)."
     },
     {
       "title": "Illness Levels Over Time | Respiratory Illnesses - Centers for Disease Control and Prevention | CDC (.gov)",
@@ -2148,6 +2148,14 @@
       "summary": "Blis-To-Sol + Propa PH Maximum Strength: Can You Take Them Together? Drugs.com."
     },
     {
+      "title": "Bipolar Disorder: What It Is, Symptoms, Diagnosis And Treatment - Drugs.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5yaWZnY3hZelRxTUNKaXI0RTFhSXdHUFZLaTdZSnJXQWJIR19CdVVNLV9TQmg3Q2t0ZXp0UG1oWFF1ZDNCNXpMb0dvSWpfMnZIMmZ6eFcxa01Ec05aNDg0eEgxWlVhLWdTd3BMSmFNem1mZnc?oc=5",
+      "date": "2026-12-31T14:18:44Z",
+      "source": "Drugs.com",
+      "confirmed_by": 1,
+      "summary": "Bipolar Disorder: What It Is, Symptoms, Diagnosis And Treatment Drugs.com."
+    },
+    {
       "title": "Lilly cuts Zepbound price to take on Novo’s new obesity med Glemway - Endpoints News",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdDVhdVFkbENMZDFDMlpDbFNRSm5ndFJRQTlZaHY0SzFaS0pjLURBcE9hSXZMRGpPWjNlTFljY3U2bnM2c2JmX3pINTBZYkFYVEh5V0hOV3NlbXYxeXgtelk5UzhvVXNqR2I4RnFvSnRETmswVGJ2bTB5b1QtX0Nldl9HTlRaSWdFZ0UzbFh6dkxIYThH?oc=5",
       "date": "2026-12-31T14:12:00Z",
@@ -2298,14 +2306,6 @@
       "source": "Drugs.com",
       "confirmed_by": 1,
       "summary": "Sustained Seizure Reduction Seen After LITT for Refractory Mesial Temporal Lobe Epilepsy Drugs.com."
-    },
-    {
-      "title": "Balmex Baby Healing + Salac: Can You Take Them Together? - Drugs.com",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY0c1bGxQdnFReWRsWG5qMEZueDJLVjdGaDJONXkxZnNLN2NybHFhZVZFa0J1dTlOcDNTT2dlbVlWN2tkNEgtUmlicWk4aS0xaExnMlNRQ2hYbl9oaFlsVTlMNVdPdlBDSlFWMkZKUU8zLW1NZVk5aFE0TllPMWxRWE5kS0pRN2NtSV9zckViZDhLbS1mVTRBZnFUVEs?oc=5",
-      "date": "2026-12-30T16:58:38Z",
-      "source": "Drugs.com",
-      "confirmed_by": 1,
-      "summary": "Balmex Baby Healing + Salac: Can You Take Them Together? Drugs.com."
     }
   ],
   "critical_alerts": [
