@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T03:13:26Z",
+  "last_updated": "2027-01-02T03:16:58Z",
   "poland": [
     {
       "title": "Od 1 stycznia 2027 r. kod ICD-10 obowiązkowy na receptach elektronicznych - e-Zdrowie",
@@ -54,7 +54,7 @@
       "url": "https://ezwm.nfz.gov.pl/",
       "date": "2027-01-01T20:11:30Z",
       "source": "Narodowy Fundusz Zdrowia",
-      "confirmed_by": 1,
+      "confirmed_by": 8,
       "summary": "System eZWM Narodowy Fundusz Zdrowia (NFZ)."
     },
     {
@@ -2024,6 +2024,14 @@
   ],
   "daily_top5": [
     {
+      "title": "System eZWM - Narodowy Fundusz Zdrowia (NFZ)",
+      "url": "https://ezwm.nfz.gov.pl/",
+      "date": "2027-01-01T20:11:30Z",
+      "source": "Narodowy Fundusz Zdrowia",
+      "confirmed_by": 8,
+      "summary": "System eZWM Narodowy Fundusz Zdrowia (NFZ)."
+    },
+    {
       "title": "CT-based objective response for predicting pathological response after neoadjuvant immuno(chemo)therapy in surgically treated NS - The Lancet",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaHJUM3ZUNTg0YkZNdFNrY2xZU2ZRZDFfUGZ3QWktdjA2eVdmNTRaSVZqVE0yRnlvaGlqVnlSUW8xVEZ1VFc0SV9hWDU5WjlIMndzSmN1NjhEaEFjMVd3TDlsZDZNblluRGRnWDB2NVRHelpxTU9kZkxrZG1hWjhrWg?oc=5",
       "date": "2027-01-01T19:06:22Z",
@@ -2054,14 +2062,6 @@
       "source": "WHO",
       "confirmed_by": 1,
       "summary": "Virtual Health Sciences Library World Health Organization (WHO)."
-    },
-    {
-      "title": "Cybersecurity: a dimension of patient safety - The Lancet",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeEVqYURGRDRaUWpYVXhYMVRCRFVCX1pPRGZNU2dwaHY3MWdwVmxQZF9kRURMVURfeks2aU84V3FIcG1LQUl2YmJpZlpVM0E1NDZ1S0VCeDkwY1hfRHhLSDBjNDBGNnRjQUI4Q05CYU1OWTIxRjVrY2V3NGd2ZDlNMEY4VllSVUNWY01B?oc=5",
-      "date": "2027-01-01T15:54:26Z",
-      "source": "The Lancet",
-      "confirmed_by": 1,
-      "summary": "Cybersecurity: a dimension of patient safety The Lancet."
     }
   ]
 }
