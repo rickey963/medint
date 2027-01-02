@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T03:10:02Z",
+  "last_updated": "2027-01-02T03:13:26Z",
   "poland": [
     {
       "title": "Od 1 stycznia 2027 r. kod ICD-10 obowiązkowy na receptach elektronicznych - e-Zdrowie",
@@ -54,7 +54,7 @@
       "url": "https://ezwm.nfz.gov.pl/",
       "date": "2027-01-01T20:11:30Z",
       "source": "Narodowy Fundusz Zdrowia",
-      "confirmed_by": 8,
+      "confirmed_by": 1,
       "summary": "System eZWM Narodowy Fundusz Zdrowia (NFZ)."
     },
     {
@@ -404,12 +404,28 @@
   ],
   "world": [
     {
+      "title": "Alzheimer’s disease burden in China (ABC) study: protocol for a nationwide multicentre cross-sectional and prospective cohort study - BMJ Open",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80bXhtU3RtVTRKM3ZHWHFVeUZVOUlBS2hQa2FHMkduUms4d1JtNm5IOVh3azlsZC1jZ3U3VWVlNHhjZlJrMFQ0Tk5oMFc5RWktb3Y3RDR1bkVjTmsxQ2V4cw?oc=5",
+      "date": "2027-01-02T02:04:32Z",
+      "source": "The BMJ",
+      "confirmed_by": 1,
+      "summary": "Alzheimer’s disease burden in China (ABC) study: protocol for a nationwide multicentre cross-sectional and prospective cohort study BMJ Open."
+    },
+    {
       "title": "News & Comment - Nature",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNckpEZDl0YzdYVkh0R29mTWdhTVoycUxEczFKVEdENjh1My1Vd09HZ0FxbFNpSk95empYVk1KSFZsOWh4WGdVM2Y0R01EY0JjVy1DRnZsbDVHVHphal9sRWowQUdPZk5yNmlRemwtRUZyWm55dm5VVG9xUV8tSWV5UGtlLXFmaGdZYTlvMERMbmphc0U?oc=5",
       "date": "2027-01-02T00:04:11Z",
       "source": "Nature Medicine",
       "confirmed_by": 1,
       "summary": "News & Comment Nature."
+    },
+    {
+      "title": "Urology Speciality Doctor - BL4 0JR, Bolton job with Bolton NHS Foundation Trust | 878918 - The BMJ",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80SF9XekhMWlJiN0hhTlpLNkc1NjBGVzlyWjItZEJkcGc2TlZkSWdTQlJsU2g4QkZkSmNzM3ZPck1WWV8yUkUtQ1ZOSml3V3VRNlJwX2wzUi1EcnFUcEQ4RHdxRUFUOUxFd3RBeEdGLUlOSDA?oc=5",
+      "date": "2027-01-01T23:50:15Z",
+      "source": "The BMJ",
+      "confirmed_by": 1,
+      "summary": "Urology Speciality Doctor - BL4 0JR, Bolton job with Bolton NHS Foundation Trust | 878918 The BMJ."
     },
     {
       "title": "Senior Mental Health Nurse - King's Lynn job with Norfolk & Suffolk Foundation NHS Trust (Health Careers) | 878511 - The BMJ",
@@ -786,22 +802,6 @@
       "source": "The BMJ",
       "confirmed_by": 1,
       "summary": "Clinical Endoscopist (Nurse/AHP) The BMJ."
-    },
-    {
-      "title": "Personal Assistant - Parkhurst Road, Newport, job with Isle of Wight NHS Trust (Health Careers) | 879037 - The BMJ",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QWDZPd2JBdTVuZVZRRlMxRmdhUm91ZEhHemFVWGxReEp5SDRmYzdkZ3pYdmFBVS1sVDE5MW1BRnZIRDEtNXBJT296NTU3bzFBTTJTN01vTUNWdlI0S2x2NjNUaFRuWm1Yc1d1QzJqdHVrQQ?oc=5",
-      "date": "2027-01-01T07:21:24Z",
-      "source": "The BMJ",
-      "confirmed_by": 1,
-      "summary": "Personal Assistant - Parkhurst Road, Newport, job with Isle of Wight NHS Trust (Health Careers) | 879037 The BMJ."
-    },
-    {
-      "title": "Mental Health Specialist Practitioner job with East London NHS Foundation Trust (Health Careers) | 879005 - The BMJ",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTUhOa2tIdHNVd3FxMEZ4azF4ZTdvWlR6UDducVJKZTgxNENyaVpudk45cVZBNTAxWHhVUmlpRW1SSzBmbnlOMXlRMU0zTDY2V1YySERzdk9BSi11M0wtNkZ5X0hFTWRrV1hveGxUMTBKTkFMZjJ2WEVrek5LWnNFSHd4aHowYnVuMzVJ?oc=5",
-      "date": "2027-01-01T07:21:23Z",
-      "source": "The BMJ",
-      "confirmed_by": 1,
-      "summary": "Mental Health Specialist Practitioner job with East London NHS Foundation Trust (Health Careers) | 879005 The BMJ."
     }
   ],
   "guidelines": [
@@ -1584,14 +1584,6 @@
       "source": "TrialSite News",
       "confirmed_by": 1,
       "summary": "Pfizer vs. Moderna: Florida Study of Nearly Two Million Adults Raises Unresolved Mortality Questions Trial Site News."
-    },
-    {
-      "title": "Study Details | NCT07995754 | Mindful Self-Compassion for Pain Interference - ClinicalTrials.gov",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oNlZaOGNtUXdQcUxza0RDNHNqWl9jNHhCbDdlRjBhNlRub05vaXVtUUYxTDlqMDVQWFE1S3UtRGc2UExSdFhPN2lUalp5YXRITTRaNkFTYw?oc=5",
-      "date": "2026-12-30T03:11:38Z",
-      "source": "ClinicalTrials.gov",
-      "confirmed_by": 1,
-      "summary": "Study Details | NCT07995754 | Mindful Self-Compassion for Pain Interference ClinicalTrials.gov."
     }
   ],
   "pharma_market": [
@@ -2032,14 +2024,6 @@
   ],
   "daily_top5": [
     {
-      "title": "System eZWM - Narodowy Fundusz Zdrowia (NFZ)",
-      "url": "https://ezwm.nfz.gov.pl/",
-      "date": "2027-01-01T20:11:30Z",
-      "source": "Narodowy Fundusz Zdrowia",
-      "confirmed_by": 8,
-      "summary": "System eZWM Narodowy Fundusz Zdrowia (NFZ)."
-    },
-    {
       "title": "CT-based objective response for predicting pathological response after neoadjuvant immuno(chemo)therapy in surgically treated NS - The Lancet",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaHJUM3ZUNTg0YkZNdFNrY2xZU2ZRZDFfUGZ3QWktdjA2eVdmNTRaSVZqVE0yRnlvaGlqVnlSUW8xVEZ1VFc0SV9hWDU5WjlIMndzSmN1NjhEaEFjMVd3TDlsZDZNblluRGRnWDB2NVRHelpxTU9kZkxrZG1hWjhrWg?oc=5",
       "date": "2027-01-01T19:06:22Z",
@@ -2070,6 +2054,14 @@
       "source": "WHO",
       "confirmed_by": 1,
       "summary": "Virtual Health Sciences Library World Health Organization (WHO)."
+    },
+    {
+      "title": "Cybersecurity: a dimension of patient safety - The Lancet",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeEVqYURGRDRaUWpYVXhYMVRCRFVCX1pPRGZNU2dwaHY3MWdwVmxQZF9kRURMVURfeks2aU84V3FIcG1LQUl2YmJpZlpVM0E1NDZ1S0VCeDkwY1hfRHhLSDBjNDBGNnRjQUI4Q05CYU1OWTIxRjVrY2V3NGd2ZDlNMEY4VllSVUNWY01B?oc=5",
+      "date": "2027-01-01T15:54:26Z",
+      "source": "The Lancet",
+      "confirmed_by": 1,
+      "summary": "Cybersecurity: a dimension of patient safety The Lancet."
     }
   ]
 }
