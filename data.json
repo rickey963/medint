@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T11:40:48Z",
+  "last_updated": "2027-01-02T11:44:33Z",
   "poland": [
     {
       "title": "Apteczka seniora krok po kroku: jak uporządkować leki, by nie dublować dawek i uniknąć interakcji - PolitykaZdrowotna.com",
@@ -366,7 +366,7 @@
       "url": "https://ezwm.nfz.gov.pl/",
       "date": "2027-01-01T20:11:30Z",
       "source": "Narodowy Fundusz Zdrowia",
-      "confirmed_by": 4,
+      "confirmed_by": 1,
       "summary": "System eZWM Narodowy Fundusz Zdrowia (NFZ)."
     },
     {
@@ -1496,14 +1496,6 @@
       "source": "Applied Clinical Trials",
       "confirmed_by": 1,
       "summary": "Why AI Governance Requires More Than Just a Written Policy Applied Clinical Trials Online."
-    },
-    {
-      "title": "Could Rushing AI Into Protocol Design Repeat Old Flaws? - Applied Clinical Trials Online",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSmFvZTVyOVJhT1BYRFQwaElMS0pPdG4zZU90eUFwQlpMc0JRTFpPaFk3Wm5TOS1GQ2tDc0h3RE53NDBjUmVqdDZVZ2VXYTJrenc2SlpRVUYxenBuM3o3ZC1QRThpckcwdDAtYnVla1pySnFzd0ZycUQwU1BFWjBiM3NFUDlNNnBRVjhtUGVackNGS2JtMUtFSjhIUGhTNm8?oc=5",
-      "date": "2026-12-30T11:44:08Z",
-      "source": "Applied Clinical Trials",
-      "confirmed_by": 1,
-      "summary": "Could Rushing AI Into Protocol Design Repeat Old Flaws? Applied Clinical Trials Online."
     }
   ],
   "pharma_market": [
@@ -1522,6 +1514,14 @@
       "source": "EMA",
       "confirmed_by": 1,
       "summary": "Ruxolitinib Zentiva, INN-ruxolitinib European Medicines Agency (EMA)."
+    },
+    {
+      "title": "\"t036\" Pill Images - Drugs.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HVDhDNzdJTjN0U2tBMWZQN1RUYldUTVdxNVFFZ2ZXM0ZScFRxTVhMMkJXMTRGMVRyUlZhc2l4VE9ZT3NFXzlkeFlzOFZCTUVwMjJVLVRzUVQ0b0E?oc=5",
+      "date": "2027-01-02T06:49:36Z",
+      "source": "Drugs.com",
+      "confirmed_by": 1,
+      "summary": "\"t036\" Pill Images Drugs.com."
     },
     {
       "title": "\"Improved Oligonucleotide LC--MS Performance through Inert Column Hardware and Alternative Separation Strategies\" - Fierce Pharma",
@@ -1895,14 +1895,6 @@
       "title": "Device Classification Under Section 513(f)(2)(De Novo) - U.S. Food and Drug Administration (.gov)",
       "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxNZjY2WHZHeFlhT19KVmN3RHJMaGhmSVZLMkxwR1hzNk0wTkdkQldFUDhfMS1uWUFSUUdvd2t5QUxHMy0zYlNNZmR4Q3J2MFRTQ2tUcGxuOUxGamt6Rl84bHlaS0dyYjlQemljTkdVZDNocjM4WWxPLXpkcU4wT08tOHQwVTZsUEkxU3lGMm4xYnQxeThxX0lBY21tbW5TZGJJUlc5azY5YlA3ZUlBbDJtVWtUNmRfbnI5TUxFTmpRR2doR2hzSmFQSGlER3FRODdzU3Q3QmR2UDBfZE94aVItendvMFlvQ0U0VFdrSjlTRUsxa3pQU1U3MmJ5SXhYXzFyazBYbWI5ZXh0LVdkbENnQXV5cnFna0NSYWNHSExUcDkyTUNYVEozSW5DSkZST05hQXdDUGlNRnZYeW8wQ3g5WkhVdHY4Z1RoWHFsdS1sTUUtcVNwRm9PQkwyRWNIVzctajdwbGNGRHU1NEtJUG9vR1Q3dG5PM2Uzd2dsbmFZNlBNY0Zwb3ViRFA3LW42TlJOakoyM1lkTVZzMUlEcVVCOHpFemxBeW1HT0FJWmh5MWdiVklQMTVuMTBLZEpyZ3paWjdFNHVn?oc=5",
       "date": "2027-01-01T11:21:58Z",
-      "source": "FDA Drug News",
-      "confirmed_by": 1,
-      "summary": "Device Classification Under Section 513(f)(2)(De Novo) U.S. Food and Drug Administration (.gov)."
-    },
-    {
-      "title": "Device Classification Under Section 513(f)(2)(De Novo) - U.S. Food and Drug Administration (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxQd0NNMHg0bUNNNlI1ay0xaWROREMxOURJYlNDTVR3YWNmTzZPMEtSZ1hmRXpubXhqV1B3WEMxMUdOQ3FxTDdhRGQ0aEdFYklMZ2pHYXhYRmZVTF9xV1RieFlIRkFLdkZuWGlfRlNsYU9jU3I1MEprTTR6bWVEdVRDVVZ4MkV2dU1NYXNqTDd0anRpdXltUW0tMG0yS1EzeTh0UE9CRjE0UEplSnk1VmQ1OVVZZHJyaFpUdVMzc2Q3anZJbFRBRklBZFdVUkhKajhDUEtKSVZUMkdHYjBESmNyUk94QW5vakZpRXNlLUFIVXJOMEpGbmMxZmw3XzJVeE5TT0F6cXRoMmlmOHhrLU5LcUNKbzVMQUlnSmZXRldTMWxkTll4UHBWZUZmd1BPbUNUdVpnZDZxbkJ4cFBlMmVYWDFxNjlZajkzOTFYQkVPWnE3U2NyRTM4RTBuTzFMRE8wQnc5VENjdjhIRDVTZWdqTGZXdmp1Vnp4SEU0Q080QVZJVllXTE5FcVVUR3hFdEdTZkxocUZKZTlRWlFaWVc0WXdWbmJiZVlvMUlBVkVVay1Ic09OWmdHdTdydVVSUVczTUZOZQ?oc=5",
-      "date": "2027-01-01T11:17:22Z",
       "source": "FDA Drug News",
       "confirmed_by": 1,
       "summary": "Device Classification Under Section 513(f)(2)(De Novo) U.S. Food and Drug Administration (.gov)."
